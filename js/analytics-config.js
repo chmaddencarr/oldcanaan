@@ -1,17 +1,14 @@
-// Old Canaan analytics
+// Old Canaan analytics — Cloudflare Web Analytics.
 //
-// Nothing is sent anywhere until both values below are filled in.
-// Leave them as empty strings and the site loads no analytics script.
+// Nothing is loaded until token is filled in.
 //
-// provider: "plausible" or "fathom"
-// siteId:
-//   plausible — the domain you added in Plausible, for example "oldcanaan.com"
-//   fathom    — the site code from the Fathom site settings
-// scriptSrc: optional. Set this only if the script is hosted somewhere
-//   other than the provider's default (a self-hosted Plausible instance,
-//   for example). Leave it empty to use the default.
+// Where to paste the token:
+//   Cloudflare dashboard → Web Analytics → the oldcanaan.com site →
+//   the JS snippet. Copy only the token value from data-cf-beacon
+//   and paste it between the quotes below.
+//
+// Leave token as an empty string and the beacon script is not requested.
 window.OLDCANAAN_ANALYTICS = {
-  provider: "",
-  siteId: "",
-  scriptSrc: ""
+  provider: "cloudflare",
+  token: ""
 };

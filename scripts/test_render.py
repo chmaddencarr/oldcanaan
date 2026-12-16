@@ -122,8 +122,12 @@ class FixTests(unittest.TestCase):
         pea = (oldcanaan.ROOT / "stone-gravel" / "pea-gravel.html").read_text(encoding="utf-8")
         self.assertIn('href="mailto:chris@girardhouse.com">Contact</a>', pea)
         config = (oldcanaan.ROOT / "js" / "analytics-config.js").read_text(encoding="utf-8")
-        self.assertIn('provider: ""', config)
-        self.assertIn('siteId: ""', config)
+        self.assertIn('provider: "cloudflare"', config)
+        self.assertIn('token: ""', config)
+        loader = (oldcanaan.ROOT / "js" / "analytics.js").read_text(encoding="utf-8")
+        self.assertIn("https://static.cloudflareinsights.com/beacon.min.js", loader)
+        self.assertNotIn("plausible", loader.lower())
+        self.assertNotIn("fathom", loader.lower())
 
 
 if __name__ == "__main__":

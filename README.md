@@ -90,15 +90,19 @@ One broken link is already in the archive: `paints-finishes/exterior-masonry-pai
 
 ## Analytics
 
-The site loads no third-party analytics until `js/analytics-config.js` is filled in. Every page includes that file and `js/analytics.js`. With the empty values, the script returns immediately and does not request a tracker.
+Cloudflare Web Analytics. Every page includes `js/analytics-config.js` and `js/analytics.js`. The provider is already `"cloudflare"`. The token is empty, so no beacon is requested.
 
-To turn it on, edit `js/analytics-config.js`:
+To turn it on, paste the token into `js/analytics-config.js`:
 
-- `provider`: `"plausible"` or `"fathom"`
-- `siteId`: for Plausible, the domain you added there (for example `oldcanaan.com`); for Fathom, the site code from the Fathom site settings
-- `scriptSrc`: leave empty unless the script is hosted somewhere other than that provider's default
+1. In the Cloudflare dashboard, open Web Analytics and the site for oldcanaan.com.
+2. Copy the token from the JS snippet (`data-cf-beacon`), not the whole script tag.
+3. Put that token between the quotes on the `token` line and deploy.
 
-There is no account id in the repository. Create the site in Plausible or Fathom, then put the id they give you in that file and deploy.
+When the token is set, the loader adds:
+
+```html
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "TOKEN"}'></script>
+```
 
 ## Contact
 
