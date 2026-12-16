@@ -1,0 +1,99 @@
+{
+  "number": 24,
+  "title": "Redwood",
+  "archiveTitle": "Redwood",
+  "navTitle": "Redwood",
+  "slug": "redwood",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2026-02-02",
+  "dateModified": "2026-02-02",
+  "subtitle": "The West Coast import, and the narrow case for using it in New England.",
+  "description": "Redwood lumber in New England construction — where it appears, why it is not the regional choice, and the narrow applications where it is still correct.",
+  "docTitle": "Redwood — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/redwood.html",
+  "path": "wood-exteriors/redwood.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "Redwood — Old Canaan Building Materials",
+    "caption": "Redwood trim detail, restoration match — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Redwood does not grow in New England, has never grown in New England, and is not the historically correct material for the great majority of traditional New England exterior work. It appears anyway — in mid-20th century construction, in certain restoration matching situations, and in applications where its specific decay resistance solves a problem cedar and pine cannot. Knowing when redwood is actually correct, rather than simply available, is the point of this entry."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Redwood (Sequoia sempervirens) has a deep reddish-brown heartwood, straight and even grain, and a visual warmth distinct from the paler tones of eastern white pine or cedar. Old-growth redwood, increasingly rare, has a tighter grain than younger second-growth material. It does not look like a New England wood, and on a traditional New England building it reads as imported, because it is."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Redwood heartwood has excellent natural decay resistance, comparable to cedar, and holds paint and stain well. It is dimensionally stable. Sapwood, by contrast, has poor decay resistance and should not be specified for exterior exposure."
+      ]
+    },
+    {
+      "label": "Why It Appears in New England",
+      "paragraphs": [
+        "Redwood entered the regional building supply chain significantly in the mid-20th century, when it was nationally marketed and widely available at lumber yards, sometimes more so than regional species. Houses built or renovated from roughly 1940 to 1980 in New England may have redwood trim, siding, or decking installed during that period, not as a historically considered choice but as what the yard stocked."
+      ]
+    },
+    {
+      "label": "Why It's Right (Narrowly)",
+      "paragraphs": [
+        "Redwood is correct only when matching existing redwood material in a restoration of a mid-20th-century building, or in the rare case where its specific decay resistance is required and a local species cannot meet the requirement. It is not correct as a substitute for white pine or cedar on a Colonial, Federal, or Greek Revival building, where it is historically and visually wrong."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From specialty lumber dealers — it is not a regional stock item in New England. For restoration matching, confirm grade and heartwood content before ordering; specify all-heartwood (clear heart) grade for any exterior exposure."
+      ]
+    }
+  ],
+  "standard": "Clear heart redwood only for restoration matching of existing mid-20th-century redwood material, or for specific decay-resistance requirements that regional species cannot meet. Not appropriate as a general substitute for white pine, cedar, or other New England species on traditional buildings of the Colonial through Greek Revival periods.",
+  "faqs": [
+    {
+      "question": "Is redwood appropriate for a Colonial-style house in Connecticut?",
+      "answer": "No. Redwood has no historical association with New England building tradition before the mid-20th century. Eastern white pine is the correct trim species for Colonial, Federal, and Greek Revival buildings."
+    },
+    {
+      "question": "My 1960s house has redwood siding. Should I replace it with cedar to be more \"New England\"?",
+      "answer": "Not necessarily. If the redwood was original to the house's construction period, it is historically accurate to that specific building, even if redwood is not a regional species. Replace failing redwood with matching redwood for restoration consistency, or transition to cedar if you are deliberately updating the building's material character."
+    },
+    {
+      "question": "What is the difference between redwood heartwood and sapwood for exterior use?",
+      "answer": "Heartwood is the dense, reddish-brown core of the tree and has excellent natural decay resistance. Sapwood is the pale outer ring and has little decay resistance. Specify all-heart or clear heart grade for any redwood exterior application."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/wood-exteriors/eastern-white-cedar.html",
+      "category": "Wood Exteriors",
+      "title": "Eastern White Cedar"
+    },
+    {
+      "href": "/wood-exteriors/black-locust.html",
+      "category": "Wood Exteriors",
+      "title": "Black Locust"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/stone-dust.html",
+    "title": "Stone Dust"
+  },
+  "next": {
+    "href": "/wood-exteriors/exterior-wood-glue-epoxy.html",
+    "title": "Exterior Wood Glue and Epoxy Repair"
+  },
+  "suppliers": []
+}

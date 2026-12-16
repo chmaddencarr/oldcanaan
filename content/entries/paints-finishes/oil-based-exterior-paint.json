@@ -1,0 +1,101 @@
+{
+  "number": 4,
+  "title": "Oil-Based Exterior Paint",
+  "archiveTitle": "Oil-Based Exterior Paint",
+  "navTitle": "Oil-Based Exterior Paint",
+  "slug": "oil-based-exterior-paint",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2024-08-05",
+  "dateModified": "2024-08-05",
+  "subtitle": "The finish that builds a film, holds color, and ages with the building.",
+  "description": "Oil-based alkyd exterior paint for traditional New England wood buildings — why it outperforms latex and how to specify it correctly.",
+  "docTitle": "Oil-Based Exterior Paint — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/oil-based-exterior-paint.html",
+  "path": "paints-finishes/oil-based-exterior-paint.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Oil-Based Exterior Paint — Old Canaan Building Materials",
+    "caption": "Oil-based alkyd exterior paint, Federal-period house — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The shift from oil-based to latex exterior paint happened over the course of thirty years, and the result is visible on almost every painted house in New England: chalking paint, peeling at substrates, finishes that look good for three years and fail at seven. Oil-based paint builds a harder, denser film. It penetrates wood grain rather than sitting on top of it. On a traditional wood building, correctly applied, it outlasts latex by a significant margin."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Oil-based exterior paint has a depth of color and a sheen that latex does not replicate. The film is slightly harder, slightly glossier at equivalent sheens, and the colors have a richness that comes from the oil-resin vehicle rather than the acrylic binders of latex. A house painted in oil-based paint has a specific look — not high-gloss, but not the flat, slightly chalky look of latex either."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Traditional oil-based exterior paints use linseed oil, alkyd resins, or modified oil-alkyd vehicles as the binder, with pigment suspended in a solvent carrier. Modern alkyd exterior paints are the correct contemporary equivalent. Benjamin Moore Moorwood, Sherwin-Williams Emerald Urethane Trim Enamel, and Fine Paints of Europe Hollandlac Brilliant are among the oil-based and oil-modified products appropriate for traditional New England exterior work."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Oil-based exterior paint requires longer dry times between coats, proper ventilation during application, and solvent for cleanup. It is not as flexible as latex at low temperatures and should not be applied when temperatures will drop below 50°F within 24 hours. It builds a harder film that holds up to washing and abrasion better than latex."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Traditional New England wood buildings were built to be painted with oil-based paint and the wood profiles, the paint adhesion characteristics, and the maintenance cycles were all calibrated to that expectation. For a traditional building where the paint quality matters, oil-based alkyd is the correct specification."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From paint dealers that carry professional-grade products. Fine Paints of Europe (Woodstock, Vermont) distributes through specialty dealers and is the correct source for the highest-quality oil-based exterior paint for traditional New England work."
+      ]
+    }
+  ],
+  "standard": "Oil-based alkyd exterior paint, full-body formulation, applied in two finish coats over oil-based alkyd primer on all exterior wood surfaces of traditional New England buildings. Back-prime all trim before installation. Do not apply below 50°F ambient temperature. This is the paint the building was designed for.",
+  "faqs": [
+    {
+      "question": "Is oil-based paint still available for exterior use?",
+      "answer": "Yes, though regulations vary by state. In Connecticut, Massachusetts, and most New England states, oil-based alkyd exterior paint for residential use is still available. Oil-modified alkyd paints — waterborne alkyds that clean up with water but provide alkyd film properties — are available everywhere and are a correct substitute where traditional alkyd is restricted."
+    },
+    {
+      "question": "How long does oil-based exterior paint last compared to latex?",
+      "answer": "A correctly applied oil-based alkyd paint system on properly prepared wood should last 8 to 12 years before repainting is required. Latex on the same substrate typically requires repainting at 5 to 7 years. The difference is the film hardness and the depth of penetration into the wood substrate."
+    },
+    {
+      "question": "Can I apply oil-based paint over existing latex paint?",
+      "answer": "Generally yes, with proper preparation. The existing latex must be clean, sound, and dull — scuff sand to remove gloss. Apply an oil-based alkyd primer before the oil finish coat. Do not apply oil-based paint directly over glossy latex without scuffing."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/linseed-oil-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Linseed Oil Paint"
+    },
+    {
+      "href": "/paints-finishes/milk-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Milk Paint"
+    },
+    {
+      "href": "/paints-finishes/traditional-color-palettes.html",
+      "category": "Paints & Finishes",
+      "title": "Traditional Color Palettes"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/copper-conductor-heads.html",
+    "title": "Copper Conductor Heads"
+  },
+  "next": {
+    "href": "/paints-finishes/whitewash.html",
+    "title": "Whitewash"
+  },
+  "suppliers": [
+    "Fine Paints of Europe"
+  ]
+}

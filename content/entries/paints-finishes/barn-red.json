@@ -1,0 +1,101 @@
+{
+  "number": 12,
+  "title": "Barn Red — What the Color Actually Was",
+  "archiveTitle": "Barn Red — What the Color Actually Was",
+  "navTitle": "Barn Red",
+  "slug": "barn-red",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2025-06-23",
+  "dateModified": "2025-06-23",
+  "subtitle": "Not a modern red. A specific, dark, iron-oxide brown.",
+  "description": "The historic barn red of New England — iron oxide pigment in linseed oil, the correct color, and why modern barn red paint is almost always wrong.",
+  "docTitle": "Barn Red — What the Color Actually Was — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/barn-red.html",
+  "path": "paints-finishes/barn-red.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The barn red of New England is not the bright red of a contemporary barn paint. It is darker, browner, and more complex — the color of dried blood or old brick, not of a fire engine. It is a specific color produced by a specific material: iron oxide pigment suspended in raw linseed oil, applied to wood that had often been treated with a fish oil preservative first. The modern barn reds sold at hardware stores are approximations that are consistently too bright and too red."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "True historic barn red is a deep, brownish red — closer to burnt sienna than to cadmium red. It absorbs light rather than reflecting it. In sun, it reads as a warm dark red-brown. In shade, it reads as nearly brown. The wood grain shows through the thin oil coating. Over years, it fades further toward brown and grey-brown, which is its correct aged state."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "The original New England barn paint was iron oxide pigment — red iron oxide, Fe2O3 — mixed with raw linseed oil, sometimes with the addition of milk (casein) as a binder and turpentine as a thinner. This is the paint that has covered New England barns since the 18th century. Contemporary equivalents include: linseed oil paint with iron oxide pigment (the closest approximation), Allback Linseed Oil Paint in Venetian Red or Burnt Sienna mixed to the correct tone, or a custom-mixed oil paint."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Linseed oil paint on exterior wood penetrates rather than films. It does not peel. When it weathers, it fades and thins — recoating is a matter of applying another thin coat of the same material rather than scraping and repainting a failed film. This is one of the great advantages of linseed oil paint in a maintenance context."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The barn red produced by iron oxide in linseed oil is the correct color because it is what the original materials produce. The color is inseparable from the material. A bright red latex barn paint is not the same color regardless of what the label says, because the color is produced by a different chemistry."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Allback Linseed Oil Paint is available through specialty dealers. Raw linseed oil and red iron oxide pigment are available separately for those who want to mix their own. Do not use boiled linseed oil for paint mixing — it contains metallic driers that affect color and drying behavior."
+      ]
+    }
+  ],
+  "standard": "Iron oxide pigment in raw linseed oil, thinned with turpentine for the first coat, for barn and agricultural outbuilding paint on traditional New England properties. The color should read as deep brownish red — not bright red. If the paint looks like a fire engine, it is the wrong color.",
+  "faqs": [
+    {
+      "question": "What is the correct color for a New England barn?",
+      "answer": "A deep brownish red — iron oxide pigment in linseed oil. The Munsell equivalent is approximately 10R 3/4 to 10R 4/6 — a dark, slightly brownish red with low saturation. Contemporary paint colors that approximate this: Benjamin Moore HC-181 Barn Red, though it reads slightly too bright fresh, or a custom mix of raw linseed oil with red iron oxide pigment."
+    },
+    {
+      "question": "Why are New England barns red?",
+      "answer": "The traditional explanation is that iron oxide was cheap and available as a byproduct of iron production. Mixed with linseed oil, it produced a durable, penetrating paint that preserved the wood. The dark color also absorbed heat, which helped dry the barn interior and discourage mold. The color is practical in its origin."
+    },
+    {
+      "question": "Can I use latex barn red paint instead of linseed oil paint?",
+      "answer": "You can, and it will look correct for a few years. Latex barn red is almost always too bright at application and fades toward a truer color over time. Linseed oil paint with iron oxide pigment starts at the correct color and ages correctly. For a traditional building, the correct material is correct."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/linseed-oil-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Linseed Oil Paint"
+    },
+    {
+      "href": "/paints-finishes/traditional-color-palettes.html",
+      "category": "Paints & Finishes",
+      "title": "Traditional Color Palettes"
+    },
+    {
+      "href": "/wood-exteriors/board-and-batten.html",
+      "category": "Wood Exteriors",
+      "title": "Board and Batten"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/bronze-downspout-straps.html",
+    "title": "Bronze Downspout Straps"
+  },
+  "next": {
+    "href": "/paints-finishes/tung-oil.html",
+    "title": "Tung Oil"
+  },
+  "suppliers": [
+    "Allback"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "number": 20,
+  "title": "Exterior Wood Putty and Glazing Compound",
+  "archiveTitle": "Exterior Wood Putty and Glazing Compound",
+  "navTitle": "Exterior Wood Putty and Glazing",
+  "slug": "exterior-wood-putty",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2025-04-07",
+  "dateModified": "2025-04-07",
+  "subtitle": "The material that holds the glass and fills the hole, and why they are not the same thing.",
+  "description": "Exterior wood putty and glazing compound for traditional New England buildings — linseed oil glazing, epoxy consolidant, and the correct sequence for wood repair.",
+  "docTitle": "Exterior Wood Putty and Glazing Compound — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/exterior-wood-putty.html",
+  "path": "wood-exteriors/exterior-wood-putty.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "Exterior Wood Putty and Glazing Compound — Old Canaan Building Materials",
+    "caption": "Linseed oil glazing compound, double-hung sash — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Two things are called putty on a traditional New England building. One is glazing compound — the material that holds glass in a wood sash and seals the joint between glass and wood. The other is wood filler — the material that fills nail holes, checks, and minor defects in exterior wood before painting. They are different materials used for different purposes, and substituting one for the other produces failures that are visible within a season."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Glazing compound, correctly applied, forms a smooth triangular bead between the glass and the wood rebate, painted flush with the glass. It is smooth, matte when painted, and invisible when the sash is painted. Wood filler, correctly applied and sanded, disappears into the painted surface. Both are maintenance materials — they fail on a cycle and need renewal. The cycle for glazing is 15 to 20 years. The cycle for painted wood filler is determined by the paint cycle."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Glazing compound: Sarco Type M linseed oil glazing compound is the traditional and correct product for wood sash reglazing. It remains slightly flexible as it cures, bonds to both glass and wood, and accepts paint correctly. Latex glazing compounds do not bond as durably. Wood filler: for small defects, an oil-based exterior wood putty such as Minwax Wood Filler or DAP Plastic Wood in an oil formula. For larger repairs and rot consolidation, a two-part epoxy system — Abatron LiquidWood consolidant and WoodEpox filler — is the correct approach."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Linseed oil glazing compound skins over in a few days and continues curing for weeks to months. It should be primed and painted within two weeks of application — unpainted glazing compound does not cure correctly and becomes chalky. Epoxy wood filler is essentially permanent — it does not shrink, crack, or absorb moisture, which is why it is correct for structural repairs."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "These are the maintenance materials that keep traditional wood buildings performing correctly. A window sash reglazed with linseed oil compound and painted correctly will last another 20 years without further attention. An epoxy-repaired sill or casing, primed and painted, is more durable than the original wood in the repaired area."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Sarco Type M glazing compound from glass suppliers and specialty paint dealers. Abatron LiquidWood and WoodEpox from preservation product suppliers and some paint stores."
+      ]
+    }
+  ],
+  "standard": "Sarco Type M linseed oil glazing compound for window sash reglazing. Abatron LiquidWood consolidant and WoodEpox filler for structural wood repair. Oil-based exterior wood putty for minor defects and nail holes. Prime all repaired surfaces within two weeks of application. These are maintenance materials, not cosmetic ones. Applied correctly they extend the life of the building.",
+  "faqs": [
+    {
+      "question": "What is the difference between glazing compound and caulk for a window?",
+      "answer": "Glazing compound fills the joint between glass and wood sash — a rigid joint that the glass must be bedded in. Caulk fills the joint between the sash and the frame, or between the window frame and the wall — a flexible joint that must accommodate seasonal movement. They are not interchangeable."
+    },
+    {
+      "question": "How do I know when window glazing needs replacement?",
+      "answer": "When it cracks, pulls away from the glass, or becomes chalky and crumbly. Solid, painted glazing that is bonded to both the glass and the wood does not need replacement. Glazing that is cracked or separated from the glass allows water to enter the joint, which rots the sash from inside."
+    },
+    {
+      "question": "Can I use latex caulk to reglaze a window?",
+      "answer": "No. Latex caulk does not bond to glass reliably and does not form the correct bead profile. Linseed oil glazing compound is the correct product for window reglazing."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/wood-window-sash.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Window Sash"
+    },
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/barn-doors.html",
+    "title": "Barn Doors"
+  },
+  "next": {
+    "href": "/wood-exteriors/copper-weathervanes.html",
+    "title": "Copper Weathervanes"
+  },
+  "suppliers": []
+}

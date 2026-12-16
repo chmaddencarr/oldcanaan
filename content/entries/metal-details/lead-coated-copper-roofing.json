@@ -1,0 +1,99 @@
+{
+  "number": 10,
+  "title": "Lead-Coated Copper Roofing",
+  "archiveTitle": "Lead-Coated Copper Roofing",
+  "navTitle": "Lead-Coated Copper Roofing",
+  "slug": "lead-coated-copper-roofing",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2024-07-22",
+  "dateModified": "2024-07-22",
+  "subtitle": "The grey roof that holds its color and its paint.",
+  "description": "Lead-coated copper for roofing — when to specify it instead of plain copper, and what makes it the correct grey metal for traditional New England buildings.",
+  "docTitle": "Lead-Coated Copper Roofing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/lead-coated-copper-roofing.html",
+  "path": "metal-details/lead-coated-copper-roofing.html",
+  "imageUrl": "https://oldcanaan.com/images/cedar-copper.jpg",
+  "photo": {
+    "src": "/images/cedar-copper.jpg",
+    "alt": "Lead-Coated Copper Roofing — Old Canaan Building Materials",
+    "caption": "Lead-coated copper standing seam roof — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Lead-coated copper is already covered in this archive as a flashing and gutter material. As a roofing material, it deserves its own entry. The flat grey appearance, the paintability, and the long service life make it the correct specification for roofing applications where the green copper patina is wrong for the building — and there are many traditional New England buildings where it is wrong."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Matte grey, uniform, without the warmth of copper or the brightness of zinc. Left unfinished, it weathers to the same grey indefinitely — the lead coating stabilizes the surface against verdigris formation. Painted, it holds paint as well as any metal surface. It reads quietly on a roof — not the statement of copper, not the brightness of zinc, just a grey that belongs."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Lead-coated copper is 16-ounce or 20-ounce copper sheet with a thin lead coating (approximately 0.06 lbs per square foot each side) applied at the mill. The coating prevents verdigris formation and provides a paintable surface. It is installed by the same sheet metal contractors who install plain copper, using the same standing seam and flat seam systems."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Lead-coated copper behaves identically to plain copper in terms of thermal movement and service life. The lead coating does not reduce longevity — documented service lives exceed 80 to 100 years. Solder joints bond more readily to lead-coated copper than to plain copper."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "On buildings where grey is the correct metal roof color — a white clapboard house, a building with a grey slate roof that requires a metal section — lead-coated copper provides the correct color with copper's durability. It avoids the decision between the warmth of plain copper and the cooler quality of zinc."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through the same architectural sheet metal contractors who install plain copper. Specify by weight: 16-ounce lead-coated copper for standing seam slopes, 20-ounce for flat applications. The material is a specialty item and requires ordering — it is not a stock item at most suppliers."
+      ]
+    }
+  ],
+  "standard": "Sixteen-ounce lead-coated copper, standing seam, for sloped roofing applications on traditional New England buildings where a matte grey metal roof is specified. Twenty-ounce for flat and low-slope sections. Same substrate, expansion, and installation requirements as plain copper. Paint with an oil-based alkyd paint if color other than natural grey is required.",
+  "faqs": [
+    {
+      "question": "When should I specify lead-coated copper instead of plain copper for roofing?",
+      "answer": "When the green copper patina is wrong for the building. A white Federal house with a grey slate roof and grey shutters does not want a green copper dormer. Lead-coated copper gives the same service life in a grey that reads with the rest of the building."
+    },
+    {
+      "question": "Is lead-coated copper safe for a residential building?",
+      "answer": "Yes. The lead coating on architectural copper is a thin, stable layer that does not off-gas or present a contact hazard in normal conditions. Rainwater runoff from lead-coated copper should not drain into potable water collection systems or directly into vegetable gardens. For typical residential roofing, it is an accepted and widely specified material."
+    },
+    {
+      "question": "Can lead-coated copper be painted?",
+      "answer": "Yes — this is one of its advantages over plain copper, which does not accept paint reliably. Prime with a metal primer compatible with lead surfaces, then finish with an oil-based alkyd paint. Repainting on a 10 to 15 year cycle is appropriate."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/metal-details/lead-coated-copper.html",
+      "category": "Metal Details",
+      "title": "Lead-Coated Copper"
+    },
+    {
+      "href": "/metal-details/zinc.html",
+      "category": "Metal Details",
+      "title": "Zinc"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/copper-roofing.html",
+    "title": "Copper Roofing"
+  },
+  "next": {
+    "href": "/metal-details/copper-conductor-heads.html",
+    "title": "Copper Conductor Heads"
+  },
+  "suppliers": []
+}

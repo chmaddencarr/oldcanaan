@@ -1,0 +1,99 @@
+{
+  "number": 21,
+  "title": "Rain Chains and Splash Blocks",
+  "archiveTitle": "Rain Chains and Splash Blocks",
+  "navTitle": "Rain Chains and Splash Blocks",
+  "slug": "rain-chains-splash-blocks",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2026-05-11",
+  "dateModified": "2026-05-11",
+  "subtitle": "The detail at the downspout's end, in the landscape rather than the gutter system.",
+  "description": "Rain chains and splash blocks for traditional New England landscapes — where each is correct, and how they extend the gutter system's water management into the garden.",
+  "docTitle": "Rain Chains and Splash Blocks — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/rain-chains-splash-blocks.html",
+  "path": "landscape/rain-chains-splash-blocks.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-wall.jpg",
+  "photo": {
+    "src": "/images/fieldstone-wall.jpg",
+    "alt": "Rain Chains and Splash Blocks — Old Canaan Building Materials",
+    "caption": "Granite splash block at downspout terminus — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The downspout boot, covered elsewhere in this archive, directs water away from the foundation. What happens at that point of discharge — whether the water simply erodes the soil or is managed correctly into the landscape — is a separate specification, and one frequently ignored until a trench has eroded itself into the lawn."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A granite or bluestone splash block is a simple, flat or slightly concave stone set at the downspout discharge point, spreading and slowing the water's impact to prevent soil erosion. A rain chain — an alternative to a closed downspout for certain applications — is a decorative chain of cups or links that guides water down visibly from gutter to ground, used in place of a portion of enclosed downspout where the visual and auditory effect is desired."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Splash blocks: cut granite or bluestone, typically 18 to 24 inches long, slightly dished or angled to direct water away from the foundation while dispersing its force. Rain chains: copper or galvanized steel chains with cup elements, hung from a modified gutter outlet in place of the upper portion of a downspout, typically discharging into a basin or splash block below rather than directly to grade."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A splash block correctly placed and sloped prevents the soil erosion and small trenching that occurs at unprotected downspout discharge points over time. A rain chain functions adequately in light to moderate rain but can overflow in heavy downpours if not paired with an overflow plan — typically a basin sized for the roof area it serves."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A stone splash block is correct and traditional at every downspout discharge point in a New England landscape, protecting the soil and the foundation perimeter from erosion. A rain chain is a specific, more decorative choice appropriate at a visible architectural location — a porch corner, an entry — where the visual and sound effect of the falling water is part of the design intent, not at every downspout."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Splash blocks from stone yards as a stock or easily cut item. Rain chains from architectural hardware and garden suppliers, in copper for the correct material match with a copper gutter system."
+      ]
+    }
+  ],
+  "standard": "Cut granite or bluestone splash block, minimum 18 inches, at every downspout discharge point on traditional New England properties to prevent soil erosion. Copper rain chain as an optional decorative substitute for downspout sections at visible architectural locations only, discharging into a properly sized basin. The splash block is the default; the rain chain is the exception.",
+  "faqs": [
+    {
+      "question": "Do I need a splash block at every downspout?",
+      "answer": "Yes, as the default protection against soil erosion at the discharge point. Even a simple, undecorated stone splash block solves a real problem that an unprotected downspout terminus does not."
+    },
+    {
+      "question": "Will a rain chain handle heavy rain as well as an enclosed downspout?",
+      "answer": "Not as reliably. In heavy rain, water can overshoot the chain's cups, which is why a rain chain should discharge into a basin sized generously for the connected roof area, and is best used as a feature at a single visible location rather than the only water management for the entire roof."
+    },
+    {
+      "question": "What material should a splash block be made of?",
+      "answer": "Granite or bluestone, matching the regional stone vocabulary used elsewhere on the property. Precast concrete splash blocks are functional but read as utilitarian rather than as a considered landscape detail."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-downspout-boots.html",
+      "category": "Metal Details",
+      "title": "Copper Downspout Boots"
+    },
+    {
+      "href": "/metal-details/copper-gutters.html",
+      "category": "Metal Details",
+      "title": "Copper Gutters"
+    },
+    {
+      "href": "/stone-gravel/bluestone.html",
+      "category": "Stone & Gravel",
+      "title": "Bluestone"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/window-boxes.html",
+    "title": "Window Boxes"
+  },
+  "next": {
+    "href": "/roofing/snow-guards.html",
+    "title": "Snow Guards and Snow Rails"
+  },
+  "suppliers": []
+}

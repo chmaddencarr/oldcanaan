@@ -1,0 +1,99 @@
+{
+  "number": 7,
+  "title": "Garden Edging",
+  "archiveTitle": "Garden Edging",
+  "navTitle": "Garden Edging",
+  "slug": "garden-edging",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2024-11-04",
+  "dateModified": "2024-11-04",
+  "subtitle": "Steel, stone, brick, or wood — what each means and where each belongs.",
+  "description": "Garden edging for traditional New England properties — steel, stone, and brick, correctly matched to their setting.",
+  "docTitle": "Garden Edging — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/garden-edging.html",
+  "path": "landscape/garden-edging.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "/images/bluestone-walkway.jpg",
+    "alt": "Garden Edging — Old Canaan Building Materials",
+    "caption": "Three-sixteenths steel edging, kitchen garden — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The garden edge is the line between the maintained and the unmaintained, between the planted and the open, between the garden and the lawn. It is one of the most visible lines in the landscape. A sharp, clean edge reads as intention. A soft, migrating edge reads as inattention. The material of the edge determines how long it holds and what it communicates about the garden it defines."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A steel edge — 3/16\" thick, set flush with the soil surface — is invisible. The line it holds is the line of the soil against the lawn or gravel or path. It is the most minimal edge, the one that gets out of the way of the plants. A stone edge is present but not prominent. It reads as part of the landscape material vocabulary. A brick edge is more formal and reads as part of the building vocabulary when used near the house foundation."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Steel edging: 3/16\" thick mild steel strip, 4\" deep, in 10-foot lengths, staked with steel spikes at 4 to 6 foot intervals. It rusts to a warm brown within the first season and thereafter is stable. Stone edging: flat fieldstone or bluestone pieces, 3 to 4 inches thick, set on edge or laid flat at the bed margin. Brick edging: standard building brick, soldier course, set in a concrete or gravel base."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Steel edging, properly staked, holds its line for decades. It does not rot, shift significantly, or require replacement. Rust is part of its correct appearance. Stone and brick edging is more durable still but requires accurate installation. Wood edging (landscape timbers, railroad ties) rots and is not recommended for traditional garden settings."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Each edge material belongs in specific settings. Steel is correct for kitchen gardens, cutting gardens, and informal planting beds where the edge is meant to be functional rather than decorative. Stone edging is correct at the interface of garden and lawn in an informal or naturalistic setting. Brick edging is correct near the foundation of a traditional house."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Steel edging from landscape supply dealers. Stone edging from stone yards — flat fieldstone pieces in 3 to 4 inch thickness. Brick from masonry suppliers — specify face brick matching existing building brick for edging near the foundation."
+      ]
+    }
+  ],
+  "standard": "Three-sixteenths-inch steel edging for gravel paths and informal planting beds; native fieldstone set on edge for informal garden-to-lawn transitions; soldier-course brick matching existing building brick for formal planting beds at house foundations. No plastic edging. No wood landscape timbers. The edge material should be chosen for longevity and for its relationship to the surrounding materials.",
+  "faqs": [
+    {
+      "question": "Is steel edging appropriate for a traditional New England garden?",
+      "answer": "Yes. Steel edging is invisible in service — it rusts to a brown that reads as soil — and it holds a cleaner line than any other edging material. It is the edging choice of gardeners who are paying attention to plants, not to edging."
+    },
+    {
+      "question": "What edging is correct near the foundation of a historic house?",
+      "answer": "Brick, in a soldier course matching the building brick, is the most historically accurate and visually correct choice for planting beds at the foundation of a brick house. For stone or clapboard houses, flat fieldstone set on edge or a small cobblestone mowing edge is appropriate."
+    },
+    {
+      "question": "How do I install steel edging to stay straight?",
+      "answer": "Stake it at close intervals — every 3 to 4 feet — and pull the strip taut between stakes before driving the stakes fully. Set the top of the strip at or very slightly below the soil surface so the lawn mower can pass over it."
+    }
+  ],
+  "related": [
+    {
+      "href": "/landscape/gravel-paths.html",
+      "category": "Landscape",
+      "title": "Gravel Paths"
+    },
+    {
+      "href": "/landscape/bluestone-terraces.html",
+      "category": "Landscape",
+      "title": "Bluestone Terraces"
+    },
+    {
+      "href": "/stone-gravel/granite-cobblestone.html",
+      "category": "Stone & Gravel",
+      "title": "Granite Cobblestone"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/espaliered-fruit-trees.html",
+    "title": "Espaliered Fruit Trees"
+  },
+  "next": {
+    "href": "/landscape/granite-post-and-chain.html",
+    "title": "Granite Post and Chain"
+  },
+  "suppliers": []
+}

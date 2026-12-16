@@ -1,0 +1,102 @@
+{
+  "number": 7,
+  "title": "Slate Repair and Individual Slate Replacement",
+  "archiveTitle": "Slate Repair and Individual Slate Replacement",
+  "navTitle": "Slate Repair",
+  "slug": "slate-repair",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2025-10-06",
+  "dateModified": "2025-10-06",
+  "subtitle": "The maintenance approach that extends the roof by decades.",
+  "description": "Slate roof repair for New England — individual slate replacement, flashing repair, and the tools and technique that preserve the existing roof.",
+  "docTitle": "Slate Repair and Individual Slate Replacement — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/slate-repair.html",
+  "path": "roofing/slate-repair.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "/images/slate-detail.jpg",
+    "alt": "Slate Repair and Individual Slate Replacement — Old Canaan Building Materials",
+    "caption": "Individual slate replacement, Vermont slate roof — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The most common mistake made with a slate roof is replacing it. A slate roof that is losing individual slates is not failing — it is doing exactly what a maintainable system does: presenting individual replaceable elements that can be renewed without disturbing the rest of the roof. The correct response to a slate roof that is \"losing slates\" is to identify why individual slates are failing and fix that specific problem."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A maintained slate roof over time develops a slightly varied surface — replaced slates from a different quarry lot may be slightly different in color, individual slates may show different weathering. This variation is correct and is the visual record of maintenance. A roof that looks perfectly uniform has either never been maintained or has been recently replaced."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Individual slate replacement is done with a slate ripper — a flat tool with notched hooks that slides under a damaged slate to cut the nails holding it, allowing the broken slate to be removed and a new one slid into place, secured with a copper \"bib\" — a copper strip bent over the lower edge of the slate above and nailed to the deck below the new slate. The bib conceals the nail and prevents water infiltration."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A replaced slate, correctly installed with a copper bib, performs identically to the original slates around it. The bib method is the standard for replacing slates in the field of an existing roof. It is slightly less elegant than original through-nailed slates but is invisible in use and equally weather-tight."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Replacing individual broken or slipped slates is the correct maintenance approach for a slate roof. A full replacement is warranted only when the slates themselves are failing across the majority of the roof — soft scaling, face delamination, widespread breakage — not when individual slates fail."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "A slate roofing contractor — not a general roofing contractor. Ask specifically for experience in slate repair and individual replacement. The tools and technique are specific to slate work. A contractor without slate experience will damage surrounding slates during repair."
+      ]
+    }
+  ],
+  "standard": "Individual slate replacement using slate ripper and copper bib method, matching replacement slate as closely as possible to existing in color, thickness, and texture, for maintenance of Vermont and Pennsylvania slate roofs on traditional New England buildings. Do not replace a sound slate roof. Repair it.",
+  "faqs": [
+    {
+      "question": "How do I find replacement slates to match my existing roof?",
+      "answer": "Take a sample of the existing slate to a slate supplier and match by color, thickness, and texture. Vermont slate suppliers — Vermont Structural Slate, Camara Slate — maintain stock in a range of grades and can match most Vermont slate. For Pennsylvania and imported slate, the match may be less precise but still acceptable."
+    },
+    {
+      "question": "What is a slate ripper and where do I get one?",
+      "answer": "A slate ripper is a flat steel tool, 24 to 30 inches long, with notched hooks at the end that catch on slate nails when slid under a broken slate. It is pulled sharply downward to cut through the nails. Available from roofing tool suppliers."
+    },
+    {
+      "question": "How do I know if my slate roof needs to be replaced or just repaired?",
+      "answer": "A slate roof needs replacement when more than 20 to 25 percent of the slates are failing — soft, face-scaling, or breaking spontaneously. When individual slates fail from mechanical damage or fastener failure but the majority are sound, repair is the correct approach. Have a slate roofing contractor do a full condition survey before deciding."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    },
+    {
+      "href": "/metal-details/roof-flashing.html",
+      "category": "Metal Details",
+      "title": "Roof Flashing"
+    },
+    {
+      "href": "/roofing/ice-and-water-shield.html",
+      "category": "Roofing",
+      "title": "Ice and Water Shield"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/crushed-brick-paths.html",
+    "title": "Crushed Brick Paths"
+  },
+  "next": {
+    "href": "/roofing/wood-shake-vs-shingle.html",
+    "title": "Wood Shake vs. Shingle"
+  },
+  "suppliers": [
+    "Vermont Structural Slate",
+    "Camara Slate"
+  ]
+}

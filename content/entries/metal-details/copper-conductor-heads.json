@@ -1,0 +1,99 @@
+{
+  "number": 11,
+  "title": "Copper Conductor Heads and Downspout Boots",
+  "archiveTitle": "Copper Conductor Heads and Downspout Boots",
+  "navTitle": "Copper Conductor Heads",
+  "slug": "copper-conductor-heads",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2024-07-29",
+  "dateModified": "2024-07-29",
+  "subtitle": "The details at the bottom of the system that finish the work.",
+  "description": "Copper conductor heads and downspout boots for traditional New England gutter systems — the custom fabricated details that complete the drainage system correctly.",
+  "docTitle": "Copper Conductor Heads and Downspout Boots — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/copper-conductor-heads.html",
+  "path": "metal-details/copper-conductor-heads.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "/images/copper-gutters.jpg",
+    "alt": "Copper Conductor Heads and Downspout Boots — Old Canaan Building Materials",
+    "caption": "Sixteen-ounce copper conductor head — New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The copper gutter and downspout entry covers the primary system. The conductor head — the decorative box that transitions from the gutter outlet to the round downspout — and the downspout boot — the curved elbow at grade that directs water away from the foundation — are the details that complete the system and that distinguish a building that was thought through from one that was simply drained."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The conductor head is a small box — typically 4\" x 6\" to 6\" x 8\" in plan, 8\" to 12\" tall — that receives the outlet from the gutter above and directs water into the downspout below. The decorative conductor heads on 19th-century Federal and Italianate buildings often carry the date of the building or a simple ornamental motif. The downspout boot is the curved elbow at grade that turns the round downspout from vertical to angled away from the foundation wall."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Conductor heads and boots are fabricated in 16-ounce copper by sheet metal shops specializing in architectural copper work. They are not stock items — they are custom-fabricated to the specific gutter and downspout dimensions of the building. The conductor head can be plain or decorated. The boot is a formed copper elbow, typically 45 or 90 degrees, with a cleanout provision in careful work."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Identical in weathering and service life to the rest of the copper system. The conductor head is a sediment trap — debris from the gutter collects in it, and it should be cleaned annually. Failures at conductor heads are typically at the soldered joints where the head connects to the downspout — inspect annually and resolder any joint showing separation."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A copper gutter system without proper conductor heads and boots looks unresolved at its transitions. The conductor head is where the horizontal system meets the vertical system, and that transition deserves a detail. On a traditional New England building, the conductor head with a simple date or ornamental panel is the detail that demonstrates the building was built with knowledge of its own parts."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through architectural sheet metal contractors or copper fabricators. Conductor heads are custom work. Provide the gutter outlet dimension, the downspout diameter, and the desired face dimension. Specify whether plain or decorated. Allow 4 to 6 weeks for fabrication."
+      ]
+    }
+  ],
+  "standard": "Sixteen-ounce copper conductor heads, plain or with ornamental front panel, at all downspout connections on traditional New England residential copper gutter systems. Sixteen-ounce copper boots at all downspout terminations at grade, directed minimum 6 inches from foundation wall. Custom fabrication to building dimensions. This is the detail that finishes the system correctly.",
+  "faqs": [
+    {
+      "question": "What is a conductor head on a gutter system?",
+      "answer": "A conductor head is the decorative box that transitions from the horizontal gutter to the vertical downspout. It receives the water from the gutter outlet and directs it into the round downspout. It is both functional — providing a larger catchment area that prevents overflow — and decorative, marking the junction between the two parts of the drainage system."
+    },
+    {
+      "question": "Do conductor heads need to be cleaned?",
+      "answer": "Yes. Debris — leaves, seeds, roof grit — collects in the conductor head. Clean annually by removing the accumulated debris from the top opening. A clogged conductor head causes water to back up into the gutter and overflow."
+    },
+    {
+      "question": "Can conductor heads be added to an existing copper gutter system?",
+      "answer": "Yes. A sheet metal contractor can fabricate conductor heads to match the existing gutter and downspout dimensions and solder them into the system. The addition requires cutting the existing downspout connection and resoldering. It is a modest scope of work relative to the improvement in the system's appearance and function."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/metal-details/lead-coated-copper.html",
+      "category": "Metal Details",
+      "title": "Lead-Coated Copper"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/lead-coated-copper-roofing.html",
+    "title": "Lead-Coated Copper Roofing"
+  },
+  "next": {
+    "href": "/paints-finishes/oil-based-exterior-paint.html",
+    "title": "Oil-Based Exterior Paint"
+  },
+  "suppliers": []
+}

@@ -1,0 +1,96 @@
+{
+  "number": 1,
+  "title": "Copper",
+  "archiveTitle": "Copper",
+  "navTitle": "Copper",
+  "slug": "copper",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2023-12-11",
+  "dateModified": "2023-12-11",
+  "subtitle": "Flashing, gutters, and downspouts. The patina it develops is not weathering. It is the material becoming permanent.",
+  "description": "Sixteen-ounce copper for flashing, gutters, and downspouts. The patina it develops is not weathering. It is the material becoming permanent.",
+  "docTitle": "Copper — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/copper.html",
+  "path": "metal-details/copper.html",
+  "imageUrl": "https://oldcanaan.com/images/exterior03.jpg",
+  "photo": {
+    "src": "/images/copper-gutters.jpg",
+    "alt": "Copper gutters in early patina stage — Connecticut.",
+    "caption": "Copper gutters in early patina stage — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A new copper gutter is the color of a penny. By the end of the first winter it has gone brown. By year three it is the dark chocolate of old saddle leather. By year ten, on a coastal property where the salt air has done its work, it begins to show the first traces of green. By twenty years the verdigris is complete and the copper has arrived at the color that defines old New England church roofs, courthouse domes, and the flashing on houses that were built to last."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "There is no building material that ages with more dignity than copper. Every other metal either rusts, corrodes in ways that read as failure, or holds its finish artificially through coating or paint. Copper does none of these things. It changes, visibly and completely, into something more beautiful than it started as.",
+        "The progression from bright to brown to green is slow enough that you rarely notice it happening and fast enough that within a decade the material has become itself. A house with copper gutters and flashing looks permanently established in a way that aluminum or vinyl never achieves. The eye registers it as a decision made by someone who was thinking about the next fifty years."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Copper for architectural use comes in gauges measured in ounces per square foot. Sixteen-ounce copper is the standard for flashing and gutters on residential work. Twenty-ounce copper is appropriate for high-wear applications, flat roofing, and any situation where longevity is the primary concern over cost. Anything lighter than sixteen-ounce is a compromise not worth making on a traditional property.",
+        "Lead-coated copper is copper sheet bonded with a thin layer of lead on both faces. It weathers to a consistent soft grey rather than the green of uncoated copper, and it does not stain masonry the way bare copper does as it weathers. On historic properties where the verdigris green would be anachronistic, or where the masonry is light-colored and staining is a concern, lead-coated copper is the correct specification."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Copper expands and contracts significantly with temperature change. This is the central fact of working with it. Joints, seams, and fastening methods must all accommodate this movement. A copper installation done without attention to thermal expansion will fail at the joints within years. Done correctly, it will outlast the building it is attached to.",
+        "The patina that develops on copper is not surface rust. It is a stable compound, primarily copper carbonate, that forms a protective layer and actually slows further corrosion. The green of old copper is armor. This is why copper roofing from the eighteenth century is still intact on buildings that have otherwise been rebuilt multiple times.",
+        "Copper does stain adjacent materials as it weathers. The blue-green runoff from copper gutters will mark painted wood, light masonry, and stone. This is manageable with correct detailing, drip edges and careful joint placement, but it must be anticipated at installation. It is not a defect. It is chemistry."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The alternatives to copper on a traditional New England house are instructive. Aluminum gutters are serviceable but they read as provisional, as if the decision might be revisited. Galvanized steel rusts. Vinyl is incompatible with the visual weight of a well-built traditional house in the same way that a plastic door handle is incompatible with a piece of furniture built to last two hundred years.",
+        "Copper reads as permanent because it is permanent. It is the material that says this house was built with the assumption that it would be here for a very long time."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Specify sixteen-ounce copper for standard residential flashing, gutters, and downspouts. Twenty-ounce for flat roof applications and high-wear details. Lead-coated copper where staining is a concern or the grey patina is preferred over green.",
+        "Engage a sheet metal contractor with documented experience in architectural copper work. The joints, the solder, the expansion accommodations, the integration with roofing and masonry all require skill specific to this material.",
+        "Half-round gutters are the correct profile for traditional New England architecture. The K-style gutter common in residential construction is a twentieth-century commercial profile that reads as out of place on a historic or traditional house. The difference is visible from the street.",
+        "Downspout size should be calculated against roof area, not guessed. Undersized downspouts overflow in heavy rain and defeat the purpose of the system entirely.",
+        "Sixteen-ounce copper for flashing, gutters, and downspouts on traditional New England residential work. Twenty-ounce for flat roof and high-wear applications. Lead-coated copper where staining is a concern. Half-round gutter profile. Fabricated and installed by a sheet metal contractor experienced in architectural copper. The patina it develops is not weathering. It is the material becoming permanent.",
+        "Something missing from the archive?"
+      ]
+    }
+  ],
+  "standard": "Sixteen-ounce copper for flashing, gutters, and downspouts on traditional New England residential work. Twenty-ounce for flat roof and high-wear applications. Lead-coated copper where staining is a concern. Half-round gutter profile. Fabricated and installed by a sheet metal contractor experienced in architectural copper. The patina it develops is not weathering. It is the material becoming permanent.",
+  "faqs": [],
+  "related": [
+    {
+      "href": "/wood-exteriors/cedar-shake-roofing.html",
+      "category": "Wood Exteriors",
+      "title": "Cedar Shake Roofing"
+    },
+    {
+      "href": "/wood-exteriors/clapboard.html",
+      "category": "Wood Exteriors",
+      "title": "Painted Clapboard"
+    },
+    {
+      "href": "/wood-exteriors/eastern-white-cedar.html",
+      "category": "Wood Exteriors",
+      "title": "Eastern White Cedar Shingles"
+    }
+  ],
+  "previous": {
+    "href": "/archive/",
+    "title": "The Archive"
+  },
+  "next": {
+    "href": "/wood-exteriors/cedar-shake-roofing.html",
+    "title": "Cedar Shake Roofing"
+  },
+  "suppliers": []
+}

@@ -1,0 +1,99 @@
+{
+  "number": 19,
+  "title": "Barn Doors — Hardware and Hanging",
+  "archiveTitle": "Barn Doors — Hardware and Hanging",
+  "navTitle": "Barn Doors",
+  "slug": "barn-doors",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2025-03-31",
+  "dateModified": "2025-03-31",
+  "subtitle": "The sliding door, the swinging door, and the hardware that makes each work.",
+  "description": "Barn door hardware and hanging for traditional New England agricultural buildings — track systems, strap hinges, and the correct door for the opening.",
+  "docTitle": "Barn Doors — Hardware and Hanging — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/barn-doors.html",
+  "path": "wood-exteriors/barn-doors.html",
+  "imageUrl": "https://oldcanaan.com/images/board-batten.jpg",
+  "photo": {
+    "src": "/images/board-batten.jpg",
+    "alt": "Barn Doors — Hardware and Hanging — Old Canaan Building Materials",
+    "caption": "Sliding barn door, hand-forged strap hinges — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The barn door is one of the most imitated details in contemporary interior design and one of the most incorrectly executed details in traditional agricultural restoration. The original barn door slid on a steel track or swung on heavy strap hinges because those were the right solutions for a large, heavy door in a working building. Those reasons have not changed."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The traditional New England barn door is board-and-batten construction: vertical boards of rough-sawn pine, hemlock, or spruce held together by horizontal and diagonal battens on the back face. The door is large — 8 to 14 feet wide, 10 to 16 feet tall for a large hay door — and heavy. It slides on a steel or iron track mounted above the opening, or swings on a pair of heavy strap hinges if the opening is smaller."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Sliding barn doors hang on a steel track mounted to the header above the opening, with rollers at the top of the door riding the track and a bottom guide preventing the door from swinging away from the wall. Traditional barn door track is flat bar steel or a bent steel profile. Contemporary hardware reproducing this system is available from Stanley Hardware and specialty suppliers. Swinging barn doors use heavy strap hinges — wrought iron, cast iron, or heavy steel — in pairs, with the long strap extending well onto the door face for leverage."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A correctly hung sliding barn door operates with one hand. A poorly hung door — wrong track, inadequate rollers, no bottom guide — is impossible to move and eventually damages the track and header. The door itself, if board-and-batten in rough-sawn hemlock or pine, is essentially maintenance-free: it weathers, shrinks slightly in summer, swells slightly in winter, and continues to function."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The barn door in a traditional agricultural building is a working element, not a design choice. It is sized to the opening, hung to operate correctly, and built from the same rough material as the barn itself. Interior sliding barn doors — the residential design trend — are a different thing entirely and do not belong in this archive."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Heavy strap hinges from blacksmiths and architectural ironwork suppliers. Traditional sliding door track from Stanley Hardware or from a custom blacksmith. Board-and-batten door construction from a local millwork shop or from rough-sawn lumber and a carpenter who understands the traditional assembly."
+      ]
+    }
+  ],
+  "standard": "Board-and-batten construction in rough-sawn hemlock or pine for barn doors on traditional New England agricultural buildings. Sliding doors on steel track with appropriate roller hardware for openings over 6 feet wide. Heavy strap hinges for swinging doors on openings under 6 feet. No contemporary barn door hardware that reads as residential. This is a working door.",
+  "faqs": [
+    {
+      "question": "What size strap hinges do I need for a barn door?",
+      "answer": "For a door up to 8 feet tall and 4 feet wide, a pair of 18 to 24-inch strap hinges. For a larger door, 24 to 36-inch straps. The length of the strap distributes the door's weight across a wider area of the door face and prevents the door from pulling away from the hinge at the fastening."
+    },
+    {
+      "question": "Should barn doors be painted or left natural?",
+      "answer": "In a traditional New England agricultural context, painted red or left to weather grey. The barn red color — iron oxide pigment in linseed oil — is historically correct for New England barns and is covered separately in the archive. Unpainted hemlock or pine weathers to grey in two to three years."
+    },
+    {
+      "question": "What is the correct board spacing for a board-and-batten barn door?",
+      "answer": "Boards are set tight together with no gap — the batten on the back holds them in alignment as they shrink and swell seasonally. A gap between boards is a design choice, not traditional construction."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/board-and-batten.html",
+      "category": "Wood Exteriors",
+      "title": "Board and Batten"
+    },
+    {
+      "href": "/wood-exteriors/hemlock.html",
+      "category": "Wood Exteriors",
+      "title": "Hemlock"
+    },
+    {
+      "href": "/metal-details/wrought-iron.html",
+      "category": "Metal Details",
+      "title": "Wrought Iron"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/knee-braces.html",
+    "title": "Knee Braces and Decorative Brackets"
+  },
+  "next": {
+    "href": "/wood-exteriors/exterior-wood-putty.html",
+    "title": "Exterior Wood Putty and Glazing"
+  },
+  "suppliers": []
+}

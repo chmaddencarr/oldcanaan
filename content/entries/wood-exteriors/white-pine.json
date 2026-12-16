@@ -1,0 +1,99 @@
+{
+  "number": 7,
+  "title": "White Pine",
+  "archiveTitle": "White Pine",
+  "navTitle": "White Pine",
+  "slug": "white-pine",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2024-04-08",
+  "dateModified": "2024-04-08",
+  "subtitle": "The original New England lumber, and still the right one.",
+  "description": "Eastern white pine for exterior trim on traditional New England buildings — specification, priming, and why it is the correct material.",
+  "docTitle": "White Pine — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/white-pine.html",
+  "path": "wood-exteriors/white-pine.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "White Pine — Old Canaan Building Materials",
+    "caption": "Clear eastern white pine exterior trim — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Eastern white pine built New England. It framed the houses, lined the floors, paneled the walls, and trimmed the windows of every vernacular building in the region for two hundred years. It is not a compromise material. It is the material the region produced in extraordinary quantities, that its builders understood completely, and that its buildings still demonstrate was the correct choice."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Pale straw to warm cream when fresh-cut. The grain is straight and fine, with subtle growth ring patterns visible on flat-sawn boards. It is soft underfoot and soft to the touch. Painted, it holds paint as well as any wood. Left raw and exterior, it silvers slowly. The knots in lower-grade white pine are warm amber to dark brown, and in traditional New England construction they are not a defect. They are part of the character."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Eastern white pine (Pinus strobus) is native to New England and the Northeast, historically one of the most abundant timber species in the region. For exterior trim — window casings, corner boards, fascia, frieze boards, rake boards — the correct specification is clear or select grade white pine, free of knots that would compromise paint adhesion or structural integrity at thin profiles. Finger-jointed pine is available as a cost-effective trim option but requires excellent primer and paint specification to prevent joint telegraphing."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "White pine is dimensionally stable relative to many hardwoods but will move with moisture changes. Exterior trim must be back-primed — sealed on all faces including the back — before installation to minimize moisture uptake from the wall side. It paints well and holds paint long-term if properly primed. It is susceptible to rot in ground contact or in situations where water is trapped. In a well-maintained exterior, white pine trim will last for the life of the building."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "White pine is the historically correct trim material for New England buildings from the Colonial period through the early 20th century. Its grain, its paint adhesion, and its workability with hand and machine tools make it the right choice for complex profiles and fine detail. PVC trim is not a substitute for a traditional building. Cellular PVC holds paint but has a different surface character and expands and contracts differently than wood."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Available from lumber yards throughout New England. Specify \"clear white pine\" for exterior trim profiles. Order primed or prime immediately on delivery — do not leave exterior white pine unprimed. New England has several mills producing white pine from sustainably managed regional forests."
+      ]
+    }
+  ],
+  "standard": "Clear eastern white pine for all exterior trim — window casings, corner boards, fascia, frieze boards, rake boards — on traditional New England residential work. Back-prime all trim before installation. Oil-based primer is preferred for first coat on exterior white pine. Do not use cellular PVC as a substitute where wood character is part of the specification. This is the trim wood the buildings were designed for.",
+  "faqs": [
+    {
+      "question": "Should I use white pine or PVC for exterior trim on a historic New England house?",
+      "answer": "White pine, correctly primed and painted, is the historically accurate and visually correct choice. PVC trim is dimensionally stable and does not rot, but it has a different surface texture, different paint behavior, and different expansion characteristics than wood. On a building where trim profiles, paint character, and material authenticity matter, white pine is correct."
+    },
+    {
+      "question": "What primer should I use on exterior white pine?",
+      "answer": "An oil-based alkyd primer, applied to all six faces of each piece before installation. The back face and end grain are as important as the face — moisture enters trim from behind and at the ends first. Allow the primer to dry fully before installation. A second coat of primer on the face and edges, followed by two finish coats, is the correct painting sequence."
+    },
+    {
+      "question": "Is knotty pine appropriate for exterior trim?",
+      "answer": "Not for painted exterior trim profiles, where knots compromise paint adhesion and can bleed through finish coats. For interior paneling and wide plank flooring, knotty pine is historically correct and appropriate. Exterior painted trim requires clear or select grade; interior unpainted or stained surfaces can carry knots appropriately."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/clapboard.html",
+      "category": "Wood Exteriors",
+      "title": "Clapboard"
+    },
+    {
+      "href": "/wood-exteriors/board-and-batten.html",
+      "category": "Wood Exteriors",
+      "title": "Board and Batten"
+    },
+    {
+      "href": "/wood-exteriors/trim-boards.html",
+      "category": "Wood Exteriors",
+      "title": "Trim Boards"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/granite-cobblestone.html",
+    "title": "Granite Cobblestone"
+  },
+  "next": {
+    "href": "/wood-exteriors/black-locust.html",
+    "title": "Black Locust"
+  },
+  "suppliers": []
+}

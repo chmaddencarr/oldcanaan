@@ -1,0 +1,99 @@
+{
+  "number": 29,
+  "title": "Slate Flagging",
+  "archiveTitle": "Slate Flagging",
+  "navTitle": "Slate Flagging",
+  "slug": "slate-flagging",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2026-01-05",
+  "dateModified": "2026-01-05",
+  "subtitle": "The walking surface, not the roofing surface.",
+  "description": "Slate flagging for walks, floors, and terraces in New England — how it differs from roofing slate and how to specify it correctly.",
+  "docTitle": "Slate Flagging — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/slate-flagging.html",
+  "path": "stone-gravel/slate-flagging.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "/images/slate-detail.jpg",
+    "alt": "Slate Flagging — Old Canaan Building Materials",
+    "caption": "Slate flagging, irregular pattern walkway — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Roofing slate and flagging slate are quarried from the same stone and used for completely different purposes. Roofing slate is thin, split fine, and meant to shed water from above at a steep pitch. Flagging slate is thick, irregular, and meant to be walked on. Calling both simply \"slate\" obscures a specification difference that matters as soon as you try to order the material."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Flagging slate is thick — 3/4\" to 1-1/2\" — compared to the 3/16\" of roofing slate. The surface is the natural cleft face, slightly textured, slip-resistant when wet in a way that a smooth sawn stone is not. The color range is the same as roofing slate from the same quarry: grey-green to purple to mottled, depending on Vermont or Pennsylvania origin."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Flagging slate is sold by the ton in irregular pieces, typically 1\" to 2\" thick, sorted into size ranges (small, medium, large format) for walkway and terrace use. It is also available cut to randomly rectangular dimensions for a more ordered pattern. Pennsylvania and Vermont quarries both produce flagging-grade slate as a byproduct of roofing slate production — the thicker, less uniform material that does not meet roofing tolerances is sold as flagging."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Flagging slate is durable and slip-resistant in its natural cleft state. It should never be honed or polished for exterior use — a smooth slate surface is dangerous wet. Set on a compacted base with adequate drainage, it performs indefinitely in New England frost conditions."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Flagging slate is correct for garden paths, terraces, and entry walks on traditional New England properties where a slate-association is desired but bluestone is not the specific intent. It reads differently than bluestone — more textured, more irregular, often darker."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From the same Vermont and Pennsylvania quarries and dealers that supply roofing slate. Specify \"flagging slate\" explicitly — ordering \"slate\" without qualification risks confusion with roofing material. Sort by thickness and size range for the specific application."
+      ]
+    }
+  ],
+  "standard": "Natural cleft slate flagging, 1 to 1-1/2 inch thickness, irregular or randomly rectangular pattern, set over 4-inch compacted crushed stone base, for walks and terraces on traditional New England properties. Never honed for exterior use. Specify flagging grade explicitly when ordering — distinct from roofing slate.",
+  "faqs": [
+    {
+      "question": "Is flagging slate the same material as roofing slate?",
+      "answer": "The same stone, different grade. Flagging slate is the thicker, less dimensionally precise material that does not meet roofing tolerances. Both come from the same Vermont and Pennsylvania quarries."
+    },
+    {
+      "question": "Can flagging slate be used for a pool deck?",
+      "answer": "With caution. Natural cleft flagging is slip-resistant when wet, which is correct for a pool deck. Never specify honed or polished slate near a pool — it becomes dangerously slick."
+    },
+    {
+      "question": "How is flagging slate priced compared to bluestone?",
+      "answer": "Generally comparable per ton, though pricing varies by quarry and current supply. Flagging slate is often a byproduct of roofing slate production, which can make it more available in certain size ranges than bluestone of the same thickness."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    },
+    {
+      "href": "/stone-gravel/bluestone.html",
+      "category": "Stone & Gravel",
+      "title": "Bluestone"
+    },
+    {
+      "href": "/landscape/bluestone-terraces.html",
+      "category": "Landscape",
+      "title": "Bluestone Terraces"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/granite-bollards.html",
+    "title": "Granite Bollards"
+  },
+  "next": {
+    "href": "/stone-gravel/granite-fence-posts.html",
+    "title": "Granite Fence Posts"
+  },
+  "suppliers": []
+}

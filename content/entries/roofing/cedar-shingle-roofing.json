@@ -1,0 +1,99 @@
+{
+  "number": 3,
+  "title": "Cedar Shingle Roofing",
+  "archiveTitle": "Cedar Shingle Roofing",
+  "navTitle": "Cedar Shingle Roofing",
+  "slug": "cedar-shingle-roofing",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2024-12-09",
+  "dateModified": "2024-12-09",
+  "subtitle": "The wood roof of New England, distinct from the wall application.",
+  "description": "Western red cedar shake and shingle roofing for traditional New England buildings — grade, installation, and the ventilation requirement.",
+  "docTitle": "Cedar Shingle Roofing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/cedar-shingle-roofing.html",
+  "path": "roofing/cedar-shingle-roofing.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "/images/slate-detail.jpg",
+    "alt": "Cedar Shingle Roofing — Old Canaan Building Materials",
+    "caption": "Number 1 Blue Label cedar shingle roof — New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Cedar shingle roofing and cedar shingle siding are made from the same material installed differently. The roof application is steeper, wetter, more demanding, and more consequential when it fails. The grade, the exposure, the fastener, the underlayment, and the ventilation below the shingles are all different specifications from the wall, and all of them matter more on the roof because the stakes are higher."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A freshly installed cedar shingle roof is pale straw-gold. Over the first three years it silvers to a warm grey. By year ten it has settled into a grey with subtle texture — the individual shingles visible as a surface rather than as a uniform plane. In shade or in damp conditions it may develop a green tint from algae, which is manageable. The profile is lower and more even than a shake roof — shingles are sawn smooth and taper consistently."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Roofing shingles are graded: #1 Blue Label is all-clear, edge-grain western red cedar, the correct specification for roofing. #2 Red Label contains flat grain and some sapwood and is not appropriate for exposed roofing. Standard roofing shingle sizes are 16\", 18\", and 24\" (called \"perfections\"). Exposure on a 4:12 or steeper roof is 5\" for 16\" shingles, 5-1/2\" for 18\", and 7-1/2\" for 24\"."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Cedar shingle roofing requires ventilation below the shingles to perform correctly — a 1x4 skip sheathing system at the correct spacing allows the shingles to dry from below after rain and prevents premature decay. Solid sheathing under cedar shingles without adequate ventilation produces a roof that fails in 15 to 20 years rather than the 30 to 40 it should achieve."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Cedar shingle roofing is the historically correct roofing material for vernacular New England residential buildings from the Colonial period through the early 20th century, in locations and contexts where slate was not specified. The weathered grey of a cedar shingle roof against white clapboard or grey shingle siding is one of the defining visual combinations of the region."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From roofing suppliers. Specify #1 Blue Label western red cedar shingles in the appropriate length. Installation by a roofer experienced with cedar — not all roofers install cedar correctly. Skip sheathing at the correct spacing is a non-negotiable detail."
+      ]
+    }
+  ],
+  "standard": "Number 1 Blue Label western red cedar shingles, 18-inch length, 5-1/2-inch exposure on slopes 4:12 and steeper, over 1x4 skip sheathing at appropriate spacing, for roofing on traditional New England residential buildings. Stainless steel nails. Copper step and counter flashings. No solid sheathing under cedar roofing without a ventilated batten system above it.",
+  "faqs": [
+    {
+      "question": "How long does a cedar shingle roof last in New England?",
+      "answer": "Twenty-five to forty years, correctly installed with skip sheathing, stainless steel nails, and copper flashings. Roofs installed over solid sheathing without ventilation fail significantly earlier. Coastal exposure and heavy shade accelerate weathering."
+    },
+    {
+      "question": "Should cedar shingle roofing be treated or left to weather naturally?",
+      "answer": "Left to weather. Fire retardant treatments are required in some jurisdictions and are acceptable. Preservative and stain treatments are not necessary and some accelerate weathering by trapping moisture."
+    },
+    {
+      "question": "What is the difference between cedar shingles and cedar shakes for roofing?",
+      "answer": "Shingles are sawn on both faces, tapered uniformly. Shakes are split on one or both faces, producing a rougher, thicker butt. Shakes are used on steeper roofs where the rough texture and heavier profile are appropriate. Shingles are correct for traditional New England residential roofing."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    },
+    {
+      "href": "/wood-exteriors/cedar-shake-roofing.html",
+      "category": "Wood Exteriors",
+      "title": "Cedar Shake Roofing"
+    },
+    {
+      "href": "/wood-exteriors/eastern-white-cedar.html",
+      "category": "Wood Exteriors",
+      "title": "Eastern White Cedar"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/standing-seam-metal-roofing.html",
+    "title": "Standing Seam Metal Roofing"
+  },
+  "next": {
+    "href": "/roofing/ice-and-water-shield.html",
+    "title": "Ice and Water Shield"
+  },
+  "suppliers": []
+}

@@ -1,0 +1,99 @@
+{
+  "number": 11,
+  "title": "Copper Cupola",
+  "archiveTitle": "Copper Cupola",
+  "navTitle": "Copper Cupola",
+  "slug": "copper-cupola",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2025-11-03",
+  "dateModified": "2025-11-03",
+  "subtitle": "The rooftop element that ventilates the barn and marks the building.",
+  "description": "Copper cupolas for traditional New England barns and outbuildings — correct proportions, construction, and the ventilation function they were designed to serve.",
+  "docTitle": "Copper Cupola — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/copper-cupola.html",
+  "path": "roofing/copper-cupola.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The cupola on a New England barn is not decorative. It is a ventilation device. The open louvers on its four faces draw hot, humid air out of the hay storage above the animals, replacing it with fresh air through the barn doors and windows below. The copper cladding is practical — it is the most durable roofing material available in a shape that cannot be easily shingled. The combination of function and material is what makes the cupola correct."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A barn cupola is a square structure, 24 to 48 inches per side, set on the ridge of the barn roof, with louvered sides and a small hip or pyramid roof. The roof is copper — standing seam or batten seam. The louvers are painted wood, the same color as the barn. A weathervane at the peak is traditional and correct."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "A traditional New England barn cupola is framed in clear white pine or Douglas fir, with louvered sides for cross-ventilation. The roof is 16-ounce copper in a standing seam or batten seam profile, with a copper ridge cap. The base flashing — where the cupola meets the barn roof — is 16-ounce copper counter-flashed into the barn roof. Proportions: cupola height (from barn ridge to cupola peak) should equal approximately 1.5 times the cupola base width."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A copper-clad cupola requires no maintenance on the copper. The wood framing and louvers require painting on the same cycle as the rest of the barn. The base flashing — the most vulnerable detail — should be inspected annually from inside the barn peak."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The cupola is correct on barns, outbuildings, and agricultural structures in New England where cross-ventilation of the upper storage area is the functional program. On a house, a cupola is a different thing — a belvedere or lantern — with different proportions and a different purpose."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From cupola manufacturers — there are several in New England — or from a custom carpenter and sheet metal contractor. Specify: pine or fir frame, louvered sides, 16-ounce copper roof, copper base flashing. Proportions matter more than size."
+      ]
+    }
+  ],
+  "standard": "Clear pine or Douglas fir frame, louvered sides painted to match barn, 16-ounce copper standing seam or batten seam roof, copper base flashing, for cupolas on traditional New England barns and agricultural outbuildings. Proportions: height 1.5 times base width. Weathervane at peak is correct. This is a ventilation device that has accumulated architectural character.",
+  "faqs": [
+    {
+      "question": "What size cupola do I need for my barn?",
+      "answer": "A common rule of thumb: 1.25 inches of cupola base width per foot of barn roof width. A 40-foot-wide barn needs a 50-inch (approximately 4-foot) cupola. Larger is generally better than smaller — a cupola that reads correctly from the ground needs to be substantial."
+    },
+    {
+      "question": "Does a cupola actually ventilate a barn?",
+      "answer": "Yes, when the louvers are open and the barn has low ventilation openings as well. Hot air rises and exits through the cupola; cooler air enters through the lower openings. In a working hay barn, this movement is essential for preventing spontaneous combustion of improperly dried hay."
+    },
+    {
+      "question": "Should a barn cupola be the same color as the barn?",
+      "answer": "The louvers and frame should match the barn trim color — typically white on a red barn. The copper roof should be left to weather naturally. The weathervane, if iron, should be painted black."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/wood-exteriors/copper-weathervanes.html",
+      "category": "Wood Exteriors",
+      "title": "Copper Weathervanes"
+    },
+    {
+      "href": "/roofing/standing-seam-metal-roofing.html",
+      "category": "Roofing",
+      "title": "Standing Seam Metal Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/flat-roof-materials.html",
+    "title": "Flat Roof Materials"
+  },
+  "next": {
+    "href": "/interior/wide-plank-pine-flooring.html",
+    "title": "Wide Plank Pine Flooring"
+  },
+  "suppliers": []
+}

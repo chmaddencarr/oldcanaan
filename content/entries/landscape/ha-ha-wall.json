@@ -1,0 +1,99 @@
+{
+  "number": 11,
+  "title": "Ha-Ha Wall",
+  "archiveTitle": "Ha-Ha Wall",
+  "navTitle": "Ha-Ha Wall",
+  "slug": "ha-ha-wall",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2025-08-18",
+  "dateModified": "2025-08-18",
+  "subtitle": "The invisible fence, and the landscape tradition it enabled.",
+  "description": "Ha-ha walls for traditional New England estate landscapes — what they are, how they work, and where they belong.",
+  "docTitle": "Ha-Ha Wall — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/ha-ha-wall.html",
+  "path": "landscape/ha-ha-wall.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-wall.jpg",
+  "photo": {
+    "src": "/images/fieldstone-wall.jpg",
+    "alt": "Ha-Ha Wall — Old Canaan Building Materials",
+    "caption": "Ha-ha wall, sunken retaining wall — Connecticut estate."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A ha-ha is a retaining wall built into a slope so that the top of the wall is at the level of the upper lawn and the face of the wall drops away to a lower paddock or field below. From the upper lawn, the landscape appears to extend without interruption to the horizon. The wall is invisible until you walk to the edge and look down — at which point you are standing at a 4-to-6-foot vertical drop with nothing between you and it. The name derives from the exclamation of surprise."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The ha-ha reads as a lawn edge from above and as a retaining wall from below. The upper face is turf, continuous with the lawn. The face of the wall — dry-stack stone or brick — drops vertically to the lower level. There is no railing, no fence, no visual interruption from the lawn side. This is the point: the boundary between the formal landscape and the agricultural landscape beyond is maintained without visible fencing."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "A ha-ha is a below-grade retaining wall at the edge of a formal lawn or terrace, built of dry-stack stone, brick, or mortared fieldstone, with the wall top at lawn grade and the wall face dropping 3 to 6 feet to the level below. The typical ha-ha retains a slope — the garden is elevated relative to the surrounding land — and the wall provides both the retaining function and the invisible fence function. It originated in 18th-century English landscape design and was used on New England estates from the late 18th century onward."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A ha-ha in dry-stack fieldstone behaves like any dry-stack retaining wall — it drains freely and accommodates frost movement. The upper surface must drain away from the wall top to prevent water from saturating the retained soil. The lower face requires clear space for maintenance access."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The ha-ha is correct on estate properties in New England where the formal landscape transitions to agricultural land or naturalistic ground, and where maintaining a visual connection to the larger landscape without physical fencing is the design intent. It is not appropriate on suburban residential properties where the scale and the program are wrong."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "A ha-ha is a civil and landscape engineering project as much as a masonry project. The retaining wall design must accommodate the soil pressure of the retained slope. Engage a landscape architect and a structural engineer before specifying."
+      ]
+    }
+  ],
+  "standard": "Dry-stack fieldstone or mortared fieldstone ha-ha wall, 3 to 6 feet in height, wall top at upper lawn grade, for estate properties in New England where the formal landscape transitions to agricultural or naturalistic ground. Structural engineering required for walls over 3 feet. This is a landscape feature with a specific program and a specific history.",
+  "faqs": [
+    {
+      "question": "What is the difference between a ha-ha and a retaining wall?",
+      "answer": "A retaining wall holds back a slope and is typically visible as a vertical face in the landscape. A ha-ha is specifically designed to be invisible from the upper side — the wall top is at the same level as the upper lawn, and the drop is only visible when you approach the edge from above. The invisibility is the point."
+    },
+    {
+      "question": "Is a ha-ha safe?",
+      "answer": "A ha-ha presents a fall hazard — 3 to 6 feet of vertical drop with no guardrail — and requires thoughtful placement and awareness. On working estates where the program includes livestock management, the ha-ha's primary function is as a livestock barrier, not a pedestrian safety issue. On properties with children, additional safety measures are appropriate."
+    },
+    {
+      "question": "Do ha-ha walls require planning permits in Connecticut?",
+      "answer": "Retaining walls over 4 feet in height typically require a building permit in Connecticut municipalities. Consult your local building department before designing a ha-ha."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/dry-stack-stone-wall.html",
+      "category": "Stone & Gravel",
+      "title": "Dry-Stack Stone Wall"
+    },
+    {
+      "href": "/stone-gravel/fieldstone.html",
+      "category": "Stone & Gravel",
+      "title": "Fieldstone"
+    },
+    {
+      "href": "/landscape/stone-walls-landscape.html",
+      "category": "Landscape",
+      "title": "Stone Walls in the Landscape"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/the-mowing-edge.html",
+    "title": "The Mowing Edge"
+  },
+  "next": {
+    "href": "/landscape/topiary.html",
+    "title": "Topiary — Yew and Hornbeam"
+  },
+  "suppliers": []
+}

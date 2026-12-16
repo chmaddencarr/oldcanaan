@@ -1,0 +1,99 @@
+{
+  "number": 17,
+  "title": "Bronze Downspout Straps",
+  "archiveTitle": "Bronze Downspout Straps",
+  "navTitle": "Bronze Downspout Straps",
+  "slug": "bronze-downspout-straps",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2025-06-09",
+  "dateModified": "2025-06-09",
+  "subtitle": "The strap that holds the pipe to the wall, visible and permanent.",
+  "description": "Bronze and copper downspout straps for traditional New England copper gutter systems — correct profile, spacing, and why the hardware matters.",
+  "docTitle": "Bronze Downspout Straps — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/bronze-downspout-straps.html",
+  "path": "metal-details/bronze-downspout-straps.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "/images/copper-gutters.jpg",
+    "alt": "Bronze Downspout Straps — Old Canaan Building Materials",
+    "caption": "Bronze downspout straps, round copper downspout — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The downspout strap is one of the most visible pieces of hardware on a traditional copper gutter system, and it is almost always wrong. The round copper downspout needs to be held to the wall at regular intervals, and the strap that holds it should be in the same material family as the downspout — copper or bronze — not galvanized steel painted brown, which is what most installations use."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A bronze downspout strap is a simple thing: a bent strip of bronze or copper, 3/4\" to 1\" wide, that wraps around the downspout and fastens to the wall with a single screw through a mounting plate. At 5 to 6 foot intervals down a 3\" or 4\" round downspout, the straps read as a rhythm of small details against the wall. In bronze they develop the same dark patina as the downspout. In galvanized steel they rust."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Downspout straps for copper or bronze gutter systems should be copper or silicon bronze. Standard strap dimensions: 3/4\" to 1\" wide, 0.050\" to 0.064\" gauge copper, with a formed mounting plate and a single stainless steel or bronze screw. They are available from copper gutter supply houses and specialty hardware dealers."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Bronze and copper downspout straps are essentially permanent. They do not rust, do not need painting, and develop the same patina as the downspout they secure. The mounting screw is the only potential failure point — use a stainless steel or bronze screw, not a galvanized one, which will rust and stain the wall below."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Every visible piece of hardware on a copper gutter system should be in the same material family. Galvanized steel straps on a copper downspout produce rust staining on the wall within a few years. The cost difference between galvanized and bronze straps is negligible against the cost of the copper system. Specify bronze."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From copper gutter supply houses and specialty hardware dealers. Specify \"copper or silicon bronze downspout straps\" to the sheet metal contractor installing the gutter system. This is a simple substitution that the contractor should make without question."
+      ]
+    }
+  ],
+  "standard": "Silicon bronze or copper downspout straps, 3/4 to 1 inch wide, at 5 to 6 foot intervals, with stainless steel or bronze mounting screws, for all copper downspout installations on traditional New England buildings. No galvanized steel straps. The hardware is visible and it should be in the same material family as the system it secures.",
+  "faqs": [
+    {
+      "question": "What happens if I use galvanized straps on a copper downspout?",
+      "answer": "The galvanized steel rusts within a few years, producing rust staining on the wall directly below each strap. The strap itself eventually fails. Bronze straps cost marginally more and last the life of the system without rusting or staining."
+    },
+    {
+      "question": "How many downspout straps do I need?",
+      "answer": "One strap every 5 to 6 feet of vertical run, plus one strap within 12 inches of the top and bottom of each downspout section. A 10-foot section of downspout needs a minimum of three straps."
+    },
+    {
+      "question": "Can I use copper wire to strap a downspout instead of a formed strap?",
+      "answer": "Historically, copper wire wrapped around the downspout and driven into a masonry joint was used for this purpose. It is acceptable on masonry buildings where driving wire into mortar joints is practical. A formed strap is the more reliable and more finished-looking solution on wood-framed buildings."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/copper-gutters.html",
+      "category": "Metal Details",
+      "title": "Copper Gutters"
+    },
+    {
+      "href": "/metal-details/bronze-hardware.html",
+      "category": "Metal Details",
+      "title": "Bronze Hardware"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/roof-flashing.html",
+    "title": "Roof Flashing"
+  },
+  "next": {
+    "href": "/paints-finishes/barn-red.html",
+    "title": "Barn Red"
+  },
+  "suppliers": []
+}

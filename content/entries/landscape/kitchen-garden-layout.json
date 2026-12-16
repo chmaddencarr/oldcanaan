@@ -1,0 +1,99 @@
+{
+  "number": 17,
+  "title": "Kitchen Garden Layout",
+  "archiveTitle": "Kitchen Garden Layout",
+  "navTitle": "Kitchen Garden Layout",
+  "slug": "kitchen-garden-layout",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2025-09-29",
+  "dateModified": "2025-09-29",
+  "subtitle": "The walled enclosure, the beds, and the path between them.",
+  "description": "Traditional kitchen garden layout for New England properties — bed dimensions, path materials, edging, and the logic of the enclosed productive garden.",
+  "docTitle": "Kitchen Garden Layout — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/kitchen-garden-layout.html",
+  "path": "landscape/kitchen-garden-layout.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The kitchen garden is one of the oldest landscape traditions in New England and one of the most misunderstood. It is not a vegetable patch. It is an enclosed, ordered space with a specific geometry — raised beds of a specific width, paths of a specific width between them, a perimeter enclosure that creates a microclimate — that has evolved over centuries to be maximally productive and maximally beautiful simultaneously."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The traditional kitchen garden reads as geometry. Square or rectangular beds, 4 feet wide for access from both sides, arranged in a pattern of four or more with a central intersection. Paths between beds wide enough for a wheelbarrow — 3 feet minimum. A perimeter path against the enclosing wall or fence. The whole thing enclosed — by a wall, a fence, or a hedge — with a gate at the entry."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "A kitchen garden is a productive enclosed garden, typically 40 to 100 feet square, divided into beds by paths. Bed width: 4 feet (accessible from both sides without stepping in). Path width: 3 feet minimum for wheelbarrow access. Path material: gravel (pea gravel or crushed stone) or crushed brick, edged with steel, brick, or stone. Enclosure: stone wall, brick wall, wood post-and-board fence, or clipped hedge — the enclosure is what creates the microclimate and the sense of a distinct space."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A well-designed kitchen garden becomes more productive over years as the soil in the raised beds improves with annual addition of compost. The paths require minimal maintenance if edged correctly. The enclosure requires whatever maintenance its material demands."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The kitchen garden is the correct productive garden form for a traditional New England property because it is historically specific to the region and its agricultural tradition. A collection of vegetable beds placed in an open lawn is not a kitchen garden. The enclosure, the geometry, and the path system are what make it what it is."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Design the enclosure and the path system first. The beds are the easy part. The enclosure determines the microclimate and the character. Stone or brick is correct for formal properties. Post-and-board fence is correct for farmhouse and agricultural settings."
+      ]
+    }
+  ],
+  "standard": "Enclosed kitchen garden, 4-foot bed width, 3-foot gravel paths, perimeter path against enclosure wall, gate at primary entry, for traditional New England residential properties. Stone wall or post-and-board fence enclosure appropriate to the property character. The enclosure is the kitchen garden.",
+  "faqs": [
+    {
+      "question": "How big should a kitchen garden be?",
+      "answer": "Start with 40 by 40 feet — four 4-foot-wide beds with 3-foot paths, plus a perimeter path. This is manageable, productive, and large enough to read as a garden. Larger gardens follow the same geometry at larger scale."
+    },
+    {
+      "question": "What is the correct bed width for a kitchen garden?",
+      "answer": "Four feet — accessible from both sides without stepping into the bed. Wider beds require stepping in, which compacts the soil. Narrower beds are less efficient. Four feet is the standard from which the kitchen garden geometry is derived."
+    },
+    {
+      "question": "Should kitchen garden paths be gravel or brick?",
+      "answer": "Gravel for most settings — pea gravel for informal farmhouse gardens, crushed brick for gardens associated with brick buildings. Brick set flat is also correct and more formal. All require edging to hold the material in place."
+    }
+  ],
+  "related": [
+    {
+      "href": "/landscape/gravel-paths.html",
+      "category": "Landscape",
+      "title": "Gravel Paths"
+    },
+    {
+      "href": "/landscape/espaliered-fruit-trees.html",
+      "category": "Landscape",
+      "title": "Espaliered Fruit Trees"
+    },
+    {
+      "href": "/landscape/garden-edging.html",
+      "category": "Landscape",
+      "title": "Garden Edging"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/crushed-brick-paths.html",
+    "title": "Crushed Brick Paths"
+  },
+  "next": {
+    "href": "/landscape/the-mowing-edge.html",
+    "title": "The Mowing Edge"
+  },
+  "suppliers": []
+}

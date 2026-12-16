@@ -1,0 +1,99 @@
+{
+  "number": 19,
+  "title": "Aluminum — Where It's Acceptable and Where It Isn't",
+  "archiveTitle": "Aluminum — Where It's Acceptable and Where It Isn't",
+  "navTitle": "Aluminum",
+  "slug": "aluminum",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2026-03-02",
+  "dateModified": "2026-03-02",
+  "subtitle": "The economical metal, correctly limited to its place.",
+  "description": "Aluminum gutters, flashing, and trim on traditional New England buildings — where the cost savings are acceptable and where they compromise the building.",
+  "docTitle": "Aluminum — Where It's Acceptable and Where It Isn't — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/aluminum.html",
+  "path": "metal-details/aluminum.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "/images/copper-gutters.jpg",
+    "alt": "Aluminum — Where It's Acceptable and Where It Isn't — Old Canaan Building Materials",
+    "caption": "Painted aluminum gutter — utilitarian application, New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Aluminum is the most common gutter and trim metal in residential construction nationally, almost entirely because of cost. On a traditional New England building, it is acceptable in a narrow set of circumstances — and a clear compromise everywhere else, where copper or another traditional metal is the correct specification but budget does not support it."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Painted aluminum is flat, matte, and uniform in a way that reads as manufactured rather than as a material with inherent character. It does not develop a patina. It does not age. Twenty years from now it looks the same as it does today, assuming the paint has not chalked or faded, which is itself a sign of age that reads as decline rather than character."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Residential aluminum gutter and trim products are roll-formed from coated aluminum coil stock, typically .027\" to .032\" thickness for gutters, in a range of factory baked-on enamel colors. Aluminum is also used for soffit and fascia cladding in coil or panel form, and for flashing in lighter-duty applications."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Aluminum is lightweight, does not rust, and is very low maintenance — there is genuinely little to maintain. It dents more easily than copper or steel and is not repairable in the way copper can be soldered; damaged sections are typically replaced rather than repaired. Service life for gutters is 20 to 30 years, shorter than copper's 50 to 100."
+      ]
+    },
+    {
+      "label": "Why It's Right (and Where It Isn't)",
+      "paragraphs": [
+        "Aluminum is acceptable on outbuildings, secondary structures, rental or investment properties where the budget genuinely does not support copper, and concealed locations where appearance is not a factor. It is a compromise — not the correct specification — on the primary house, on visible architectural features, and anywhere the building's character depends on material authenticity."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through any gutter or siding contractor — aluminum products are the most widely available roofing-adjacent material in the residential supply chain. No specialty sourcing required."
+      ]
+    }
+  ],
+  "standard": "Painted aluminum gutters and trim acceptable for outbuildings, secondary structures, and budget-constrained secondary work where copper is not feasible. Not the correct specification for the primary house or visible architectural features on a traditional New England building, where it reads as a clear and visible compromise.",
+  "faqs": [
+    {
+      "question": "Is aluminum siding appropriate for a traditional New England house?",
+      "answer": "No. Aluminum siding does not replicate the texture, shadow lines, or aging character of wood clapboard or shingle, and reads immediately as a 20th-century retrofit on a historic building. Wood siding, correctly maintained or replaced in kind, is the correct specification."
+    },
+    {
+      "question": "Can aluminum gutters be painted to look like copper?",
+      "answer": "No paint finish replicates copper's patina convincingly at close range — the color, texture, and the way light reflects off real weathered copper are not reproducible in a painted coating. If budget allows even a partial copper installation on the most visible elevations, that compromise is often better than aluminum everywhere."
+    },
+    {
+      "question": "Why is aluminum used so widely if it is not the correct traditional material?",
+      "answer": "Cost and low maintenance. It is a rational choice for buildings where material authenticity is not the priority. On a traditional New England building where authenticity is the entire premise, the calculation is different."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/galvanized-steel.html",
+      "category": "Metal Details",
+      "title": "Galvanized Steel"
+    },
+    {
+      "href": "/metal-details/zinc.html",
+      "category": "Metal Details",
+      "title": "Zinc"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/widows-walk.html",
+    "title": "Widow's Walk Construction"
+  },
+  "next": {
+    "href": "/metal-details/copper-downspout-boots.html",
+    "title": "Copper Downspout Boots"
+  },
+  "suppliers": []
+}

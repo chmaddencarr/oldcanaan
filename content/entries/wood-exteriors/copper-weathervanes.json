@@ -1,0 +1,101 @@
+{
+  "number": 21,
+  "title": "Copper Weathervanes",
+  "archiveTitle": "Copper Weathervanes",
+  "navTitle": "Copper Weathervanes",
+  "slug": "copper-weathervanes",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2025-04-14",
+  "dateModified": "2025-04-14",
+  "subtitle": "The rooftop detail that is functional, ornamental, and entirely specific to its place.",
+  "description": "Copper weathervanes for traditional New England buildings — correct forms, mounting, and why the rooster is not the only option.",
+  "docTitle": "Copper Weathervanes — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/copper-weathervanes.html",
+  "path": "wood-exteriors/copper-weathervanes.html",
+  "imageUrl": "https://oldcanaan.com/images/cedar-copper.jpg",
+  "photo": {
+    "src": "/images/cedar-copper.jpg",
+    "alt": "Copper Weathervanes — Old Canaan Building Materials",
+    "caption": "Hand-hammered copper rooster weathervane, cupola mount — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The weathervane is the oldest meteorological instrument in New England and one of the most visible details on any traditional building that has one. It tells wind direction. It also tells you something about the building and the person who put it there — the rooster on the barn, the whale on the coastal house, the horse on the gentleman's farm. It is not decoration. It is a functional object that has accumulated centuries of meaning."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A traditional copper weathervane is hand-hammered from 16 to 20 ounce copper sheet, mounted on a directional rod with cardinal point indicators (N, S, E, W) and a pivot bearing that allows the vane to rotate freely in any wind. New, it is bright copper. Over years it develops the brown to verdigris patina of all exterior copper. At rooftop height the patina is driven by wind and rain, and the color is often more mottled and more accelerated than copper on a sheltered surface."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Traditional New England weathervane forms: the rooster (most common on barns and houses), the horse (gentleman's farms and estates), the whale (coastal communities), the arrow (universal), the cod (Cape Cod and fishing communities), the grasshopper (Faneuil Hall, Boston). The vane is mounted on a vertical rod through the peak of a cupola or directly through the ridge, with a ball finial at the pivot point and directional letters below the vane."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Copper weathervanes require no maintenance. The pivot bearing occasionally needs lubrication — a drop of light oil every few years keeps it rotating freely. Lightning protection: a weathervane on a cupola is a lightning rod by default. If the building does not have a lightning protection system, the weathervane should be connected to a ground rod by a copper conductor."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A copper weathervane on the appropriate building — the barn, the cupola, the traditional farmhouse — is correct in a way that no other roof ornament is. It has function. It has history. It reads as belonging to the building rather than applied to it."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "E.G. Washburne and Company (Danvers, MA) has been making traditional copper weathervanes since 1853 and is the standard New England source. Custom forms are available from blacksmiths and copper fabricators. Specify 16 to 20 ounce copper, hand-hammered, with directional indicators."
+      ]
+    }
+  ],
+  "standard": "Hand-hammered copper weathervane, 16 to 20 ounce copper, traditional New England form, mounted on directional rod with cardinal point indicators, for barns, cupolas, and traditional residential buildings in New England. Connect to ground rod if building lacks lightning protection. E.G. Washburne is the correct domestic source.",
+  "faqs": [
+    {
+      "question": "What is the most traditional weathervane form for a New England barn?",
+      "answer": "The rooster is the most historically common form on New England barns and residential buildings. The horse is traditional on gentleman's farms and estates. The whale is correct for coastal communities. The arrow is universal and appropriate on any building."
+    },
+    {
+      "question": "How do I mount a weathervane on a cupola?",
+      "answer": "The mounting rod passes through the cupola peak and is supported by a collar at the top of the cupola. The directional indicators are mounted on the rod below the cupola collar. The vane sits above and rotates on a pivot bearing at the top of the rod. The mounting must be plumb — a weathervane on an unlevel mount does not read correctly."
+    },
+    {
+      "question": "Does a weathervane attract lightning?",
+      "answer": "It is a metal object at the highest point of the building, so yes. Connect it to a ground rod with a copper conductor if the building does not have a full lightning protection system. Contact a lightning protection contractor for a proper assessment."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/exterior-wood-putty.html",
+    "title": "Exterior Wood Putty and Glazing"
+  },
+  "next": {
+    "href": "/wood-exteriors/vertical-grain-douglas-fir.html",
+    "title": "Vertical Grain Douglas Fir"
+  },
+  "suppliers": [
+    "E.G. Washburne"
+  ]
+}

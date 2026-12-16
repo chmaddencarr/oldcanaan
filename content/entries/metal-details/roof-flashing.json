@@ -1,0 +1,99 @@
+{
+  "number": 16,
+  "title": "Roof Flashing — Step, Counter, and Base",
+  "archiveTitle": "Roof Flashing — Step, Counter, and Base",
+  "navTitle": "Roof Flashing",
+  "slug": "roof-flashing",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2025-06-02",
+  "dateModified": "2025-06-02",
+  "subtitle": "The detail that keeps the water out at every transition.",
+  "description": "Copper step, counter, and base flashing for traditional New England roofing — the correct specification at every roof-to-wall and roof-to-chimney transition.",
+  "docTitle": "Roof Flashing — Step, Counter, and Base — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/roof-flashing.html",
+  "path": "metal-details/roof-flashing.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "/images/copper-gutters.jpg",
+    "alt": "Roof Flashing — Step, Counter, and Base — Old Canaan Building Materials",
+    "caption": "Copper step and counter flashing at chimney — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Roof leaks in New England are almost always flashing failures. The roofing material itself — slate, cedar, metal — rarely fails first. The copper or galvanized steel at the chimney, the dormer, the skylight, the valley — that is where the water finds its way in. Correct flashing specification is not a secondary consideration. It is the specification that determines whether the roof performs."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Flashing is invisible in a correctly detailed roof. Step flashing runs up a wall beside a sloped roof, each piece overlapping the one below like shingles, tucked under the roofing material and bent up against the wall. Counter flashing covers the step flashing and is set into a reglet cut in the mortar joint above. Base flashing turns the corner at the low side of a chimney or wall. Valley flashing lines the angle where two roof slopes meet. None of it should be visible from the ground."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Copper is the correct flashing material for traditional New England roofing work. Sixteen-ounce copper for step and counter flashing; 20-ounce for base flashing, valley flashing, and any location with concentrated water flow. Galvanized steel is acceptable for concealed base flashing beneath finish materials but not for step and counter flashing that must last the life of the roof. Ice and water shield is a membrane, not a metal flashing — it is an underlayment, not a substitute for copper."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Copper step and counter flashing at a chimney or dormer, correctly installed with sealed reglets and properly lapped, lasts 50 to 75 years. The solder joints at corners and transitions are the first to fail — inspect them annually from the attic after heavy rain. Water stains on the attic rafters directly below a chimney or dormer indicate a flashing failure."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Copper flashing on a traditional New England roof — particularly with a slate or cedar shingle surface — is the correct specification because the flashing life should equal or exceed the roofing surface life. Aluminum flashing fails in 15 to 20 years. Galvanized steel fails in 20 to 30 years. Copper lasts 50 to 75 years. Spec the flashing to last as long as the roof."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through roofing contractors who work in copper. This is not a general roofing contractor skill — copper flashing requires specific training. Ask for the contractor's copper flashing experience and ask to see examples of existing work."
+      ]
+    }
+  ],
+  "standard": "Sixteen-ounce copper step and counter flashing at all roof-to-wall transitions; 20-ounce copper at all base flashing, valley flashing, and concentrated water flow locations, for traditional New England roofing. Counter flashing set in reglet cut in mortar joint, not surface-mounted. This is the specification that determines whether the roof leaks.",
+  "faqs": [
+    {
+      "question": "What is the difference between step flashing and counter flashing?",
+      "answer": "Step flashing is the L-shaped pieces of metal that run up the slope beside a wall or chimney, one piece per course of roofing, each piece overlapping the one below. Counter flashing is the piece that covers the step flashing from above, set into the mortar joint or reglet. The two together create a two-part system that accommodates movement between the roof and the wall."
+    },
+    {
+      "question": "Can I use aluminum flashing instead of copper?",
+      "answer": "Aluminum is acceptable in some applications but has a significantly shorter service life than copper — 15 to 20 years versus 50 to 75 for copper. On a slate roof that is meant to last 100 years, aluminum flashing requires replacement at least twice during the slate's life. Copper is the correct specification for any roof where the flashing should last as long as the surface."
+    },
+    {
+      "question": "How do I know if my flashing is failing?",
+      "answer": "Water stains on attic rafters or ceiling below a chimney, dormer, or valley after rain. Visible rust staining on the exterior wall below a flashing. Lifted or separated counter flashing visible from a ladder. These are the signs. Inspect the attic after every significant rain event."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/wrought-iron-fence.html",
+    "title": "Wrought Iron Fence"
+  },
+  "next": {
+    "href": "/metal-details/bronze-downspout-straps.html",
+    "title": "Bronze Downspout Straps"
+  },
+  "suppliers": []
+}

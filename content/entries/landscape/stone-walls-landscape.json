@@ -1,0 +1,99 @@
+{
+  "number": 5,
+  "title": "Stone Walls in the Landscape",
+  "archiveTitle": "Stone Walls in the Landscape",
+  "navTitle": "Stone Walls in the Landscape",
+  "slug": "stone-walls-landscape",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2024-10-21",
+  "dateModified": "2024-10-21",
+  "subtitle": "What grows at the base, what climbs, and what the wall asks of the land around it.",
+  "description": "Native plantings at New England stone walls — ferns, mosses, and wildflowers that belong at the base, and vines that do not damage the structure.",
+  "docTitle": "Stone Walls in the Landscape — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/stone-walls-landscape.html",
+  "path": "landscape/stone-walls-landscape.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-wall.jpg",
+  "photo": {
+    "src": "/images/fieldstone-wall.jpg",
+    "alt": "Stone Walls in the Landscape — Old Canaan Building Materials",
+    "caption": "Native ferns and moss at dry-stack fieldstone wall base — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The stone wall in a New England landscape does not stand alone. It accumulates a community over time — mosses and ferns at the base, vines that climb without damaging it, wildflowers that colonize the gaps. This accumulation is not accidental. It is what a stone wall asks of its environment, and responding to it deliberately is part of designing around a wall rather than simply inheriting one."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The base of an old dry-stack wall is always soft — moss, native ferns, wild violets, and in shaded conditions, wild ginger and jack-in-the-pulpit. The wall face, if partially shaded, holds moisture and grows lichens in grey and orange-yellow. The top carries the widest range: stonecrop sedums, self-seeded asters, and in old walls, small trees that have established themselves in the cap."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "The plants that belong at the base of a New England stone wall are native species adapted to the conditions the wall creates: part shade, excellent drainage at the wall face, and slightly alkaline soil from the leaching of calcium-bearing stone. Recommended species: hay-scented fern (Dennstaedtia punctilobula) for dry, open base conditions; cinnamon fern (Osmundastrum cinnamomeum) for moist shaded bases; wild columbine (Aquilegia canadensis) for wall faces and gaps; native mosses for the wall face itself in shaded conditions."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Native plantings at a stone wall establish themselves and spread without intervention. Hay-scented fern will colonize a dry stone wall base in three to five years from a single plant. What requires attention is preventing invasive species — bittersweet, multiflora rose, Japanese barberry — from establishing in the wall gaps where their roots can eventually destabilize the structure."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The stone wall planted with native species reads as part of the New England landscape. The same wall with cultivated hostas and daylilies at its base reads as a garden. The distinction matters because it determines whether the wall is in its landscape or sitting in front of it."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From native plant nurseries. Plant in fall or early spring. For wall base plantings, choose species appropriate to the specific light conditions — full sun, part shade, or full shade — and drainage. Do not amend the soil at the wall base; the native species are adapted to lean, well-drained conditions and will not perform better in enriched soil."
+      ]
+    }
+  ],
+  "standard": "Native ferns, mosses, and wildflowers appropriate to the light and moisture conditions of the specific wall base, for planting at dry-stack stone walls on traditional New England properties. No cultivated varieties of native species — straight species, Connecticut or New England ecotype. Monitor annually for invasive shrubs establishing in wall gaps and remove before they are established.",
+  "faqs": [
+    {
+      "question": "What fern is correct for a shaded stone wall base in Connecticut?",
+      "answer": "Hay-scented fern for dry to average conditions in part to full shade. Cinnamon fern for moist conditions in part to full shade. Christmas fern (Polystichum acrostichoides) for full shade and dry conditions. All three are native to Connecticut."
+    },
+    {
+      "question": "Will vines damage a dry-stack stone wall?",
+      "answer": "Some will, some will not. Virginia creeper and poison ivy — both native — climb stone walls by adhesion pads without sending roots into the joints. They do not structurally damage the wall. English ivy and wisteria send roots into joints and can destabilize masonry over time. Virginia creeper is the correct native vine for a stone wall."
+    },
+    {
+      "question": "How do I encourage moss to grow on a stone wall?",
+      "answer": "Moss establishes from spores and prefers shade, consistent moisture, and a stable substrate. Collect small pieces of native moss from a similar stone environment and press them onto the wall face in moist weather. Keep them moist for several weeks. Moss will establish and spread once it has a foothold."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/dry-stack-stone-wall.html",
+      "category": "Stone & Gravel",
+      "title": "Dry-Stack Stone Wall"
+    },
+    {
+      "href": "/stone-gravel/fieldstone.html",
+      "category": "Stone & Gravel",
+      "title": "Fieldstone"
+    },
+    {
+      "href": "/roofing/moss-and-lichen.html",
+      "category": "Roofing",
+      "title": "Moss and Lichen"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/native-meadow-grass.html",
+    "title": "Native Meadow Grass"
+  },
+  "next": {
+    "href": "/landscape/espaliered-fruit-trees.html",
+    "title": "Espaliered Fruit Trees"
+  },
+  "suppliers": []
+}

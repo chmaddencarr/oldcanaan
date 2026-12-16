@@ -1,0 +1,99 @@
+{
+  "number": 22,
+  "title": "Sand-Finish Stucco",
+  "archiveTitle": "Sand-Finish Stucco",
+  "navTitle": "Sand-Finish Stucco",
+  "slug": "sand-finish-stucco",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2026-04-13",
+  "dateModified": "2026-04-13",
+  "subtitle": "Where stucco belongs in New England, and where it does not.",
+  "description": "Sand-finish stucco for traditional New England buildings — the narrow correct applications and why it is not the regional default exterior finish.",
+  "docTitle": "Sand-Finish Stucco — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/sand-finish-stucco.html",
+  "path": "paints-finishes/sand-finish-stucco.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-foundation.jpg",
+  "photo": {
+    "src": "/images/fieldstone-foundation.jpg",
+    "alt": "Sand-Finish Stucco — Old Canaan Building Materials",
+    "caption": "Sand-finish stucco, Tudor Revival detail — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Stucco is not a New England material in the way clapboard, shingle, and stone are. It appears on specific building types from specific periods — Tudor Revival, Mediterranean Revival, some Arts and Crafts work — and on those buildings, correctly detailed sand-finish stucco is appropriate. Applied broadly as a general exterior finish on a traditional New England house, it is a regional and historical mismatch."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Traditional three-coat sand-finish stucco has a textured, slightly irregular surface with visible sand grain, distinct from the smoother synthetic stucco (EIFS) common in contemporary construction. The texture and the way it catches light at an angle is part of what reads as authentic versus synthetic."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Traditional stucco is a three-coat system — scratch coat, brown coat, and a sand-finish or other textured finish coat — applied over wood or metal lath, using Portland cement-lime stucco mix. This is distinct from EIFS (Exterior Insulation and Finish System), a foam-backed synthetic system that mimics stucco's appearance but behaves very differently, particularly regarding moisture management."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Traditional cement stucco is durable and breathable when correctly detailed with appropriate flashing and weep details. It cracks with building movement and requires periodic patching matched to the existing texture and color. EIFS, by contrast, can trap moisture catastrophically if water penetrates behind the foam backing, a well-documented failure mode in residential EIFS installations from the 1990s and 2000s."
+      ]
+    },
+    {
+      "label": "Why It's Right (Narrowly)",
+      "paragraphs": [
+        "Sand-finish stucco is correct on Tudor Revival, Spanish/Mediterranean Revival, and certain Arts and Crafts buildings in New England, where it is the historically specified exterior material. It is not correct as a general substitute for clapboard or shingle on Colonial, Federal, or Greek Revival buildings, where it has no historical basis in the region."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From masonry and stucco contractors experienced in traditional three-coat application — not all stucco contractors work in traditional cement stucco versus the more common synthetic systems. Specify three-coat cement stucco explicitly and confirm the contractor's experience with traditional (not EIFS) systems."
+      ]
+    }
+  ],
+  "standard": "Traditional three-coat Portland cement-lime stucco, sand finish, over wood or metal lath, for Tudor Revival, Mediterranean Revival, and select Arts and Crafts buildings in New England where stucco is the historically correct exterior material. Not appropriate as a general substitute for clapboard or shingle siding on Colonial, Federal, or Greek Revival buildings.",
+  "faqs": [
+    {
+      "question": "Is stucco appropriate for a Colonial-style house in Connecticut?",
+      "answer": "No. Stucco has no historical basis on Colonial, Federal, or Greek Revival buildings in New England. Clapboard, shingle, or appropriate masonry are the correct materials for those building types."
+    },
+    {
+      "question": "What is the difference between traditional stucco and EIFS?",
+      "answer": "Traditional stucco is a cement-based three-coat system applied over lath, breathable and repairable. EIFS is a foam insulation board with a thin synthetic coating, prone to trapping moisture if the water management detailing fails — a documented and serious problem in many residential EIFS installations."
+    },
+    {
+      "question": "My Tudor Revival house has cracked stucco. Should I replace it with EIFS for better performance?",
+      "answer": "No. Traditional stucco cracking is normal and repairable with matched patching. Replacing it with EIFS changes the building's material authenticity and introduces EIFS's own well-documented moisture risks. Repair the original stucco system instead."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/fieldstone.html",
+      "category": "Stone & Gravel",
+      "title": "Fieldstone"
+    },
+    {
+      "href": "/wood-exteriors/clapboard.html",
+      "category": "Wood Exteriors",
+      "title": "Painted Clapboard"
+    },
+    {
+      "href": "/paints-finishes/exterior-masonry-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Exterior Masonry Paint"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/faux-graining.html",
+    "title": "Faux Graining and Marbleizing"
+  },
+  "next": {
+    "href": "/landscape/privet-hedging.html",
+    "title": "Privet Hedging"
+  },
+  "suppliers": []
+}

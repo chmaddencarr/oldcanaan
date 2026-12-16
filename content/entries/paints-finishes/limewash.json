@@ -1,0 +1,99 @@
+{
+  "number": 6,
+  "title": "Limewash",
+  "archiveTitle": "Limewash",
+  "navTitle": "Limewash",
+  "slug": "limewash",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2024-08-19",
+  "dateModified": "2024-08-19",
+  "subtitle": "The refined lime finish for plaster and dressed masonry.",
+  "description": "Limewash — lime putty and water — for interior plaster and exterior dressed masonry in traditional New England buildings. The finish the plaster wall was built to receive.",
+  "docTitle": "Limewash — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/limewash.html",
+  "path": "paints-finishes/limewash.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Limewash is whitewash's more refined cousin. Where whitewash is utility — the barn wall, the cellar, the rough stone — limewash is finish. It is used on interior plaster, on dressed brick and stone, on the smooth masonry faces of formal buildings. The preparation is different, the application is more controlled, and the result is a surface with more depth and variation than any film-forming paint."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The character of limewash is translucency and variation. Unlike paint, which covers the substrate, limewash lets the substrate read through. On plaster, you see the slight irregularity of the float finish. On brick, you see the individual bricks through a veil of white. Multiple coats build depth without opacity. The color has a quality that latex paint cannot reproduce, because the depth comes from layers of translucent material rather than a single opaque film."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Limewash is made from lime putty — hydrated lime that has been soaked in water for a minimum of several weeks, developing a creamy, plastic consistency. The putty is thinned with water to a translucent consistency and applied in multiple thin coats to plaster, brick, or stone. Pigments for limewash must be alkali-stable — earth pigments (ochres, siennas, umbers) are the traditional choice. Limewash is available commercially from Portola Paints and Romabio, which produce pre-mixed limewash products appropriate for both interior and exterior applications."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Limewash breathes — it is highly vapor-permeable and does not trap moisture in the substrate the way film-forming paints can. On old plaster walls with inherent moisture movement, this is the correct finish because it accommodates the wall's behavior rather than fighting it."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Limewash is the historically correct interior finish for plastered walls in New England buildings from the Colonial period through the mid-19th century. On historic buildings undergoing restoration, it is the appropriate re-specification. On new traditional buildings, it produces an interior character that latex paint — however carefully colored — cannot replicate."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From specialty suppliers: Romabio (imported Italian limewash products), Portola Paints, or traditional lime putty and earth pigments from masonry suppliers. Application requires preparation and technique — thin coats, damp substrate, specific brush types."
+      ]
+    }
+  ],
+  "standard": "Lime putty limewash, alkali-stable earth pigment if color is required, applied in three to five thin coats to damp plaster or dressed masonry, for interior and exterior finish on traditional New England buildings. Commercially prepared limewash acceptable where consistency and availability are priorities. This is the finish the plaster wall was built to receive.",
+  "faqs": [
+    {
+      "question": "Can limewash be applied over existing latex paint?",
+      "answer": "No — not successfully. Limewash requires a porous substrate to bond. Latex paint seals the surface and prevents penetration. Existing latex must be removed or the wall re-plastered before limewash application."
+    },
+    {
+      "question": "What is the difference between limewash and Venetian plaster?",
+      "answer": "Limewash is a thinned lime putty wash applied to a substrate. Venetian plaster (marmorino or grassello) is a lime-and-marble-dust plaster applied in thin coats and burnished to a smooth, polished surface. Limewash has a soft, matte, slightly varied surface. Venetian plaster has a smooth, marble-like surface with depth."
+    },
+    {
+      "question": "What colors are available in limewash?",
+      "answer": "Any color achievable with alkali-stable pigments — primarily earth pigments: yellow ochre, raw sienna, burnt sienna, raw umber, burnt umber, red iron oxide. These produce warm, complex colors that are difficult to replicate in synthetic pigments. The traditional New England lime interior palette is warm whites, off-whites, and soft ochres."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/whitewash.html",
+      "category": "Paints & Finishes",
+      "title": "Whitewash"
+    },
+    {
+      "href": "/paints-finishes/milk-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Milk Paint"
+    },
+    {
+      "href": "/paints-finishes/pointing-mortar.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/whitewash.html",
+    "title": "Whitewash"
+  },
+  "next": {
+    "href": "/paints-finishes/exterior-wood-stain.html",
+    "title": "Exterior Wood Stain"
+  },
+  "suppliers": []
+}

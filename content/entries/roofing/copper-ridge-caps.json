@@ -1,0 +1,99 @@
+{
+  "number": 9,
+  "title": "Copper Ridge Caps",
+  "archiveTitle": "Copper Ridge Caps",
+  "navTitle": "Copper Ridge Caps",
+  "slug": "copper-ridge-caps",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2025-10-20",
+  "dateModified": "2025-10-20",
+  "subtitle": "The detail at the peak, done in the material that belongs there.",
+  "description": "Copper ridge caps for slate and cedar shingle roofing — the correct specification at the ridge of a traditional New England roof.",
+  "docTitle": "Copper Ridge Caps — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/copper-ridge-caps.html",
+  "path": "roofing/copper-ridge-caps.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The ridge of a roof is the highest point of the water management system — the last line before the two slopes separate. A ridge cap that fails allows water into the structure at the peak. On a slate or cedar shingle roof, the ridge cap should be in a material that matches the durability of the primary roofing surface. Copper is that material."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A copper ridge cap runs the full length of the ridge, formed into an inverted V profile that covers the junction of the two roof slopes. On a slate roof, it is set over the top course of slates on each side. On a cedar shingle roof, it covers the top courses of shingles. The copper reads as a bright line at the ridge when new, darkening with patina over years to blend with the roof surface."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Ridge cap copper for a residential roof is 16-ounce cold-rolled copper, formed to the specific pitch of the roof and the ridge angle. It is installed in sections of 8 to 10 feet, lapped a minimum of 4 inches at each joint, secured with copper cleats that allow thermal movement. A continuous ridge cap is not field-formed in single pieces — it is fabricated in manageable lengths."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Copper ridge caps perform for 50 to 75 years or more, consistent with the life of the copper gutter and flashing system. The primary maintenance item is the lap joints — inspect them every 10 years and resolder any that have opened. The copper itself does not fail."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Copper ridge caps are correct on slate and cedar shingle roofs because they last as long as the roof below them. An asphalt or painted metal ridge cap on a slate roof requires replacement every 20 to 30 years. A copper ridge cap does not."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through the sheet metal contractor installing or maintaining the roof. Specify 16-ounce copper, lap joints soldered, copper cleats for attachment. This is a standard item for any sheet metal contractor who works in copper."
+      ]
+    }
+  ],
+  "standard": "Sixteen-ounce copper ridge cap, lapped 4-inch minimum at joints, joints soldered, copper cleat attachment for thermal movement, at the ridge of all slate and cedar shingle roofs on traditional New England buildings. This is the correct material at the highest and most vulnerable point of the roof.",
+  "faqs": [
+    {
+      "question": "Can I use a metal ridge cap that is painted to look like copper?",
+      "answer": "No. Painted metal ridge caps last 20 to 30 years. Copper lasts 50 to 75 years. On a slate roof that will last 100 years, a painted metal ridge cap requires replacement once or twice during the slate's life. Specify copper."
+    },
+    {
+      "question": "How wide should a copper ridge cap be?",
+      "answer": "Wide enough to cover 4 inches of slate or shingle on each side of the ridge. For a steep roof, a wider cap is needed. The exact width is determined by the roof pitch and the coverage requirement — ask the sheet metal contractor to calculate the correct flat width for the specific roof."
+    },
+    {
+      "question": "Does the ridge cap sit on top of the shingles or does the shingles go under it?",
+      "answer": "The top course of shingles or slates on each side is installed first, then the ridge cap covers them, lapping a minimum of 4 inches onto each slope. The ridge cap is the last element installed."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    },
+    {
+      "href": "/roofing/cedar-shingle-roofing.html",
+      "category": "Roofing",
+      "title": "Cedar Shingle Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/wood-shake-vs-shingle.html",
+    "title": "Wood Shake vs. Shingle"
+  },
+  "next": {
+    "href": "/roofing/flat-roof-materials.html",
+    "title": "Flat Roof Materials"
+  },
+  "suppliers": []
+}

@@ -1,0 +1,99 @@
+{
+  "number": 24,
+  "title": "Cast Stone",
+  "archiveTitle": "Cast Stone",
+  "navTitle": "Cast Stone",
+  "slug": "cast-stone",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2025-02-03",
+  "dateModified": "2025-02-03",
+  "subtitle": "The manufactured alternative, and when it is and is not acceptable.",
+  "description": "Cast stone for traditional New England buildings — what it is, where it belongs, and where natural stone is the only correct answer.",
+  "docTitle": "Cast Stone — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/cast-stone.html",
+  "path": "stone-gravel/cast-stone.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-steps.jpg",
+  "photo": {
+    "src": "/images/stone-steps.jpg",
+    "alt": "Cast Stone — Old Canaan Building Materials",
+    "caption": "Cast stone cornice detail — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Cast stone is concrete formed and finished to resemble natural stone. It has a legitimate place in traditional building — as a cost-effective substitute for carved limestone detail on buildings where the carved profile matters more than the material — and it has an illegitimate place, which is anywhere it is presented as natural stone rather than as what it is."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Good cast stone is difficult to distinguish from natural limestone at conversational distance. The color is consistent — more consistent than natural stone, which is one of the tells. The texture is slightly smoother than natural-cleft stone. At close range, the absence of natural crystalline structure is visible to a trained eye. Over time, it weathers differently than natural stone."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Cast stone is a precast concrete product using white Portland cement, fine aggregate, and mineral pigments to produce a material that approximates the appearance of natural limestone or sandstone. It is manufactured by companies specializing in architectural precast concrete and is available in virtually any profile — sills, lintels, quoins, keystones, cornices, balusters. ASTM C1364 governs the standard for architectural cast stone."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Cast stone is durable but less so than granite in New England freeze-thaw conditions. Properly manufactured and installed cast stone performs well for decades. Improperly manufactured material — insufficient cement content, inadequate curing — spalls in freeze-thaw. It is more vulnerable at thin sections and sharp arrises than natural stone."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Cast stone is acceptable on new traditional construction where carved limestone profiles are required and budget does not support natural limestone. It is not acceptable as a substitute for natural stone on historic restoration work, and it is not acceptable presented as natural stone."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From architectural precast manufacturers. Specify ASTM C1364, color to match specified natural stone, air-void content not to exceed 5 percent. Request samples wet and dry before specifying."
+      ]
+    }
+  ],
+  "standard": "Cast stone per ASTM C1364 for decorative profiles — sills, lintels, keystones, quoins — on new traditional construction where natural limestone is not in the budget. Not acceptable as a substitute for natural stone on historic restoration work. Not acceptable presented as natural stone. The profile is what cast stone provides. The material is what natural stone provides.",
+  "faqs": [
+    {
+      "question": "Is cast stone the same as precast concrete?",
+      "answer": "Cast stone is a specific type of precast concrete manufactured to approximate natural stone in appearance. Standard precast concrete is grey Portland cement and aggregate, not finished to resemble stone. Cast stone uses white cement, fine aggregate, and pigments to produce a stone-like appearance."
+    },
+    {
+      "question": "Can cast stone be used for exterior window sills in New England?",
+      "answer": "Yes, if correctly specified per ASTM C1364 and properly installed with positive drainage slope. The sill must shed water — a minimum 1/8-inch per foot slope to the exterior. Cast stone sills with insufficient slope pool water and deteriorate at the mortar joint."
+    },
+    {
+      "question": "How do I tell cast stone from natural limestone?",
+      "answer": "Consistency of color and texture is the primary tell. Natural limestone has slight color variation and a visible crystalline or oolitic structure. Cast stone is more uniform. At arrises and thin sections, cast stone tends to show fine surface cracking over time that natural limestone does not."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/limestone.html",
+      "category": "Stone & Gravel",
+      "title": "Limestone"
+    },
+    {
+      "href": "/stone-gravel/brownstone.html",
+      "category": "Stone & Gravel",
+      "title": "Brownstone"
+    },
+    {
+      "href": "/stone-gravel/granite-sills.html",
+      "category": "Stone & Gravel",
+      "title": "Granite Sills and Lintels"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/bluestone-stair-treads.html",
+    "title": "Bluestone Stair Treads"
+  },
+  "next": {
+    "href": "/stone-gravel/granite-curbing.html",
+    "title": "Granite Curbing"
+  },
+  "suppliers": []
+}

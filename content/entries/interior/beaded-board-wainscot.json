@@ -1,0 +1,99 @@
+{
+  "number": 3,
+  "title": "Beaded Board Wainscot",
+  "archiveTitle": "Beaded Board Wainscot",
+  "navTitle": "Beaded Board Wainscot",
+  "slug": "beaded-board-wainscot",
+  "category": "interior",
+  "categoryLabel": "Interior",
+  "publishDate": "2025-11-24",
+  "dateModified": "2025-11-24",
+  "subtitle": "The interior wall treatment of traditional New England service rooms.",
+  "description": "Beaded board wainscot for traditional New England interiors — correct profile, height, and application in kitchens, mudrooms, and informal rooms.",
+  "docTitle": "Beaded Board Wainscot — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/interior/beaded-board-wainscot.html",
+  "path": "interior/beaded-board-wainscot.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Beaded board wainscot is the interior wall treatment of traditional New England utility rooms — the kitchen, the buttery, the mud room, the back entry. It is applied from baseboard to a chair rail height of 36 to 48 inches, providing a painted, durable lower wall surface that resists damage from chairs, furniture, and the general activity of a working room. It is not a formal treatment. It belongs in informal rooms, and its informality is part of its character."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Beaded board is a series of narrow boards with a small bead — a rounded vertical groove — at each edge, applied side by side vertically so the beads align at each joint. Painted, the beads read as a subtle rhythm of vertical shadow lines. The surface is flat between beads. The scale is small — a 3\" or 4\" face width with a 1/8\" bead. It reads as texture rather than as individual boards."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Beaded board for wainscot is clear white pine, 3/4\" thick, in 3\" or 4\" face widths with a routed bead at each edge. It is available as stock molding from lumber yards. It is applied over a horizontal nailer at baseboard height and at chair rail height, with a chair rail molding capping the top of the wainscot and the baseboard at the bottom. Standard wainscot height: 36\" in formal applications, 42\" to 48\" in utility rooms."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Painted beaded board wainscot is durable and easy to clean. The small bead detail is a paint-collection point and requires care to maintain a clean, crisp appearance. Oil-based alkyd paint on beaded board wainscot is the correct specification — it provides a harder, more washable surface than latex."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Beaded board wainscot is the historically correct interior wall treatment for service areas, kitchens, mudrooms, and informal dining rooms in traditional New England houses from the Colonial period through the early 20th century. In formal parlors and dining rooms, plaster walls without wainscot or with a raised panel wainscot are correct."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From lumber yards as stock molding — available in clear pine or finger-jointed pine. Specify clear for the highest quality. Also available as medium-density fiberboard (MDF) in the same profile — MDF is acceptable for a painted application where dimensional stability and paint adhesion are priorities."
+      ]
+    }
+  ],
+  "standard": "Clear white pine beaded board, 3-1/4\" face width, 3/4\" thick, with chair rail cap and base molding, painted with oil-based alkyd enamel, for wainscot in kitchens, mudrooms, and informal rooms in traditional New England buildings. Height: 36 inches in informal rooms, 42 to 48 inches in utility areas. Not appropriate in formal parlors and dining rooms.",
+  "faqs": [
+    {
+      "question": "What is the correct height for beaded board wainscot?",
+      "answer": "Thirty-six inches in informal dining rooms and kitchens where chair back height determines the rail location. Forty-two to forty-eight inches in mudrooms and utility areas where higher protection is practical. The chair rail cap should be at or slightly above the height where chair backs contact the wall."
+    },
+    {
+      "question": "Should beaded board wainscot be applied directly to the wall or over a frame?",
+      "answer": "Over a frame if the wall behind it is uneven — horizontal nailers at the top and bottom of the wainscot field, plus intermediate nailers if needed, provide a flat nailing surface. Over the wall directly if the wall is flat and plumb. The wainscot must be flat and plumb regardless of what is behind it."
+    },
+    {
+      "question": "Can I use MDF beaded board instead of pine?",
+      "answer": "Yes, for a painted application. MDF takes paint very smoothly, does not show grain telegraphing, and is dimensionally stable. It is not appropriate in areas subject to moisture — mudrooms with wet floors, bathrooms — because it swells and deteriorates when wet. For a dry interior application that will be painted, MDF is a correct choice."
+    }
+  ],
+  "related": [
+    {
+      "href": "/interior/plaster-walls.html",
+      "category": "Interior",
+      "title": "Plaster Walls — Three-Coat System"
+    },
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    }
+  ],
+  "previous": {
+    "href": "/interior/plaster-walls.html",
+    "title": "Plaster Walls — Three-Coat System"
+  },
+  "next": {
+    "href": "/interior/interior-shutters.html",
+    "title": "Interior Shutters"
+  },
+  "suppliers": []
+}

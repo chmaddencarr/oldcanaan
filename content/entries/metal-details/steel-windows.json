@@ -1,0 +1,99 @@
+{
+  "number": 5,
+  "title": "Steel Windows",
+  "archiveTitle": "Steel Windows",
+  "navTitle": "Steel Windows",
+  "slug": "steel-windows",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2024-06-17",
+  "dateModified": "2024-06-17",
+  "subtitle": "The thin profile, the deep shadow, and why it belongs on certain buildings.",
+  "description": "Steel windows for New England buildings — Hope's Windows and Crittall, the correct applications, and why they are not universal.",
+  "docTitle": "Steel Windows — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/steel-windows.html",
+  "path": "metal-details/steel-windows.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The steel window is the thinnest window that exists. No wood frame, no vinyl extrusion, no aluminum unit achieves the sightline of a steel window — the slim profile that divides light from light with almost nothing, that lets the glass dominate, that casts a shadow line so fine it nearly disappears. On the right building, a steel window is irreplaceable. On the wrong building, it reads as an affectation."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The frame is thin — 1 to 1.5 inches of visible frame at the face, compared to 2.5 to 3 inches for a typical wood window. The profile is sharp-edged and flat. The glass sits nearly flush with the face of the frame. In dark colors — black, dark bronze, dark grey — the frame almost disappears against the glass. The shadow the muntin casts in raking light is a thin, crisp line."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Architectural steel windows are hot-rolled or cold-rolled steel profiles, typically 1-inch to 1.5-inch face width, with thermal break or without depending on energy performance requirements. Contemporary reproductions include Crittall (still manufactured in England), Hope's Windows (manufactured in Jamestown, New York), and several European manufacturers. For traditional New England work, Hope's Windows is the correct domestic source."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Steel windows without thermal break are subject to interior condensation in cold climates — this is a known limitation of original steel windows. Contemporary steel windows with thermal break address this significantly. Steel must be painted — the factory primer and finish coat require maintenance on a longer cycle than wood but are not indefinite. Rust at paint failures is the primary maintenance concern."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Steel windows are correct on industrial and commercial buildings of the early 20th century, on Moderne and International Style residential buildings, and on traditional buildings where a specific historical record documents their original use. They are not correct as a universal substitute for wood windows on Colonial, Federal, or vernacular New England buildings."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through Hope's Windows (Jamestown, NY) for domestic manufacture, or Crittall for imported English steel windows. Both manufacture to custom size. Lead time is significant — 16 to 26 weeks is typical. Specify finish: factory prime and paint in a specified color, typically black or dark bronze."
+      ]
+    }
+  ],
+  "standard": "Hope's Windows or Crittall steel windows, thermal break, factory prime and paint in black or dark bronze, for industrial, Moderne, and early 20th century commercial and residential buildings in New England where steel windows are historically documented or stylistically correct. Not appropriate as a substitute for wood windows on Colonial and Federal period buildings.",
+  "faqs": [
+    {
+      "question": "Are steel windows appropriate for a Colonial Revival house in Connecticut?",
+      "answer": "Generally no. Colonial and Federal period buildings used wood sash with relatively wide muntin profiles. The steel window's thin profile reads as 20th century industrial, not 18th century domestic. Steel windows are correct on buildings from the 1920s to 1960s — bungalows, Moderne houses, converted industrial buildings."
+    },
+    {
+      "question": "How do you maintain steel windows?",
+      "answer": "Inspect the paint finish annually. Address any rust spots immediately — wire brush the affected area, prime with a rust-inhibiting primer, and finish with an oil-based paint matched to the original color. A full repaint every 10 to 15 years, with thorough surface preparation, is the correct maintenance cycle."
+    },
+    {
+      "question": "What is the difference between steel windows and aluminum windows?",
+      "answer": "Steel windows have thinner profiles than aluminum because steel is stronger at smaller cross-sections. The visual result is a finer, crisper frame with a more precise shadow line. For buildings where the thin steel profile is the specification, aluminum is not a substitute."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/bronze-hardware.html",
+      "category": "Metal Details",
+      "title": "Bronze Hardware"
+    },
+    {
+      "href": "/metal-details/zinc.html",
+      "category": "Metal Details",
+      "title": "Zinc"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/zinc.html",
+    "title": "Zinc"
+  },
+  "next": {
+    "href": "/metal-details/bronze-hardware.html",
+    "title": "Bronze Hardware"
+  },
+  "suppliers": []
+}

@@ -1,0 +1,99 @@
+{
+  "number": 11,
+  "title": "Trim Boards",
+  "archiveTitle": "Trim Boards",
+  "navTitle": "Trim Boards",
+  "slug": "trim-boards",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2024-05-06",
+  "dateModified": "2024-05-06",
+  "subtitle": "The profiles that give a building its face.",
+  "description": "Exterior trim boards for traditional New England buildings — 5/4 white pine, correct profiles, and why thickness is the most overlooked specification.",
+  "docTitle": "Trim Boards — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/trim-boards.html",
+  "path": "wood-exteriors/trim-boards.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "Trim Boards — Old Canaan Building Materials",
+    "caption": "Five-quarter white pine exterior trim, Federal-period house — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Trim is the face of the building. The corner boards, the window casings, the frieze, the rake, the water table — these are the elements that define whether a building looks like itself or like an approximation of itself. The profiles matter. The material matters. The thickness matters. A building with thin, flat trim boards reads differently from one with 5/4 stock correctly profiled, and the difference is visible from across the street."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Painted white or off-white in most traditional New England applications. The trim stands slightly proud of the clapboard or shingle siding behind it. Its edge profiles — the ogee on a window casing, the crown on a cornice, the quarter-round on a water table — cast shadows that define the building's facade. The depth of those shadows depends on the thickness of the trim and the complexity of the profile. Flat trim casts no shadow. It reads as applied ornament rather than built architecture."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Exterior trim boards in the New England tradition are milled from clear white pine (Pinus strobus) in 5/4 thickness (actual 1-1/16\") for flat boards and casings. Standard profiles for traditional buildings: flat casing with back band, 3-1/2\" to 4-1/2\" face width; corner boards 3-1/2\" to 5-1/2\" face, square or with a small bead; frieze board flat or with a small ogee at the top; rake board follows the roof pitch with a bed mold below. All profiles derived from classical orders at a domestic scale."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "White pine trim, properly primed and painted, performs well in New England exterior conditions. It must be back-primed — sealed on all faces including the back and end grain — before installation. It expands and contracts with moisture and must be nailed with appropriate allowance for movement. Paint failures on exterior trim almost always trace back to unpainted back faces or unprimed end grain allowing moisture in."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "5/4 clear white pine trim with appropriate profiles is the historically correct specification for New England buildings from the Colonial period through the early 20th century. 3/4\" flat trim — which is what most builders use today — produces a thin, shadowless facade. The extra thickness, correctly profiled, is what makes the difference between a building that looks built and one that looks assembled."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Order 5/4 clear white pine from a lumber yard that stocks it — not all do. For complex profiles, work with a local millwork shop that can produce custom profiles from clear stock. Standard profiles (ogee, beaded edge, back band) are often available as stock moldings. Prime all trim on all faces before it leaves the shop or yard."
+      ]
+    }
+  ],
+  "standard": "Clear eastern white pine, 5/4 stock, for all exterior trim boards on traditional New England residential buildings. Back-prime all faces before installation. Window casings minimum 3-1/2\" face width with back band or edge profile. Corner boards minimum 3-1/2\" face, square with small bead. Do not use 3/4\" stock for exterior trim on a traditional building. The shadow the profile casts is the point.",
+  "faqs": [
+    {
+      "question": "What is the correct thickness for exterior trim boards on a traditional New England house?",
+      "answer": "5/4 stock, which mills to approximately 1-1/16\" actual thickness. This is the historical standard and produces the shadow lines and visual weight appropriate for a traditional building. Three-quarter inch trim is too thin and reads as contemporary regardless of profile. On a building where the details matter, specify 5/4."
+    },
+    {
+      "question": "Should I use PVC trim instead of wood?",
+      "answer": "PVC cellular trim is dimensionally stable and does not rot. On a historically sensitive building, clear white pine correctly painted is the appropriate specification. On a new building where maintenance reduction is the priority, PVC is a reasonable choice if the profiles are correctly sized and specified."
+    },
+    {
+      "question": "What profiles are correct for a Federal-period New England house?",
+      "answer": "Flat casing with a back band or beaded edge, 3-1/2\" to 4\" face width, at windows and doors. Corner boards 4\" to 5\" face, typically flat with a small beaded edge. Cornice built up from bed mold, frieze, and fascia. The Federal period is characterized by delicacy and precision, not mass."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/wood-exteriors/clapboard.html",
+      "category": "Wood Exteriors",
+      "title": "Clapboard"
+    },
+    {
+      "href": "/wood-exteriors/exterior-shutters.html",
+      "category": "Wood Exteriors",
+      "title": "Exterior Shutters"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/wood-shingle-siding.html",
+    "title": "Wood Shingle Siding"
+  },
+  "next": {
+    "href": "/wood-exteriors/cedar-fence-posts.html",
+    "title": "Cedar Fence Posts"
+  },
+  "suppliers": []
+}

@@ -1,0 +1,102 @@
+{
+  "number": 13,
+  "title": "Native Ferns",
+  "archiveTitle": "Native Ferns",
+  "navTitle": "Native Ferns",
+  "slug": "native-ferns",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2025-09-01",
+  "dateModified": "2025-09-01",
+  "subtitle": "The ground layer that belongs under the trees and at the wall base.",
+  "description": "Native ferns for traditional New England landscape — species by condition, planting, and the specific roles each fills in the garden.",
+  "docTitle": "Native Ferns — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/native-ferns.html",
+  "path": "landscape/native-ferns.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Ferns are the correct ground layer under trees, at the base of stone walls, in the shade of north-facing foundation plantings, and in the transition between the maintained garden and the woodland edge. They are not alternative groundcovers. They are the plant that does what no other plant does in these conditions — covers the ground beautifully in deep shade, survives New England winters, and returns without attention every spring."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "New England native ferns range from the delicate, lacy fronds of the maidenhair fern to the bold, upright fronds of the cinnamon fern, from the dense, spreading hay-scented fern to the evergreen, dark Christmas fern. Each has a distinct character and belongs in distinct conditions. Together they provide a varied, complex ground layer that reads as natural without being wild."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Key native ferns for Connecticut and New England landscapes by condition. Full shade, moist: cinnamon fern (Osmundastrum cinnamomeum) — 3 to 4 feet, dramatic upright form; royal fern (Osmunda regalis) — 4 to 6 feet, for wet conditions. Part shade, average: interrupted fern (Osmunda claytoniana), ostrich fern (Matteuccia struthiopteris) — aggressive spreader, use where coverage is desired. Full shade, dry: Christmas fern (Polystichum acrostichoides) — evergreen, very tolerant of dry shade; wood fern (Dryopteris marginalis). Sun to part shade, dry: hay-scented fern (Dennstaedtia punctilobula) — aggressive spreader, correct for slope coverage."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Native ferns require establishment watering for the first season and essentially no irrigation after that. They are not browsed by deer. They require no fertilizer, no pest management, and no winter protection. They die back to the ground in fall and return in spring. The evergreen species — Christmas fern, wood fern — retain their fronds through winter, providing ground cover year-round."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Native ferns in their correct conditions require less maintenance than any cultivated groundcover and provide more ecological value than any non-native plant in the same role. They are the correct choice for difficult shaded areas where turf grass will not grow and where cultivated groundcovers require ongoing maintenance to survive."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From native plant nurseries — Native Plant Trust, Prides Corner Farms, and Broken Arrow Nursery (Hamden, CT) carry a wide range. Specify Connecticut or New England ecotype for best establishment."
+      ]
+    }
+  ],
+  "standard": "Native ferns in species appropriate to the specific light and moisture conditions of each planting area, for shaded ground layer planting in traditional New England landscape. Connecticut ecotype plant material. No fertilizer, no irrigation after establishment, no winter protection required. The correct fern in the correct condition is one of the most maintenance-free landscape investments available.",
+  "faqs": [
+    {
+      "question": "What fern works in dry shade in Connecticut?",
+      "answer": "Christmas fern (Polystichum acrostichoides) is the most reliable fern for dry, full shade in Connecticut. It is evergreen, very slow to spread, and tolerates the driest conditions of any native fern. Wood fern (Dryopteris marginalis) is a second option for dry shade."
+    },
+    {
+      "question": "Will deer eat native ferns?",
+      "answer": "No. Native ferns are not browsed by deer in Connecticut. This is one of their significant practical advantages in an area with high deer pressure."
+    },
+    {
+      "question": "Can I transplant ferns from my own property?",
+      "answer": "Yes, with care. Transplant in early spring before the fronds unfurl, taking as much of the root mass as possible. Water well after transplanting. Most native ferns transplant successfully if moved at the right time."
+    }
+  ],
+  "related": [
+    {
+      "href": "/landscape/stone-walls-landscape.html",
+      "category": "Landscape",
+      "title": "Stone Walls in the Landscape"
+    },
+    {
+      "href": "/landscape/native-meadow-grass.html",
+      "category": "Landscape",
+      "title": "Native Meadow Grass"
+    },
+    {
+      "href": "/roofing/moss-and-lichen.html",
+      "category": "Roofing",
+      "title": "Moss and Lichen on Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/topiary.html",
+    "title": "Topiary — Yew and Hornbeam"
+  },
+  "next": {
+    "href": "/landscape/climbing-hydrangea.html",
+    "title": "Climbing Hydrangea on Masonry"
+  },
+  "suppliers": [
+    "Native Plant Trust",
+    "Broken Arrow Nursery"
+  ]
+}

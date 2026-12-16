@@ -1,0 +1,99 @@
+{
+  "number": 8,
+  "title": "Built-In Cabinetry — Material Specification",
+  "archiveTitle": "Built-In Cabinetry — Material Specification",
+  "navTitle": "Built-In Cabinetry",
+  "slug": "built-in-cabinetry",
+  "category": "interior",
+  "categoryLabel": "Interior",
+  "publishDate": "2026-06-15",
+  "dateModified": "2026-06-15",
+  "subtitle": "The cabinetry that belongs to the room, not to a kitchen catalog.",
+  "description": "Built-in cabinetry material specification for traditional New England interiors — correct wood species, construction, and finish for cabinetry that reads as architecture.",
+  "docTitle": "Built-In Cabinetry — Material Specification — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/interior/built-in-cabinetry.html",
+  "path": "interior/built-in-cabinetry.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Built-In Cabinetry — Material Specification — Old Canaan Building Materials",
+    "caption": "Painted built-in cabinetry, library or dining room — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Built-in cabinetry in a traditional New England interior — flanking a fireplace, lining a dining room wall, fitted into a library — should read as part of the room's architecture, not as furniture or as a kitchen-grade product installed in an unexpected location. The material and construction specification that achieves this is different from standard kitchen cabinetry, even when the function is similar."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Correctly specified built-in cabinetry uses face-frame construction (visible structural frame around each door and drawer opening) rather than the frameless \"European\" style common in contemporary kitchens, because face-frame construction matches the proportions and shadow lines of historic millwork. Painted finishes, applied as carefully as the room's trim, are standard; stained wood is appropriate only where the room's other woodwork is also stained rather than painted."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Cabinet boxes and face frames in clear white pine or paint-grade hardwood (poplar is common for painted work), with raised or recessed panel doors matching the proportions of the room's other paneled woodwork, such as a raised panel wainscot if present. Cabinetry should be built in place or scribed precisely to the room's actual wall and ceiling conditions, not installed as a standardized modular unit with gaps filled by trim."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Built-in cabinetry that is genuinely integrated — scribed to the walls, ceiling, and floor, with consistent trim and base details matching the room — ages and performs as part of the building. Modular cabinetry installed with filler strips and visible gaps reads as furniture placed in the room rather than architecture built into it, regardless of the wood quality."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The distinction between architectural built-in cabinetry and installed furniture-grade cabinetry is almost entirely in the execution — face-frame construction, correct panel proportions matching the room, and precise on-site fitting — rather than in a fundamentally different material. Getting this right is what makes built-ins look like they were part of the original design rather than added later."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From a finish carpenter or millwork shop with specific experience in architectural built-ins, distinct from a kitchen cabinet installer. Provide room dimensions and have the cabinetry built to the actual field conditions rather than ordered to a standard modular system."
+      ]
+    }
+  ],
+  "standard": "Face-frame construction in clear white pine or paint-grade hardwood, with panel proportions matching the room's existing woodwork, built and scribed to actual field conditions rather than installed as a standardized modular system, for built-in cabinetry in traditional New England formal and informal rooms. Painted finish matching the room's trim unless the room's woodwork is stained.",
+  "faqs": [
+    {
+      "question": "Should built-in cabinetry match the kitchen cabinets in style?",
+      "answer": "Not necessarily, and often it should not. Built-ins in a library, dining room, or living room should match that room's architectural character — often a more traditional face-frame, paneled-door style — even if the kitchen elsewhere in the house uses a more contemporary cabinet style."
+    },
+    {
+      "question": "What is face-frame cabinet construction and why does it matter for traditional interiors?",
+      "answer": "Face-frame construction has a visible structural frame of solid wood around each door and drawer opening, matching the proportions and shadow lines of historic millwork and paneling. Frameless construction, common in modern kitchens, lacks this visible frame and reads as more contemporary."
+    },
+    {
+      "question": "Why does built-in cabinetry need to be scribed to the room rather than installed as a standard unit?",
+      "answer": "Older rooms rarely have perfectly square, plumb, and level walls, ceilings, and floors. Cabinetry built and fitted to the actual conditions sits tight against every surface without gaps or filler strips, which is what makes it read as integrated architecture rather than furniture placed in an imperfect space."
+    }
+  ],
+  "related": [
+    {
+      "href": "/interior/raised-panel-wainscot.html",
+      "category": "Interior",
+      "title": "Wainscot Paneling — Raised Panel"
+    },
+    {
+      "href": "/interior/interior-window-trim.html",
+      "category": "Interior",
+      "title": "Interior Window Trim"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    }
+  ],
+  "previous": {
+    "href": "/interior/raised-panel-wainscot.html",
+    "title": "Wainscot Paneling — Raised Panel"
+  },
+  "next": {
+    "href": "/interior/wood-stove-hearths.html",
+    "title": "Wood Stove Hearths"
+  },
+  "suppliers": []
+}

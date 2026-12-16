@@ -1,0 +1,99 @@
+{
+  "number": 26,
+  "title": "Gutter Boards and Built-In Gutters",
+  "archiveTitle": "Gutter Boards and Built-In Gutters",
+  "navTitle": "Gutter Boards and Built-In Gutters",
+  "slug": "built-in-gutters",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2026-02-16",
+  "dateModified": "2026-02-16",
+  "subtitle": "The wood gutter system hidden in the cornice, and what it asks of the owner.",
+  "description": "Built-in wood gutters on traditional New England buildings — how they work, why they fail, and the maintenance commitment they require.",
+  "docTitle": "Gutter Boards and Built-In Gutters — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/built-in-gutters.html",
+  "path": "wood-exteriors/built-in-gutters.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "Gutter Boards and Built-In Gutters — Old Canaan Building Materials",
+    "caption": "Built-in wood gutter, restored cornice detail — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Before hung copper and aluminum gutters became standard, many New England buildings — particularly Greek Revival and Italianate houses with wide, elaborate cornices — used built-in wood gutters: a trough formed directly into the cornice or eave structure, lined with metal, that carried water to downspouts without a visible hung gutter interrupting the cornice line. They are elegant when working and catastrophic when neglected."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A built-in gutter is invisible from the ground — the cornice presents a continuous, uninterrupted line with no separate gutter component visible. The trough is hidden within the cornice profile itself, typically lined with copper, lead-coated copper, or historically, lead sheet, sometimes with later replacements in rubber membrane or modern synthetic liners."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "The wood structure of a built-in gutter is typically heavy framing built into the cornice, sloped toward downspout outlets, lined with a waterproof metal membrane that turns up the sides and is sealed at all penetrations. Modern relining uses 16 to 20-ounce copper or an EPDM membrane system, depending on the specific cornice geometry and budget."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Built-in gutters fail catastrophically and expensively compared to hung gutters, because the failure happens inside the building structure rather than visibly outside it. A failed liner allows water directly into the cornice framing, fascia, and often the wall structure below, causing extensive rot before the problem becomes visible from inside or outside."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Built-in gutters are correct only where they already exist as an original architectural feature — they are not a system to retrofit onto a building that did not originally have them. On a building with an original built-in gutter system, maintaining and correctly relining it preserves an important architectural detail that a hung gutter would compromise."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Relining requires a roofing or sheet metal contractor with specific built-in gutter experience — this is a specialized repair, not a standard roofing task. Inspect built-in gutters annually and budget for liner replacement on a 20 to 30 year cycle depending on material."
+      ]
+    }
+  ],
+  "standard": "Sixteen to twenty-ounce copper relining, fully soldered with proper slope to downspout outlets, for built-in wood gutters on Greek Revival, Italianate, and other traditional New England buildings with original concealed gutter cornices. Annual inspection is mandatory — concealed failures cause extensive hidden damage before becoming visible.",
+  "faqs": [
+    {
+      "question": "How do I know if my house has a built-in gutter?",
+      "answer": "Look at the cornice from the ground — if there is no separate hung gutter visible and the cornice profile appears continuous and wide, the building likely has a built-in system. Confirm by accessing the attic or cornice space directly, or by having a roofer inspect."
+    },
+    {
+      "question": "Why did my built-in gutter fail without warning?",
+      "answer": "Because the failure occurs inside the building structure, away from view, water damage from a failed liner often goes unnoticed for years until it becomes severe enough to show through interior finishes or cause visible exterior staining. Annual inspection from the attic is the only reliable early detection method."
+    },
+    {
+      "question": "Can a built-in gutter be converted to a hung gutter?",
+      "answer": "Technically yes, but this changes the building's architectural profile and is not the correct decision on a building where the built-in gutter is an original character-defining feature. Repair and reline the existing system instead."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-gutters.html",
+      "category": "Metal Details",
+      "title": "Copper Gutters"
+    },
+    {
+      "href": "/metal-details/roof-flashing.html",
+      "category": "Metal Details",
+      "title": "Roof Flashing"
+    },
+    {
+      "href": "/metal-details/lead-roof-valleys.html",
+      "category": "Metal Details",
+      "title": "Lead Roof Valleys"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/exterior-wood-glue-epoxy.html",
+    "title": "Exterior Wood Glue and Epoxy Repair"
+  },
+  "next": {
+    "href": "/wood-exteriors/widows-walk.html",
+    "title": "Widow's Walk Construction"
+  },
+  "suppliers": []
+}

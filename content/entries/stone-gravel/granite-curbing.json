@@ -1,0 +1,101 @@
+{
+  "number": 25,
+  "title": "Granite Curbing",
+  "archiveTitle": "Granite Curbing",
+  "navTitle": "Granite Curbing",
+  "slug": "granite-curbing",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2025-02-10",
+  "dateModified": "2025-02-10",
+  "subtitle": "The edge that has defined New England streets for two centuries.",
+  "description": "Salvage granite curbing for driveways and landscape edges — dimensions, sources, and why it is the correct material at the driveway edge.",
+  "docTitle": "Granite Curbing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/granite-curbing.html",
+  "path": "stone-gravel/granite-curbing.html",
+  "imageUrl": "https://oldcanaan.com/images/front-door-granite.jpg",
+  "photo": {
+    "src": "/images/front-door-granite.jpg",
+    "alt": "Granite Curbing — Old Canaan Building Materials",
+    "caption": "Salvage granite curbing, driveway edge — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Granite curbing lines the streets of every old New England town. It defines the edge between road and sidewalk with a permanence that no concrete or asphalt alternative approaches. When municipalities replace it with poured concrete — which they do, for cost reasons — the salvage granite finds its way to stone yards and landscape contractors, where it belongs on driveway edges, terrace perimeters, and garden walls at traditional residential properties."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Granite curbing is a rectangular granite stone, typically 5 to 6 inches wide and 16 to 20 inches tall, with 6 to 10 inches exposed above grade and the rest buried as the foundation. The face is rock-split or sawn. The color is New England granite grey — blue-grey to silver, with the characteristic sparkle. Set at a driveway edge, it defines the boundary between the gravel surface and the lawn with the authority of something that was always there."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Standard New England granite curbing is 5\" x 16\" to 6\" x 20\" in cross-section, in lengths of 4 to 8 feet. It is set on a compacted gravel base with the face at or slightly above the adjacent paving surface. Salvage curbing from street replacement projects is the primary source and is often less expensive than new material while being identical in appearance and performance."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Granite curbing does not deteriorate. Individual pieces may shift with frost if the base is inadequate, but the stone itself is essentially permanent. Resetting shifted curbing is the primary maintenance task, on a cycle of decades."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Granite curbing at the driveway edge is the detail that separates a traditional New England property from a generic residential landscape. Steel edging is correct for garden beds. Granite curbing is correct where the edge carries real load — the edge of a driveway, the perimeter of a terrace, the border of a formal garden."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From stone yards that stock salvage curbing. Contact municipal public works departments in your area — they often sell salvage curbing directly when streets are reconstructed. Specify lengths and confirm the face finish is consistent within the order."
+      ]
+    }
+  ],
+  "standard": "Salvage or new New England granite curbing, 5-inch minimum width, set on compacted crusher run base with 6 inches of exposure above adjacent grade, for driveway edges, terrace perimeters, and formal garden borders at traditional New England residential properties. This is the material that defines the edge permanently.",
+  "faqs": [
+    {
+      "question": "Where can I find salvage granite curbing in Connecticut?",
+      "answer": "From stone yards throughout Connecticut that purchase salvage material from municipal street reconstruction projects. Ring's End and local masonry suppliers occasionally stock it. Contact your town or city public works department — some municipalities sell salvage curbing directly."
+    },
+    {
+      "question": "How deep should granite curbing be set?",
+      "answer": "A minimum of 8 to 10 inches below grade, on a compacted crusher run base. The curbing should be stable under vehicle impact at the driveway edge. Shallow-set curbing tips inward when struck."
+    },
+    {
+      "question": "Is new granite curbing available or only salvage?",
+      "answer": "Both. New granite curbing is available from quarries and stone fabricators. Salvage curbing is typically less expensive and often more character-rich — the weathered face of street-salvage curbing reads better than new sawn material in most traditional landscape applications."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    },
+    {
+      "href": "/stone-gravel/belgian-block.html",
+      "category": "Stone & Gravel",
+      "title": "Belgian Block"
+    },
+    {
+      "href": "/landscape/garden-edging.html",
+      "category": "Landscape",
+      "title": "Garden Edging"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/cast-stone.html",
+    "title": "Cast Stone"
+  },
+  "next": {
+    "href": "/stone-gravel/brownstone-restoration.html",
+    "title": "Brownstone Restoration Compound"
+  },
+  "suppliers": [
+    "Ring's End"
+  ]
+}

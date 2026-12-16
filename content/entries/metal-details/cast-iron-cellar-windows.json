@@ -1,0 +1,101 @@
+{
+  "number": 14,
+  "title": "Cast Iron Cellar Windows",
+  "archiveTitle": "Cast Iron Cellar Windows",
+  "navTitle": "Cast Iron Cellar Windows",
+  "slug": "cast-iron-cellar-windows",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2025-05-19",
+  "dateModified": "2025-05-19",
+  "subtitle": "The areaway window, below grade, in the material that belongs there.",
+  "description": "Cast iron cellar windows and window guards for traditional New England buildings — original function, replacement sources, and correct installation.",
+  "docTitle": "Cast Iron Cellar Windows — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/cast-iron-cellar-windows.html",
+  "path": "metal-details/cast-iron-cellar-windows.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The cast iron cellar window is one of the most overlooked original details on traditional New England houses. Set below grade in a granite-lined areaway, the cast iron frame and pivoting sash provide light and ventilation to the cellar while excluding vermin and providing a measure of security. When these windows are replaced with vinyl or aluminum, the building loses a detail that is both functional and historically specific."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Cast iron cellar windows are small — typically 12\" x 18\" to 18\" x 24\" overall — with a decorative cast iron frame, a pivoting or hinged cast iron sash, and either single-pane glass or an open grille for ventilation only. The frame is set in the foundation wall with the face flush with or slightly proud of the granite or fieldstone. The color is the standard architectural iron finish: black or dark grey."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Original cast iron cellar windows were manufactured by foundries throughout New England in the 19th century. Reproduction cast iron cellar windows are available from Robinson Iron and from specialty preservation hardware suppliers. For buildings where original windows are intact, repair — new glass, new paint, new weather-stripping — is the correct approach. For buildings where original windows are missing or beyond repair, reproduction cast iron is the correct replacement."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Cast iron cellar windows require painting on a cycle — the same as cast iron railings and hardware. Inspect annually, address rust spots immediately, full repaint every 10 to 15 years. The pivot or hinge mechanism should be lubricated annually. In cold climates, these windows should be fitted with an interior storm panel for the winter months."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The cast iron cellar window is the correct material for below-grade foundation openings on traditional New England buildings. Vinyl replacement windows, sized to fit the original opening, read as wrong immediately — the material is incorrect and the frame profile is incorrect."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Robinson Iron for reproduction cast iron cellar windows. Restoration Hardware occasionally stocks reproduction cast iron window guards. For original intact windows, a local blacksmith or ironwork shop can fabricate replacement sash in matching profiles."
+      ]
+    }
+  ],
+  "standard": "Cast iron cellar windows, black paint, in original or reproduction frame matching the period of the building, for below-grade foundation openings on traditional New England buildings. No vinyl or aluminum replacement. Repair original windows where they are intact. Reproduction cast iron where replacement is unavoidable.",
+  "faqs": [
+    {
+      "question": "Can cast iron cellar windows be repaired?",
+      "answer": "Yes. A blacksmith or ironwork shop can repair cracked cast iron frames (with the caveats about cast iron welding), replace broken glass, and fabricate replacement pivot or hinge mechanisms. If the frame is structurally sound, repair is always preferable to replacement."
+    },
+    {
+      "question": "What is an areaway?",
+      "answer": "The recessed space below grade, in front of a cellar window, that allows light and air to reach the window. Typically lined with granite or fieldstone in traditional New England construction, with a drain at the bottom to carry away rain and snowmelt. The areaway is part of the system and must drain to function."
+    },
+    {
+      "question": "How do I keep water out of my cellar areaway?",
+      "answer": "The areaway drain must be clear and functional. Clean it annually. Ensure the grade above the areaway slopes away from the foundation. A cast iron or steel grate over the areaway top prevents leaf accumulation that blocks the drain."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/cast-iron.html",
+      "category": "Metal Details",
+      "title": "Cast Iron"
+    },
+    {
+      "href": "/stone-gravel/rubble-stone-foundation.html",
+      "category": "Stone & Gravel",
+      "title": "Rubble Stone Foundation"
+    },
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/copper-roof-cresting.html",
+    "title": "Copper Roof Cresting"
+  },
+  "next": {
+    "href": "/metal-details/wrought-iron-fence.html",
+    "title": "Wrought Iron Fence"
+  },
+  "suppliers": [
+    "Robinson Iron"
+  ]
+}

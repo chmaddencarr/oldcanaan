@@ -1,0 +1,99 @@
+{
+  "number": 10,
+  "title": "Wood Shingle Siding",
+  "archiveTitle": "Wood Shingle Siding",
+  "navTitle": "Wood Shingle Siding",
+  "slug": "wood-shingle-siding",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2024-04-29",
+  "dateModified": "2024-04-29",
+  "subtitle": "The wall application, distinct from the roof, correct for coastal and vernacular New England.",
+  "description": "Cedar shingle siding for traditional New England buildings — species, grade, exposure, and why it should never be painted.",
+  "docTitle": "Wood Shingle Siding — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/wood-shingle-siding.html",
+  "path": "wood-exteriors/wood-shingle-siding.html",
+  "imageUrl": "https://oldcanaan.com/images/cedar-shakes-gambrel.jpg",
+  "photo": {
+    "src": "/images/cedar-shakes-gambrel.jpg",
+    "alt": "Wood Shingle Siding — Old Canaan Building Materials",
+    "caption": "Cedar shingle siding, weathered silver — coastal New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The cedar-shingled house is one of the most recognizable images in New England architecture. It is the grey-sided cottage on the Rhode Island shore, the gambrel house in Essex County, the weathered barn in Vermont. Cedar shingle siding is not cedar shake roofing applied to a wall. It is a different product, installed differently, for a different purpose. Getting the distinction right is the beginning of getting the building right."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Freshly installed, cedar shingle siding is the pale straw color of raw wood. Left to weather without stain or paint, it silvers over two to three years in coastal conditions, faster in shade, slower on south-facing walls in direct sun. By year five it is a quiet silver-grey with subtle grain texture visible across the face. The shadow lines between courses are consistent — each shingle overlapping the one below at a regular exposure — and that rhythm is what gives the cedar-shingled wall its character."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Wall shingles are sawn from western red cedar or eastern white cedar, with eastern white cedar being the historically correct material for New England siding applications. Standard wall shingle is 16\" or 18\" long, tapered from approximately 3/8\" at the butt to nearly nothing at the tip. For siding, the standard exposure is 5\" to the weather for 16\" shingles. Shingles are graded: #1 Blue Label (all-clear, edge-grain) is the correct specification for exposed siding work."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Cedar shingle siding is one of the most durable exterior cladding systems available in a New England climate when installed correctly. It breathes. It accommodates moisture movement. Individual damaged shingles can be replaced without disturbing the surrounding material. A cedar-shingled wall that is properly installed and left to weather without intervention will perform for 50 to 100 years."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Cedar shingle siding is the historically correct cladding for vernacular New England buildings from the 17th century onward, particularly in coastal Massachusetts, Rhode Island, Connecticut, and Maine. Fiber-cement shingle siding approximates its appearance but lacks the dimensional variation, the weathering character, and the repairability of real cedar."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Order #1 Blue Label cedar shingles in 16\" length from a lumber yard or roofing supplier. Specify eastern white cedar if regional authenticity is the priority; western red cedar is more widely available and acceptable. Do not accept #2 grade for exposed siding — the knots and sapwood will not weather uniformly."
+      ]
+    }
+  ],
+  "standard": "Number 1 Blue Label cedar shingles, 16-inch length, 5-inch exposure to the weather, for wall siding on traditional New England residential buildings. Eastern white cedar preferred for regional authenticity. Left to weather without stain unless color is required, in which case a semi-transparent oil-based stain applied before installation is correct. Do not paint cedar shingle siding.",
+  "faqs": [
+    {
+      "question": "What is the difference between cedar shingles and cedar shakes for siding?",
+      "answer": "Shingles are sawn on both faces, producing a smooth, consistent taper. Shakes are split on one or both faces, producing a rougher, more textured surface. Shingles are the correct wall siding material for traditional New England buildings — the smooth sawn face weathers more evenly and the consistent taper allows tight, regular coursing."
+    },
+    {
+      "question": "Should cedar shingle siding be stained or left natural?",
+      "answer": "Left to weather naturally is the traditional answer for coastal and vernacular New England buildings. The silver-grey of weathered cedar is not an accident or a failure. It is the material's correct final state in a New England climate. If color is required, a semi-transparent oil-based stain applied to the shingles before installation is the correct approach. Opaque paint on cedar shingle siding traps moisture and shortens the shingle life."
+    },
+    {
+      "question": "How long does cedar shingle siding last?",
+      "answer": "Fifty to one hundred years, correctly installed with proper housewrap and ventilated cavity behind the shingles. Individual shingles can be replaced as needed without full re-siding. The primary failure modes are paint or stain that traps moisture, inadequate ventilation behind the siding, and installation over an impermeable barrier. A correctly installed unpainted cedar shingle wall is one of the most durable exterior systems in a New England climate."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/eastern-white-cedar.html",
+      "category": "Wood Exteriors",
+      "title": "Eastern White Cedar"
+    },
+    {
+      "href": "/wood-exteriors/cedar-shake-roofing.html",
+      "category": "Wood Exteriors",
+      "title": "Cedar Shake Roofing"
+    },
+    {
+      "href": "/wood-exteriors/cedar-shingle-stain.html",
+      "category": "Wood Exteriors",
+      "title": "Cedar Shingle Stain"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/exterior-shutters.html",
+    "title": "Exterior Shutters"
+  },
+  "next": {
+    "href": "/wood-exteriors/trim-boards.html",
+    "title": "Trim Boards"
+  },
+  "suppliers": []
+}

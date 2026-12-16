@@ -1,0 +1,99 @@
+{
+  "number": 21,
+  "title": "Iron Gate Hardware",
+  "archiveTitle": "Iron Gate Hardware",
+  "navTitle": "Iron Gate Hardware",
+  "slug": "iron-gate-hardware",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2026-03-16",
+  "dateModified": "2026-03-16",
+  "subtitle": "The hinge and the latch, distinct from the fence itself.",
+  "description": "Iron gate hinges and latches for traditional New England fences and gates — correct hardware specification independent of fence material.",
+  "docTitle": "Iron Gate Hardware — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/iron-gate-hardware.html",
+  "path": "metal-details/iron-gate-hardware.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "/images/copper-gutters.jpg",
+    "alt": "Iron Gate Hardware — Old Canaan Building Materials",
+    "caption": "Cast iron gate hardware, strap hinge and thumb latch — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A fence or gate is specified by its material — wood, iron, granite post and chain — but the hardware that actually makes a gate function is its own specification, and it is easy to get wrong even on a correctly specified gate. The hinge has to carry the gate's weight without sagging. The latch has to operate reliably for decades. These are mechanical requirements as much as aesthetic ones."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Traditional gate hardware in New England is heavy and simple: strap hinges extending well onto the gate face for leverage, a thumb latch or simple gravity latch for closure, all in black-finished iron or steel. The visual weight of the hardware should be proportional to the gate — a delicate hinge on a heavy gate will sag and fail; an oversized hinge on a light garden gate reads as clumsy."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Strap hinges for wood gates: cast or wrought iron, 12 to 24 inches in length depending on gate size, mounted to both post and gate face with through-bolts for heavier gates. Thumb latches: simple gravity-operated mechanisms, cast iron or forged steel, mounted at a height accessible from both sides of the gate. For iron gates, hinges are typically welded or pinned as part of the gate fabrication itself."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Correctly sized strap hinges, through-bolted rather than simply screwed, support a gate's weight for decades without sagging. Undersized or screw-mounted hinges loosen over time as the gate's weight works the fasteners loose, leading to the sagging gate that is one of the most common fence maintenance complaints."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Hardware sized and selected correctly for the gate's actual weight and use frequency is the difference between a gate that operates smoothly for fifty years and one that requires re-hanging within five. This is a structural specification, not merely a decorative one."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From architectural hardware suppliers and blacksmiths. Specify hinge length proportional to gate height (roughly one-third to one-half the gate height per hinge, with two or three hinges depending on weight) and confirm through-bolt mounting for any gate over 4 feet tall or built from dense wood."
+      ]
+    }
+  ],
+  "standard": "Cast or wrought iron strap hinges, through-bolted, sized to one-third to one-half the gate height, with a gravity thumb latch, black finish, for wood and iron gates on traditional New England properties. Size hardware to the gate's actual weight, not to its nominal size. This is the detail that determines whether the gate still closes correctly in twenty years.",
+  "faqs": [
+    {
+      "question": "Why does my wooden gate sag over time?",
+      "answer": "Almost always inadequate hinge sizing or screw-mounted (rather than through-bolted) hinges that work loose under the gate's sustained weight. Re-hang with properly sized strap hinges through-bolted to both the gate and the post."
+    },
+    {
+      "question": "What size hinge do I need for a garden gate?",
+      "answer": "A rough guide is hinge length equal to one-third to one-half the gate's height, with two hinges for a light gate and three for a heavy one. A 4-foot gate would use 16 to 24-inch strap hinges."
+    },
+    {
+      "question": "Should gate hardware be painted or left to weather naturally?",
+      "answer": "Painted black is the traditional and correct finish for most New England gate hardware, matching the convention for fence and railing ironwork generally. Unpainted weathering is acceptable for rustic or agricultural settings where a raw iron look is intentional."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/wrought-iron-fence.html",
+      "category": "Metal Details",
+      "title": "Wrought Iron Fence"
+    },
+    {
+      "href": "/wood-exteriors/wood-fencing.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Fencing"
+    },
+    {
+      "href": "/metal-details/cast-iron.html",
+      "category": "Metal Details",
+      "title": "Cast Iron"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/copper-downspout-boots.html",
+    "title": "Copper Downspout Boots"
+  },
+  "next": {
+    "href": "/paints-finishes/casein-paint.html",
+    "title": "Casein Paint"
+  },
+  "suppliers": []
+}

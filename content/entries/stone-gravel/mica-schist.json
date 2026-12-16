@@ -1,0 +1,99 @@
+{
+  "number": 14,
+  "title": "Mica Schist",
+  "archiveTitle": "Mica Schist",
+  "navTitle": "Mica Schist",
+  "slug": "mica-schist",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2024-02-26",
+  "dateModified": "2024-02-26",
+  "subtitle": "The sparkle in New England stone, and what it means.",
+  "description": "Mica schist — the glittering metamorphic bedrock of New England. What it is, where it appears, and how to specify it for walls and steps.",
+  "docTitle": "Mica Schist — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/mica-schist.html",
+  "path": "stone-gravel/mica-schist.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-wall.jpg",
+  "photo": {
+    "src": "/images/fieldstone-wall.jpg",
+    "alt": "Mica Schist — Old Canaan Building Materials",
+    "caption": "Native mica schist, split face wall stone — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Split a piece of New England fieldstone and you may find it glittering. That is mica — sheets of muscovite or biotite running through the metamorphic stone in parallel planes. Mica schist is one of the most common bedrock types in New England, and it shows up everywhere: in stone walls, in outcropping ledge, in split-face retaining walls, in the stone steps of houses built before 1900."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Silver to grey, with a pronounced foliation — parallel planes that catch light and shift as you move past the stone. In some specimens the mica content is high enough that the face shimmers. In others it is quieter, the foliation visible only when the light rakes across it. The stone splits along its foliation planes, producing naturally flat faces. Veins of quartz run through it in white bands, and the color shifts from blue-grey to silver to pale green depending on mineral content and quarry location."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Mica schist is a metamorphic rock formed from shale or mudstone subjected to heat and pressure during the ancient mountain-building events that produced the Appalachians. It is found throughout New England bedrock, from the Berkshires through Connecticut and Rhode Island and north through Vermont and New Hampshire. The dominant mica minerals are muscovite (silver) and biotite (dark bronze to black). The stone has a grain — foliation — and splits along that grain far more readily than across it."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Mica schist is durable in compression but weaker across its foliation planes than granite. It should not be used in applications requiring high tensile strength across the grain. For wall construction, it is excellent — the flat-bedded character of split schist makes for tight, stable coursing. For steps and treads, it is appropriate when set with foliation horizontal, not vertical. It does not take a polished finish."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Mica schist is the stone of New England outcroppings. It is what comes out of the ground when you dig a foundation in much of Connecticut, Massachusetts, and Rhode Island. Using it for walls and steps and landscape features connects a building to its literal ground. There is no imported material that reads the same way, because the sparkle and the foliation are specific to this geology."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Available from New England quarries and stone yards as split-face wall stone, stepstone, and fieldstone. Ask for \"native schist\" or \"Connecticut schist wall stone.\" Ledge exposed during site excavation is often usable — have it assessed by your mason before the excavator moves it off site."
+      ]
+    }
+  ],
+  "standard": "Native mica schist, split face, for dry-stack and mortared wall construction and exterior steps on New England properties. Set with foliation planes running horizontally. Steps minimum 5-inch tread thickness, set with foliation parallel to the tread surface. No polished or honed finish. The rough face and natural sparkle are the correct character of this stone.",
+  "faqs": [
+    {
+      "question": "What makes New England stone sparkle?",
+      "answer": "The sparkle in New England stone is mica — sheets of muscovite or biotite mineral running through metamorphic rock in parallel planes. When light hits these planes at an angle, they reflect it distinctly. Mica schist is one of the most common rock types in New England bedrock and is the source of the sparkle you see in stone walls, outcroppings, and split-face building stone throughout the region."
+    },
+    {
+      "question": "Is mica schist the same as slate?",
+      "answer": "No. Slate is a lower-grade metamorphic rock that splits into very thin, smooth sheets and is used for roofing and flooring. Mica schist is a higher-grade metamorphic rock with visible crystalline texture and characteristic sparkle from mica minerals. Both split along foliation planes, but they are different materials with different applications."
+    },
+    {
+      "question": "Can I use stone from my own site excavation for a wall?",
+      "answer": "Often yes. New England site excavation frequently produces usable stone, particularly in areas with schist or granite ledge. Have the stone assessed by an experienced mason before it leaves the site. Flat-bedded, minimum 4-inch-thick pieces with at least one good face are usable for wall construction. Round boulders and thin slivers are not."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/fieldstone.html",
+      "category": "Stone & Gravel",
+      "title": "Fieldstone"
+    },
+    {
+      "href": "/stone-gravel/slate.html",
+      "category": "Stone & Gravel",
+      "title": "Slate"
+    },
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/dry-stack-stone-wall.html",
+    "title": "Dry-Stack Stone Wall"
+  },
+  "next": {
+    "href": "/stone-gravel/bluestone-pool-coping.html",
+    "title": "Bluestone Pool Coping"
+  },
+  "suppliers": []
+}

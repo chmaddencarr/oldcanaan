@@ -1,0 +1,99 @@
+{
+  "number": 16,
+  "title": "Paint Removal Methods for Historic Wood",
+  "archiveTitle": "Paint Removal Methods for Historic Wood",
+  "navTitle": "Paint Removal Methods",
+  "slug": "paint-removal",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2025-07-21",
+  "dateModified": "2025-07-21",
+  "subtitle": "The method determines whether the wood survives.",
+  "description": "Paint removal from historic exterior wood in New England — heat guns, chemical strippers, and what not to do.",
+  "docTitle": "Paint Removal Methods for Historic Wood — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/paint-removal.html",
+  "path": "paints-finishes/paint-removal.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Paint Removal Methods for Historic Wood — Old Canaan Building Materials",
+    "caption": "Heat gun paint removal, historic exterior trim — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Paint removal from historic exterior wood is one of the higher-risk maintenance activities on a traditional New England building. Done wrong, it destroys the material it is trying to expose — the sharp profiles of a window casing, the crisp edge of a cornice, the grain of old-growth pine. Done correctly, it prepares the wood for a paint system that will last for the next decade."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The goal of paint removal is bare, clean wood with intact profiles and undamaged grain — ready to accept primer and paint. The method used determines whether that goal is achieved. Paint removal that burns or gouges the wood surface, raises the grain uncontrollably, or removes wood along with the paint defeats its own purpose."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "The three primary methods for removing paint from historic exterior wood: heat gun — a focused heat source that softens paint for scraping, correct for flat surfaces, requires care near glass and lead paint; chemical stripper — paste or gel formulations that penetrate and loosen paint for scraping, correct for detailed profiles, slower than heat; mechanical sanding or grinding — appropriate only for final surface preparation, never for bulk paint removal on profiled trim. Abrasive blasting is not acceptable for historic wood."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Heat gun removal is fast and effective on flat surfaces. At profiled areas — the ogee of a casing, the bead of a corner board — it requires a lower temperature and a skilled hand to avoid burning the wood. Lead paint vaporizes under a heat gun, which is a significant health hazard. Chemical stripper is slower but produces less heat and less dust, making it safer for lead paint removal and more appropriate for profiled surfaces."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The method of paint removal is correct when it leaves the wood intact and the profiles sharp. Any method that compromises the wood or the profile is wrong regardless of how fast it is."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Milkwipe and Smart Strip are the leading gel chemical strippers for historic wood. Speedheater infrared systems are an alternative to conventional heat guns that operate at lower temperatures with less risk of wood scorching. For lead paint removal, work with a certified lead abatement contractor."
+      ]
+    }
+  ],
+  "standard": "Heat gun at low temperature for flat surfaces; chemical stripper (Smart Strip or equivalent) for detailed profiles and lead paint removal, for paint removal from historic exterior wood in New England. No abrasive blasting. No rotary disc sanding on profiled trim. No burning. The wood surface that remains after removal is what determines whether the next paint system succeeds.",
+  "faqs": [
+    {
+      "question": "Is it safe to use a heat gun on windows with lead paint?",
+      "answer": "Only with appropriate respiratory protection — a P100 respirator — and only outdoors or with excellent ventilation. Lead paint heated to stripping temperatures releases lead fumes. For significant lead paint removal projects, a chemical stripper is safer. For large-scale projects, hire a certified lead abatement contractor."
+    },
+    {
+      "question": "What is the best chemical stripper for exterior trim?",
+      "answer": "Smart Strip Advanced Paint Remover and Peel Away 1 are the leading products for exterior wood. Smart Strip is water-based and appropriate for most applications. Peel Away 1 is an alkaline paste appropriate for thick multi-layer paint builds."
+    },
+    {
+      "question": "Do I have to remove all old paint before repainting?",
+      "answer": "No. If existing paint is intact — not peeling, not alligatoring, not chalking heavily — it can be cleaned, scuff-sanded, and repainted directly. Paint removal is necessary only where the paint has failed. Removing intact paint exposes wood that does not need to be exposed and increases the risk of moisture damage."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    },
+    {
+      "href": "/paints-finishes/lead-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Lead Paint"
+    },
+    {
+      "href": "/wood-exteriors/wood-window-sash.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Window Sash"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/venetian-plaster.html",
+    "title": "Venetian Plaster"
+  },
+  "next": {
+    "href": "/paints-finishes/exterior-masonry-paint.html",
+    "title": "Exterior Masonry Paint"
+  },
+  "suppliers": []
+}

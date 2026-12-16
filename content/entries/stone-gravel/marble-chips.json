@@ -1,0 +1,99 @@
+{
+  "number": 11,
+  "title": "Marble Chips",
+  "archiveTitle": "Marble Chips",
+  "navTitle": "Marble Chips",
+  "slug": "marble-chips",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2024-02-05",
+  "dateModified": "2024-02-05",
+  "subtitle": "The white garden path of old New England, specific to its place and time.",
+  "description": "Vermont marble chips, 3/8 inch grade, for formal garden paths and walled garden settings in traditional New England landscape work.",
+  "docTitle": "Marble Chips — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/marble-chips.html",
+  "path": "stone-gravel/marble-chips.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-wall-gravel.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Walk into the garden of an old Connecticut estate or a well-kept cemetery in Vermont and you may find paths of white stone that glow almost luminously in low light. That is marble chip. It is not pea gravel. It is not crushed limestone. It is a specific material with a specific history in New England, and it reads differently from anything else underfoot."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "White to creamy white, occasionally with faint grey veining. The pieces are irregular chips, not rounded, not perfectly angular — somewhere between. They range from 3/8\" to 3/4\" in most applications. They catch light in a way that darker gravels do not. In a shaded garden, they brighten the path. Against dark soil and green plantings, they are crisp without being harsh. Wet, they deepen slightly toward grey-white. Dry, they are nearly bright."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Vermont marble chips, quarried as a byproduct of the Vermont marble industry centered in Proctor and the Champlain Valley. The stone is a true metamorphic marble, calcite-based, white with occasional grey or green veining. It is sold by grade — 3/8\" chips are the standard garden path grade. Larger chips, up to 3/4\", are used for broader paths and drives where a coarser texture is appropriate. This is a regional material. It comes from Vermont."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Marble chips do not compact the way trap rock does. They settle into a loose but stable surface underfoot, neither shifting excessively nor locking firm. They drain well. Over years, the surface weathers to a softer, slightly warmer white. The chips do not disintegrate. They last."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Marble chips are correct in formal garden settings of traditional New England properties — the walled kitchen garden, the cutting garden, the cemetery path. They are not correct on driveways. They are not correct in informal or woodland settings. The material has a formality to it that reads against casual plantings. Used in the right context, there is nothing else that does what marble chips do."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Available from stone yards throughout New England. Ask specifically for Vermont marble chips in 3/8\" grade. Some suppliers carry a cream marble chip from Georgia — it is not the same material and the color is warmer and more yellow. Specify Vermont origin if the distinction matters to you, and it should."
+      ]
+    }
+  ],
+  "standard": "Vermont marble chips, 3/8\" grade, for formal garden paths, walled garden floors, and cemetery settings in traditional New England landscape work. Minimum 3-inch depth over tamped soil or compacted crusher run base. Not appropriate for driveways or informal settings. The material is regional and the regionality is part of its correctness.",
+  "faqs": [
+    {
+      "question": "What is the difference between marble chips and pea gravel?",
+      "answer": "Marble chips are angular, white, and calcite-based — a byproduct of Vermont marble quarrying. Pea gravel is rounded, grey to buff, and river-washed. They read entirely differently. Marble chips belong in formal garden settings. Pea gravel belongs on driveways and informal paths. They are not substitutes for each other."
+    },
+    {
+      "question": "Will marble chips turn yellow over time?",
+      "answer": "Vermont marble chips do not yellow significantly. They weather to a slightly softer white over years but retain their character. Marble chips from other regions — particularly warmer-toned material from Georgia or the South — can read yellower from the start. Specify Vermont origin to avoid this."
+    },
+    {
+      "question": "Do marble chips need edging?",
+      "answer": "Yes. Without a firm edge — steel, stone, brick, or timber — marble chips migrate. A 3/16\" steel edging set flush with the path surface is the most reliable and least visible option. Stone or brick edging is correct for formal garden settings and reads better at the termination of a planted border."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/pea-gravel.html",
+      "category": "Stone & Gravel",
+      "title": "Native River-Washed Pea Gravel"
+    },
+    {
+      "href": "/landscape/gravel-paths.html",
+      "category": "Landscape",
+      "title": "Gravel Paths"
+    },
+    {
+      "href": "/stone-gravel/bluestone-gravel.html",
+      "category": "Stone & Gravel",
+      "title": "Bluestone Gravel"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/crushed-stone.html",
+    "title": "Crushed Stone"
+  },
+  "next": {
+    "href": "/stone-gravel/brownstone.html",
+    "title": "Brownstone"
+  },
+  "suppliers": []
+}

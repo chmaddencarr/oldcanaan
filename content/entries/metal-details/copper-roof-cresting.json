@@ -1,0 +1,101 @@
+{
+  "number": 13,
+  "title": "Copper Roof Cresting",
+  "archiveTitle": "Copper Roof Cresting",
+  "navTitle": "Copper Roof Cresting",
+  "slug": "copper-roof-cresting",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2025-05-12",
+  "dateModified": "2025-05-12",
+  "subtitle": "The ornamental ridge detail of Victorian New England, and where it still belongs.",
+  "description": "Copper roof cresting for traditional New England buildings — what it is, where it is correct, and how to source reproduction cresting for restoration.",
+  "docTitle": "Copper Roof Cresting — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/copper-roof-cresting.html",
+  "path": "metal-details/copper-roof-cresting.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Roof cresting is the ornamental ironwork — or copper work — that runs along the ridge of a Victorian-era roof. It is one of the most distinctive details of Italianate, Second Empire, and High Victorian buildings in New England and one of the most commonly missing, having been removed for maintenance reasons or simply lost to time. When a building originally had cresting, replacing it is the correct restoration decision."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Traditional roof cresting is a repetitive pattern of ornamental metalwork — scrolls, anthemia, stylized flowers, geometric forms — running continuously along the roof ridge between finials or end terminals. It reads as a crown on the building. In copper, it is bright when new and develops the typical copper patina over decades. Cast iron cresting, also common in the period, is painted black or dark green."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Roof cresting was historically manufactured in cast iron, pressed tin, or occasionally copper by specialized foundries. In the 19th century, New England had several manufacturers. Today, reproduction cresting is available from Robinson Iron (Alexander City, AL) in cast iron, and from custom copper fabricators for copper versions. Heights typically range from 12 to 36 inches above the ridge."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Copper cresting requires no maintenance beyond the natural patina development of exterior copper. Cast iron cresting requires painting on a cycle — inspect annually, touch up rust spots immediately, full repaint every 10 to 15 years. The mounting must be watertight — cresting is mounted through the ridge cap, and the penetrations must be sealed with lead or copper flashing."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "On a Victorian building that originally had roof cresting, the cresting is part of the building's silhouette and its removal produces a building that reads as incomplete. Restoration of the cresting is the correct decision. On buildings that did not originally have cresting, it is not the correct addition regardless of the building's period."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Robinson Iron for cast iron reproduction cresting. Custom copper fabricators for copper cresting — this is a specialty item requiring detailed shop drawings. Research the original cresting form from historic photographs before specifying reproduction material."
+      ]
+    }
+  ],
+  "standard": "Reproduction cast iron or copper roof cresting, matching original form and height, for restoration of Victorian-era buildings in New England where original cresting is documented. Robinson Iron for cast iron. Custom copper fabricator for copper. Mounting through ridge cap with watertight copper or lead flashing at all penetrations.",
+  "faqs": [
+    {
+      "question": "How do I know if my Victorian house originally had roof cresting?",
+      "answer": "Historic photographs are the primary source. Check local historic society archives, insurance maps (Sanborn maps), and family photographs. The ridge of the roof may also show evidence of original mounting holes or patched penetrations where the cresting was originally attached."
+    },
+    {
+      "question": "Is roof cresting only for Victorian buildings?",
+      "answer": "In the American context, yes — roof cresting is primarily associated with Italianate, Second Empire, Stick Style, and High Victorian Gothic buildings of the 1850s through 1890s. It is not correct on Federal, Greek Revival, or Colonial Revival buildings."
+    },
+    {
+      "question": "Where can I find historic photographs of my house to identify original features?",
+      "answer": "Local historical society and library archives, the Library of Congress Historic American Buildings Survey (HABS), insurance maps at the Sanborn Map Company collection, and the Connecticut State Library for Connecticut properties."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/metal-details/cast-iron.html",
+      "category": "Metal Details",
+      "title": "Cast Iron"
+    },
+    {
+      "href": "/roofing/standing-seam-metal-roofing.html",
+      "category": "Roofing",
+      "title": "Standing Seam Metal Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/copper-gutters.html",
+    "title": "Copper Gutters"
+  },
+  "next": {
+    "href": "/metal-details/cast-iron-cellar-windows.html",
+    "title": "Cast Iron Cellar Windows"
+  },
+  "suppliers": [
+    "Robinson Iron"
+  ]
+}

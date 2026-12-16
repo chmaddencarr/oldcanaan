@@ -1,0 +1,101 @@
+{
+  "number": 21,
+  "title": "Ashlar Masonry",
+  "archiveTitle": "Ashlar Masonry",
+  "navTitle": "Ashlar Masonry",
+  "slug": "ashlar-masonry",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2025-01-13",
+  "dateModified": "2025-01-13",
+  "subtitle": "Cut stone in courses — the formal face of New England public and residential architecture.",
+  "description": "Ashlar masonry for traditional New England buildings — granite, brownstone, and limestone in coursed and random ashlar patterns.",
+  "docTitle": "Ashlar Masonry — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/ashlar-masonry.html",
+  "path": "stone-gravel/ashlar-masonry.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-steps.jpg",
+  "photo": {
+    "src": "/images/stone-steps.jpg",
+    "alt": "Ashlar Masonry — Old Canaan Building Materials",
+    "caption": "Coursed granite ashlar, Federal-period building — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Ashlar is dressed stone — cut to rectangular faces and set in courses, as opposed to rubble, which is set as it comes from the ground. The distinction is one of formality and precision. Ashlar masonry is the facing of banks, churches, and the grander Federal and Greek Revival houses of New England. It announces that someone paid for stone to be cut, and that the building was worth cutting it for."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Coursed ashlar reads as horizontal bands of consistent height, the joints aligned in regular patterns. Random ashlar uses rectangular pieces of varying height set without consistent coursing. The face of each stone is sawn smooth or rock-faced — the latter producing a rough central surface with a sawn margin at each edge, a treatment common on 19th-century institutional granite work in New England."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Ashlar masonry in New England is primarily granite — the local stone — in coursed or random patterns. Brownstone ashlar was the facing of choice for urban rowhouses and commercial buildings in the Connecticut River valley. Limestone ashlar appears on Federal and Greek Revival buildings where carved detail was required. The standard coursed granite ashlar course height runs from 4 to 8 inches, with larger stones used at the base and smaller at higher courses."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Ashlar masonry is more water-resistant than rubble because the cut faces shed water more effectively than irregular surfaces. The mortar joints are the maintenance item. On granite ashlar, the stone itself essentially never fails. On brownstone ashlar, face spalling at incorrectly set stones is the primary concern. Repointing follows the same rule as all historic masonry: mortar softer than stone."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Ashlar masonry is the correct facing for formal traditional buildings — the Federal courthouse, the Greek Revival bank, the Italianate villa. It signals a level of craft and intention that rubble does not. On the residential scale, granite ashlar foundations and brownstone or limestone detail work are what separate the carefully considered traditional house from the merely well-built one."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From stone fabricators and masonry contractors with ashlar experience. New granite ashlar is available from New England quarries. Brownstone ashlar for restoration is available as salvage or from the Portland Brownstone Quarry for matching repairs. Specify stone type, course height, face finish, and joint profile."
+      ]
+    }
+  ],
+  "standard": "Coursed granite ashlar, rock-faced or sawn finish, for formal masonry on traditional New England residential and institutional buildings. Lime mortar joints, Type N or natural hydraulic lime depending on stone hardness. Repoint with mortar softer than stone. Brownstone ashlar: Portland Brownstone only, grain parallel to face, lime mortar.",
+  "faqs": [
+    {
+      "question": "What is the difference between ashlar and rubble masonry?",
+      "answer": "Ashlar is dressed stone cut to rectangular faces and set in courses. Rubble is undressed or minimally dressed stone set without consistent coursing. Ashlar is the formal masonry of public and institutional buildings. Rubble is the vernacular masonry of foundations, walls, and agricultural structures."
+    },
+    {
+      "question": "What face finish is correct for granite ashlar on a Federal-period building?",
+      "answer": "Sawn smooth on formal Federal buildings — the precision of the cut face matches the precision of the period. Rock-faced ashlar — rough center, sawn margins — is more typical of mid-to-late 19th century work, particularly on Romanesque Revival and Italianate buildings."
+    },
+    {
+      "question": "Can new granite ashlar match historic work?",
+      "answer": "Closely, but not perfectly. Historic granite was often quarried from specific deposits no longer in production, and the color and grain vary by quarry. A stone consultant can identify the closest current match. For significant restoration work, collect samples from the existing building and ask several quarries to match them."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    },
+    {
+      "href": "/stone-gravel/brownstone.html",
+      "category": "Stone & Gravel",
+      "title": "Brownstone"
+    },
+    {
+      "href": "/stone-gravel/rubble-stone-foundation.html",
+      "category": "Stone & Gravel",
+      "title": "Rubble Stone Foundation"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/rubble-stone-foundation.html",
+    "title": "Rubble Stone Foundation"
+  },
+  "next": {
+    "href": "/stone-gravel/millstone.html",
+    "title": "Millstone"
+  },
+  "suppliers": [
+    "Portland Brownstone Quarry"
+  ]
+}

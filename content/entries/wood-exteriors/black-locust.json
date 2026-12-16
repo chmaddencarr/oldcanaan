@@ -1,0 +1,99 @@
+{
+  "number": 8,
+  "title": "Black Locust",
+  "archiveTitle": "Black Locust",
+  "navTitle": "Black Locust",
+  "slug": "black-locust",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2024-04-15",
+  "dateModified": "2024-04-15",
+  "subtitle": "The most durable native wood in New England, and the least understood.",
+  "description": "Black locust for fence posts and exterior framing — the most rot-resistant native wood in the Northeast, requiring no treatment in ground contact.",
+  "docTitle": "Black Locust — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/black-locust.html",
+  "path": "wood-exteriors/black-locust.html",
+  "imageUrl": "https://oldcanaan.com/images/weathered-cedar-fence.jpg",
+  "photo": {
+    "src": "/images/weathered-cedar-fence.jpg",
+    "alt": "Black Locust — Old Canaan Building Materials",
+    "caption": "Black locust fence posts — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Black locust does not rot. That is not a boast. It is a documented material property. Black locust in ground contact, in New England conditions, outlasts pressure-treated pine by decades. The fence posts set in the 19th century that are still standing are almost certainly black locust. The wood is not widely sold in lumber yards. It is not fashionable. It is simply the most rot-resistant native wood in the northeastern United States, and that fact alone makes it worth knowing."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Pale yellow-green when freshly cut, darkening to a warm honey-brown over the first year. Exterior unfinished, it weathers to a silver-grey similar to cedar but with a tighter grain. The wood is dense and hard — noticeably heavier than pine or cedar. Posts and rails in black locust feel permanent in the hand. They are."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Black locust (Robinia pseudoacacia) is native to the Appalachian region and has been naturalized throughout New England. It is a hardwood with one of the highest natural decay resistance ratings of any North American species — Class 1, meaning it is expected to last 25 years or more in ground contact without treatment. The wood is also one of the hardest native hardwoods in the region, with a Janka hardness rating of 1700 lbf. Available from specialty lumber dealers, regional sawmills, and sometimes directly from land clearing operations."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Black locust requires essentially no maintenance in exterior applications. Posts set in ground contact do not need treatment. Rails and fencing do not need sealing or staining, though the wood will silver over time if left unfinished. It is difficult to work with hand tools because of its hardness, but it holds fasteners very well. Pre-drilling is required for nails and screws."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "For fence posts, split-rail fencing, deck framing in ground or near-ground contact, and any exterior application where durability without chemical treatment is the priority, black locust is the correct native New England choice. Cedar is the more familiar material and correct for siding and shingles. Black locust is the correct material where structural durability in the ground is the specification."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Black locust is not a standard lumber yard item. Source from specialty hardwood dealers, regional sawmills in Connecticut, Massachusetts, and Vermont, or from land clearing contractors who may have access to harvested material. Specify \"black locust, air-dried or green, for fence posts and exterior framing.\" Green locust is acceptable for post applications."
+      ]
+    }
+  ],
+  "standard": "Black locust for fence posts, split-rail fencing, and exterior framing in or near ground contact on New England properties where rot resistance without chemical treatment is the specification. No sealant or treatment required. Pre-drill for all fasteners. Source from regional mills or specialty dealers. This is the correct post material for a traditional New England fence.",
+  "faqs": [
+    {
+      "question": "How long will black locust fence posts last in the ground?",
+      "answer": "A minimum of 40 to 80 years in New England soil conditions, based on documented performance of locust posts set in the 19th and early 20th centuries. This is without treatment of any kind. Black locust is rated Class 1 for natural decay resistance — the highest rating for any North American species. Pressure-treated pine, by comparison, is typically rated for 30 to 40 years."
+    },
+    {
+      "question": "Is black locust the same as honey locust?",
+      "answer": "No. Black locust (Robinia pseudoacacia) and honey locust (Gleditsia triacanthos) are different species. Black locust has exceptional decay resistance and is the correct material for ground-contact applications. Honey locust has moderate decay resistance and is less suitable for structural exterior work. Specify black locust by botanical name if sourcing from a sawmill."
+    },
+    {
+      "question": "Where can I find black locust lumber in New England?",
+      "answer": "From regional sawmills in Connecticut, Massachusetts, and Vermont, where black locust grows abundantly and is often harvested as a weed tree from hedgerows and forest margins. Contact your local cooperative extension service for a list of regional sawyers. It is not typically available at chain lumber yards."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/cedar-fence-posts.html",
+      "category": "Wood Exteriors",
+      "title": "Cedar Fence Posts"
+    },
+    {
+      "href": "/wood-exteriors/wood-fencing.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Fencing"
+    },
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/white-pine.html",
+    "title": "White Pine"
+  },
+  "next": {
+    "href": "/wood-exteriors/exterior-shutters.html",
+    "title": "Exterior Shutters"
+  },
+  "suppliers": []
+}

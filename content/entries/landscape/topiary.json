@@ -1,0 +1,99 @@
+{
+  "number": 12,
+  "title": "Topiary — Yew and Hornbeam",
+  "archiveTitle": "Topiary — Yew and Hornbeam",
+  "navTitle": "Topiary — Yew and Hornbeam",
+  "slug": "topiary",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2025-08-25",
+  "dateModified": "2025-08-25",
+  "subtitle": "The formal garden tradition in the two species that do it correctly.",
+  "description": "Topiary in English yew and European hornbeam for traditional New England formal gardens — the two correct species, shearing schedules, and why boxwood is the wrong choice.",
+  "docTitle": "Topiary — Yew and Hornbeam — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/topiary.html",
+  "path": "landscape/topiary.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Topiary — the shearing of woody plants into geometric or figurative forms — has been practiced in New England gardens since the colonial period. It is not a whimsical detail. It is an architectural intervention: a wall of clipped yew is as structural in a garden as a stone wall. The species matters. Boxwood is the default American topiary plant and it is the wrong choice for New England. English yew and European hornbeam are the correct choices."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "English yew (Taxus baccata) clipped into a hedge or geometric form reads as dark, dense, and permanent. Its near-black green is the darkest green in the garden, and it provides the strongest possible contrast with flowers, gravel, stone, and lawn. It holds a sharp edge and a precise form. European hornbeam (Carpinus betulus) is deciduous — in winter it holds its dry buff leaves rather than dropping them, producing a screen that is structural in summer and semi-transparent in winter. Both read as architecture in the garden."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "English yew is an evergreen conifer, slow-growing, extremely long-lived, tolerant of heavy shearing, and one of the most formal hedging plants in European garden tradition. It is appropriate for geometric shapes, walls, and architectural features in traditional New England formal gardens. European hornbeam is a deciduous hardwood that pleaches — trains into flat planes — more readily than beech and holds its shape with one or two shearings per year."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "English yew grows slowly — 6 to 8 inches per year once established — which means the form takes years to develop but requires less maintenance than faster-growing plants. It requires one thorough shearing per year, in late summer, to maintain its form. European hornbeam requires one to two shearings and pleaches readily into flat-trained forms."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Boxwood (Buxus) has suffered significant losses in New England over the last two decades from boxwood blight (Calonectria pseudonaviculata) and boxwood leafminer. English yew and European hornbeam are not susceptible to these diseases and are longer-lived, more architecturally forceful, and more historically appropriate for formal New England gardens."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "English yew from specialty nurseries — it is not widely stocked because of its slow growth. Prides Corner Farms (Lebanon, CT) carries it. European hornbeam from native plant nurseries and specialty landscape contractors. Both require patience — the formal character takes five to ten years to develop from planting."
+      ]
+    }
+  ],
+  "standard": "English yew (Taxus baccata) for evergreen geometric hedges, walls, and topiary forms in traditional New England formal gardens. European hornbeam (Carpinus betulus) for pleached screens and deciduous formal hedges. One shearing per year for yew in late summer. One to two shearings for hornbeam. Neither boxwood nor privet is the correct specification for formal topiary work in a New England context.",
+  "faqs": [
+    {
+      "question": "Why is boxwood the wrong choice for New England topiary?",
+      "answer": "Boxwood blight has devastated boxwood plantings throughout New England over the last decade, and the disease is now endemic in the region. English yew and European hornbeam provide the same formal character without the disease vulnerability. On a long-term landscape investment, plant what will still be there in thirty years."
+    },
+    {
+      "question": "How long does it take to grow a yew hedge?",
+      "answer": "From 3 to 4-gallon nursery plants, allow 7 to 10 years to reach a mature hedging form at 4 to 5 feet. Yew grows slowly but is extremely long-lived — yew hedges in English gardens are several centuries old. The patience the plant requires is proportional to its permanence."
+    },
+    {
+      "question": "What is the difference between English yew and Japanese yew?",
+      "answer": "English yew (Taxus baccata) is the traditional topiary yew of European formal gardens — it grows larger and denser and holds a sharper edge than Japanese yew (Taxus cuspidata). Japanese yew is more widely available in American nurseries but is slightly less formal in its growth character. For serious topiary work, specify English yew."
+    }
+  ],
+  "related": [
+    {
+      "href": "/landscape/boxwood.html",
+      "category": "Landscape",
+      "title": "Boxwood and Its Alternatives"
+    },
+    {
+      "href": "/landscape/garden-edging.html",
+      "category": "Landscape",
+      "title": "Garden Edging"
+    },
+    {
+      "href": "/landscape/espaliered-fruit-trees.html",
+      "category": "Landscape",
+      "title": "Espaliered Fruit Trees"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/ha-ha-wall.html",
+    "title": "Ha-Ha Wall"
+  },
+  "next": {
+    "href": "/landscape/native-ferns.html",
+    "title": "Native Ferns"
+  },
+  "suppliers": []
+}

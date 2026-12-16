@@ -1,0 +1,101 @@
+{
+  "number": 1,
+  "title": "Wide Plank Pine Flooring",
+  "archiveTitle": "Wide Plank Pine Flooring",
+  "navTitle": "Wide Plank Pine Flooring",
+  "slug": "wide-plank-pine-flooring",
+  "category": "interior",
+  "categoryLabel": "Interior",
+  "publishDate": "2025-11-10",
+  "dateModified": "2025-11-10",
+  "subtitle": "The floor the house was built with, and why it is still the correct one.",
+  "description": "Wide plank eastern white pine flooring for traditional New England interiors — widths, grades, finish, and the old-growth distinction.",
+  "docTitle": "Wide Plank Pine Flooring — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/interior/wide-plank-pine-flooring.html",
+  "path": "interior/wide-plank-pine-flooring.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The wide plank pine floor of the old New England house is not a design choice. It is what those houses have because it is what was available and correct when they were built, and it is what remains correct for their restoration and for new traditional work in the same vernacular. The old-growth pine floor in a well-maintained New England house is 200 to 300 years old and still performing. No floor covering made today will make the same claim in 2225."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Old-growth wide plank pine is pale golden to amber, with a tight grain that is almost without visible growth rings — the trees grew slowly for hundreds of years before harvest. New-growth wide plank pine is lighter in color, with wider growth rings visible on the surface, and softer. Both read as wide plank pine. Old-growth reads as something specific to itself — a density and a grain character that no new material replicates."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Wide plank pine flooring in a traditional New England context is eastern white pine (Pinus strobus), 8 to 20 inches wide, 3/4\" to 7/8\" thick, in random lengths from 8 to 16 feet. Old-growth material is available as salvage from barn dismantling and building demolition. New wide plank pine is available from mills in New England and the Northeast. Grades: clear (no knots) for formal rooms; knotty (small, tight knots acceptable) for informal rooms and kitchens."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Wide plank pine floors move with the seasons — they shrink in summer (low humidity, air conditioning) and swell in winter (high humidity from heating). The wide planks make this movement more visible than narrow strip flooring. Gaps between planks in summer are normal and close in winter. The floor must be face-nailed at the edges to accommodate this movement."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Wide plank pine is the historically correct flooring for traditional New England buildings from the Colonial period through the 19th century. It is the material the house was designed for. A narrow strip oak floor in a Federal period house is not wrong in any functional sense, but it reads as the wrong material. Wide plank pine reads as belonging."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Salvage old-growth pine from barn dismantling contractors and architectural salvage dealers. New wide plank pine from Goodwin Heart Pine (Florida), Carlisle Wide Plank Floors (Stoddard, NH), and regional mills. For Connecticut properties, specify New England or Northeast sourced material where possible."
+      ]
+    }
+  ],
+  "standard": "Eastern white pine, minimum 10-inch width, random lengths, knotty or clear grade appropriate to the room, face-nailed, for wide plank flooring in traditional New England interiors. Old-growth salvage material preferred where available. Finish with tung oil, shellac, or period-appropriate oil-based floor finish. No polyurethane on historic wide plank pine.",
+  "faqs": [
+    {
+      "question": "What is the widest available wide plank pine?",
+      "answer": "New wide plank pine is typically available up to 20 to 24 inches wide. Old-growth salvage material can be wider — boards from 18th-century barns and mills can exceed 30 inches. For historic restoration, the original floor widths should be matched as closely as possible."
+    },
+    {
+      "question": "Should wide plank pine floors be finished with polyurethane?",
+      "answer": "Not on historic floors. Polyurethane creates a thick film that obscures the wood grain and produces a plastic-looking surface. The correct finish for wide plank pine is tung oil, a penetrating oil finish, or a period-appropriate oil-based floor finish. For floors that must be highly durable, a hard wax oil is the best compromise between protection and correct appearance."
+    },
+    {
+      "question": "How do I deal with the gaps that appear in wide plank pine floors in summer?",
+      "answer": "They are normal. The planks shrink in low humidity and swell in high humidity. Do not fill summer gaps with wood filler — the filler will be pushed out when the planks swell in winter. If gaps are objectionable, control the indoor humidity — keeping it above 40 percent year-round reduces seasonal movement."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/tung-oil.html",
+      "category": "Paints & Finishes",
+      "title": "Tung Oil"
+    },
+    {
+      "href": "/paints-finishes/shellac.html",
+      "category": "Paints & Finishes",
+      "title": "Shellac"
+    },
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/flat-roof-materials.html",
+    "title": "Flat Roof Materials"
+  },
+  "next": {
+    "href": "/interior/plaster-walls.html",
+    "title": "Plaster Walls — Three-Coat System"
+  },
+  "suppliers": [
+    "Carlisle Wide Plank Floors"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "number": 14,
+  "title": "Shellac",
+  "archiveTitle": "Shellac",
+  "navTitle": "Shellac",
+  "slug": "shellac",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2025-07-07",
+  "dateModified": "2025-07-07",
+  "subtitle": "The traditional interior finish that is still the best primer in the building.",
+  "description": "Shellac for interior finishing in New England — what it is, where it is correct as a finish, and why it is the correct primer over problem surfaces.",
+  "docTitle": "Shellac — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/shellac.html",
+  "path": "paints-finishes/shellac.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Shellac is the only finish that is also the best primer. Dewaxed shellac bonds to virtually any surface — bare wood, old paint, metal, plaster — and accepts virtually any topcoat. It seals knots, odors, and bleed-through. As a finish in its own right, amber shellac applied in multiple coats produces the warm, amber-gold sheen of traditional New England interior millwork that no polyurethane or varnish replicates."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Amber shellac produces a warm, honey-gold tone that enriches wood without yellowing it unpleasantly. The finish has depth — it is not the flat plasticky sheen of polyurethane — and it polishes to a smooth, almost glassy surface that feels right under the hand. White (blonde) shellac is water-clear and does not impart color. Both are appropriate in traditional interiors depending on the desired tone."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Shellac is the resinous secretion of the lac insect (Laccifer lacca), dissolved in denatured alcohol. It is sold as dry flakes — the most stable form — or as pre-mixed liquid in a specified pound cut (the weight of shellac flakes dissolved per gallon of alcohol). Two-pound cut is the standard working viscosity for finish coats; one-pound cut for priming and sealing. Zinsser Bullseye Shellac and Zinsser BIN are the standard pre-mixed products. Shellac flakes from Liberon or Rust-Oleum are available for mixing to custom cuts."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Shellac dries extremely fast — touch dry in 15 to 20 minutes, recoatable in 45 minutes. It is not water-resistant — a wet glass will leave a ring. It is not heat-resistant — a hot pan will soften it. For surfaces subject to water or heat, shellac is a primer, not a topcoat. As a topcoat, it is correct for trim, millwork, furniture, and floors in low-moisture areas."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Shellac is the historically correct finish for interior millwork in traditional New England buildings through the 19th century. It is also, practically, the best product available for sealing knots and bleed-through before painting, for priming previously painted surfaces of unknown composition, and for re-coating old shellac finishes where compatibility with existing finish is uncertain."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Zinsser Bullseye Shellac (amber or clear) from paint dealers. Shellac flakes for custom mixing from Liberon through specialty finishing suppliers."
+      ]
+    }
+  ],
+  "standard": "Amber shellac, two-pound cut, applied in three coats with light sanding between coats, for interior millwork and trim on traditional New England buildings where a warm, traditional finish is the specification. Dewaxed shellac (Zinsser SealCoat) as a universal primer over problem surfaces, knots, and old finishes of unknown composition. Water and heat exposure: topcoat with varnish or lacquer over the shellac base.",
+  "faqs": [
+    {
+      "question": "Can shellac be used over old paint?",
+      "answer": "Yes — dewaxed shellac is one of the most reliable primers over old paint of unknown composition, including lead paint. It seals the old surface and provides a consistent base for any topcoat. It is the correct choice when repainting old millwork and the existing finish is uncertain."
+    },
+    {
+      "question": "How long does mixed shellac last?",
+      "answer": "Pre-mixed shellac has a shelf life of approximately one year from the date of manufacture. After that, it may not dry properly. Always check the manufacture date on pre-mixed shellac before purchase. Shellac mixed from flakes is fresh and does not have this shelf life concern."
+    },
+    {
+      "question": "What is the difference between waxed and dewaxed shellac?",
+      "answer": "Standard shellac contains a natural wax that is part of the lac secretion. Waxed shellac is a complete finish on its own but does not accept all topcoats well — oil-based varnish and water-based finishes do not bond reliably over waxed shellac. Dewaxed shellac (sold as SealCoat) has the wax removed and accepts any topcoat."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/linseed-oil-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Linseed Oil Paint"
+    },
+    {
+      "href": "/paints-finishes/tung-oil.html",
+      "category": "Paints & Finishes",
+      "title": "Tung Oil"
+    },
+    {
+      "href": "/interior/wide-plank-pine-flooring.html",
+      "category": "Interior",
+      "title": "Wide Plank Pine Flooring"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/tung-oil.html",
+    "title": "Tung Oil"
+  },
+  "next": {
+    "href": "/paints-finishes/venetian-plaster.html",
+    "title": "Venetian Plaster"
+  },
+  "suppliers": []
+}

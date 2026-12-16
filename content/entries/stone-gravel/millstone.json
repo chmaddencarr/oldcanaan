@@ -1,0 +1,99 @@
+{
+  "number": 22,
+  "title": "Millstone",
+  "archiveTitle": "Millstone",
+  "navTitle": "Millstone",
+  "slug": "millstone",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2025-01-20",
+  "dateModified": "2025-01-20",
+  "subtitle": "The flat stone repurposed, and why it belongs in a specific kind of garden.",
+  "description": "Salvage millstones as garden features in traditional New England landscape — what they are, where they come from, and correct placement.",
+  "docTitle": "Millstone — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/millstone.html",
+  "path": "stone-gravel/millstone.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-steps.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "A millstone in a garden is not a decoration. It is a piece of working history repurposed with enough intelligence to know what it is. The millstones that appear in New England gardens came from the grist mills that processed grain for every community in the region through the 18th and 19th centuries. They are granite or quartzite, 3 to 5 feet in diameter, 6 to 10 inches thick, with the characteristic furrow pattern cut into the face to direct meal outward."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A millstone is immediately identifiable: a large, heavy disc of stone with a central eye and a pattern of radiating furrows cut into one face. The stone is dense — granite or a hard quartzite — and the furrow pattern is precise, the work of a skilled millstone dresser. Set flat in a garden, it reads as what it is: a serious object with a working history."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Millstones were paired — a fixed bedstone below and a rotating runner stone above — in grist mills throughout New England from the 17th century onward. They range from 3 to 5 feet in diameter and 6 to 12 inches in thickness. Material is typically a hard, abrasion-resistant stone: French Burr (a freshwater quartz), Esopus stone from the Hudson Valley, or local granite. Salvage millstones are available from architectural salvage dealers, farm auctions, and rural New England properties where old mills stood."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A millstone in a garden setting requires no maintenance. It is stone. It does not move, weather significantly, or change character over time. Set on a stable base — compacted gravel or a concrete pad — it will remain exactly as placed indefinitely."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A millstone belongs in a garden associated with an old New England property — the farmhouse, the converted mill building, the rural estate. It is not correct as a decorative object applied without context. In the right setting, it connects the garden to the working history of the land in a way that no ornamental feature can."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From architectural salvage dealers in New England and through farm auction networks in Connecticut, Massachusetts, and Vermont. Expect to pay for weight and rarity. A crane or excavator is required for placement — a 4-foot millstone at 8 inches thick weighs approximately 800 to 1,200 pounds."
+      ]
+    }
+  ],
+  "standard": "Salvage granite or quartzite millstone, 3 to 5 feet diameter, set flat on a compacted gravel base or concrete pad at grade, for garden features on traditional New England properties with agricultural or mill heritage. No pedestal mounting. No fountain conversion unless the property has a documented water source. The stone is correct flat and at grade.",
+  "faqs": [
+    {
+      "question": "How heavy is a millstone?",
+      "answer": "A typical 4-foot diameter millstone at 8 inches thickness weighs 800 to 1,200 pounds depending on stone density. A crane, excavator, or stone boat is required for placement. Plan equipment access before purchasing."
+    },
+    {
+      "question": "Can a millstone be used as a stepping stone?",
+      "answer": "Not safely as a primary stepping surface — the furrow pattern is a tripping hazard underfoot. Millstones are correctly placed as a destination or focal point in a garden, not as a path element. If used as a water feature with a fountain jet through the central eye, the water keeps the surface wet and makes it more hazardous."
+    },
+    {
+      "question": "Where do I find salvage millstones in New England?",
+      "answer": "From architectural salvage dealers — Olde New England Salvage, Materials Unlimited, and similar dealers carry them occasionally. Rural farm auctions in Connecticut, Massachusetts, and Vermont are another source. They appear when old properties with mill history are sold or cleared."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    },
+    {
+      "href": "/landscape/garden-edging.html",
+      "category": "Landscape",
+      "title": "Garden Edging"
+    },
+    {
+      "href": "/stone-gravel/fieldstone.html",
+      "category": "Stone & Gravel",
+      "title": "Fieldstone"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/ashlar-masonry.html",
+    "title": "Ashlar Masonry"
+  },
+  "next": {
+    "href": "/stone-gravel/bluestone-stair-treads.html",
+    "title": "Bluestone Stair Treads"
+  },
+  "suppliers": []
+}

@@ -1,0 +1,99 @@
+{
+  "number": 6,
+  "title": "Moss and Lichen on Roofing",
+  "archiveTitle": "Moss and Lichen on Roofing",
+  "navTitle": "Moss and Lichen",
+  "slug": "moss-and-lichen",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2024-12-30",
+  "dateModified": "2024-12-30",
+  "subtitle": "What it means when they appear, and when to act.",
+  "description": "Moss and lichen on New England roofs — the difference between the two, when they indicate a problem, and when they are simply the roof doing what it does.",
+  "docTitle": "Moss and Lichen on Roofing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/moss-and-lichen.html",
+  "path": "roofing/moss-and-lichen.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "/images/slate-detail.jpg",
+    "alt": "Moss and Lichen on Roofing — Old Canaan Building Materials",
+    "caption": "Lichen on Vermont slate, north-facing slope — New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Moss and lichen on a New England roof generate more anxiety than they deserve. Neither is, by itself, evidence of a failing roof. Both are the natural biological response to the specific conditions of a north-facing slope or a shaded surface in a humid climate. The question is not whether they are there. It is what they indicate about the roof's condition and what, if anything, requires attention."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Moss is green, soft, and three-dimensional — it builds up from the surface as a spongy mat. It holds moisture. Lichen is flat, grey-green to orange-yellow, and crusty — it grows by chemical bonding to the surface and cannot be brushed off without damaging what it grows on. On a slate roof, lichen is nearly always benign. On a cedar shingle roof, moss accumulation indicates a drainage or ventilation problem."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Moss is a bryophyte — a small plant that requires moisture and shade to establish. On roofing, it grows most aggressively on north-facing slopes, in the shadow of trees, and in climates with consistent humidity. Lichen is a symbiotic organism of algae and fungi, extremely slow-growing, that colonizes stone and mineral surfaces. On slate, lichen is part of the roof's natural history. On cedar, it is not typical and indicates unusual surface conditions."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "On slate roofing: lichen is essentially harmless. It does not penetrate the stone or damage it. It can be left indefinitely without consequence. Moss on slate is more concerning — the mat holds moisture against the slate surface, which can accelerate slate face scaling in soft weathering grades. On cedar shingle roofing: moss accumulation indicates moisture retention, which accelerates decay. Identify and correct the cause — typically shade or inadequate ventilation — before treating."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Lichen on an old slate roof is evidence of age, stability, and undisturbed surface. It is not a problem. Treating it aggressively with biocides or pressure washing damages the slate surface and is worse than leaving the lichen alone. The moss on a cedar shingle roof is the thing to address, through shade management and ventilation correction, not through repeated chemical treatment of the symptom."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "This entry is about management, not specification. For moss removal from cedar roofing: zinc strips at the ridge, which release zinc ions in rainwater that inhibit moss growth. For aggressive moss removal: low-pressure soft washing with a dilute sodium hypochlorite solution. Do not pressure wash any roofing material."
+      ]
+    }
+  ],
+  "standard": "Lichen on slate roofing: leave it. Moss on slate: monitor; remove only if accumulation is significant and the slate is a soft weathering grade. Moss on cedar shingle roofing: identify and correct the cause — shade, ventilation — before treating. Zinc strip at the ridge of cedar roofs as preventive maintenance. No pressure washing of any roofing material.",
+  "faqs": [
+    {
+      "question": "Should I remove lichen from my slate roof?",
+      "answer": "No. Lichen on slate is harmless and is evidence of an old, undisturbed roof surface. Removing it by pressure washing or chemical treatment damages the slate surface and is worse than the lichen. Leave it alone."
+    },
+    {
+      "question": "How do I get rid of moss on a cedar shingle roof?",
+      "answer": "Identify and address the cause first — typically shade from overhanging trees or inadequate roof ventilation. Then install zinc strips at the ridge: zinc ions released by rainfall inhibit moss growth across the roof below. Soft washing with a dilute bleach solution removes existing moss without damaging the shingles. Do not pressure wash."
+    },
+    {
+      "question": "Is a mossy roof about to fail?",
+      "answer": "Not necessarily. Moss on a shaded north slope is common and does not by itself indicate roof failure. It does indicate that moisture is retained longer than it should be, which accelerates aging. Inspect the shingles beneath the moss for softness, splitting, and decay. If the shingles are sound, address the cause and treat the moss."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/cedar-shingle-roofing.html",
+      "category": "Roofing",
+      "title": "Cedar Shingle Roofing"
+    },
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    },
+    {
+      "href": "/landscape/stone-walls-landscape.html",
+      "category": "Landscape",
+      "title": "Stone Walls in the Landscape"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/white-cedar-roofing.html",
+    "title": "White Cedar Roofing"
+  },
+  "next": {
+    "href": "/archive/",
+    "title": "The Archive"
+  },
+  "suppliers": []
+}

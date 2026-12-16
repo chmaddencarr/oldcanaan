@@ -1,0 +1,99 @@
+{
+  "number": 7,
+  "title": "Wainscot Paneling — Raised Panel",
+  "archiveTitle": "Wainscot Paneling — Raised Panel",
+  "navTitle": "Wainscot Paneling — Raised Panel",
+  "slug": "raised-panel-wainscot",
+  "category": "interior",
+  "categoryLabel": "Interior",
+  "publishDate": "2026-06-08",
+  "dateModified": "2026-06-08",
+  "subtitle": "The formal wainscot, distinct from beaded board.",
+  "description": "Raised panel wainscot for traditional New England formal rooms — construction, proportion, and how it differs from beaded board wainscot.",
+  "docTitle": "Wainscot Paneling — Raised Panel — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/interior/raised-panel-wainscot.html",
+  "path": "interior/raised-panel-wainscot.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Wainscot Paneling — Raised Panel — Old Canaan Building Materials",
+    "caption": "Raised panel wainscot, Federal-period dining room — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Beaded board wainscot, covered elsewhere in this archive, is the informal wainscot of kitchens and service rooms. Raised panel wainscot is its formal counterpart — a stile-and-rail construction with recessed or raised panels, correct for parlors, dining rooms, and formal entries on traditional New England houses, and a meaningfully different specification in cost, construction, and visual register."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Raised panel wainscot presents as a series of framed panels, each with a beveled or raised profile, set within a stile-and-rail framework, capped with a chair rail molding and based with a baseboard. The shadow lines created by the panel profiles are more architectural and more substantial-feeling than the simple vertical rhythm of beaded board."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Constructed from clear white pine or, in higher-end applications, from poplar or other paint-grade hardwood, with solid wood panels (not MDF, for the most historically correct work, though MDF is an acceptable economy in painted applications) floating within grooved stiles and rails to allow for seasonal wood movement. Standard wainscot height for formal rooms is 32 to 36 inches, capped with a chair rail."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "The panel must float within its frame, not be glued rigidly on all sides, to accommodate seasonal wood movement without cracking. This is a construction detail that distinguishes correctly built raised panel work from work that will eventually crack at the panel edges as the wood moves against a too-rigid joint."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Raised panel wainscot is the historically correct treatment for formal rooms — parlors, dining rooms, formal entrance halls — on Federal, Greek Revival, and Colonial Revival New England houses, where beaded board would read as too informal for the room's function and status within the house."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From millwork shops capable of traditional stile-and-rail panel construction — this is a higher level of joinery than stock beaded board and should be specified from a shop with documented traditional panel experience, not assumed to be standard trim carpentry."
+      ]
+    }
+  ],
+  "standard": "Clear white pine or paint-grade hardwood, stile-and-rail construction with floating panels (not rigidly glued), 32 to 36 inch height with chair rail cap, for formal room wainscot — parlors, dining rooms, formal halls — on traditional New England buildings. Distinct from and more formal than beaded board, which belongs in kitchens and service rooms.",
+  "faqs": [
+    {
+      "question": "What is the difference between raised panel and beaded board wainscot?",
+      "answer": "Raised panel wainscot uses a stile-and-rail frame with recessed or raised panels — more formal, more substantial in appearance, and correct for parlors and dining rooms. Beaded board wainscot is a series of simple vertical boards with a small bead detail — more informal, correct for kitchens and mudrooms."
+    },
+    {
+      "question": "Why must the panels in raised panel wainscot float rather than being glued solid?",
+      "answer": "Wood panels expand and contract seasonally with humidity. A panel glued rigidly on all sides will crack as it tries to move against the constraint. A floating panel, held by the groove in the surrounding frame but not glued along its full perimeter, can move without damage."
+    },
+    {
+      "question": "Is MDF acceptable for raised panel wainscot?",
+      "answer": "For a painted application where budget is a significant factor, MDF panels within a solid wood frame are a reasonable economy. For the highest level of historical accuracy and longevity, solid wood throughout is the correct specification."
+    }
+  ],
+  "related": [
+    {
+      "href": "/interior/beaded-board-wainscot.html",
+      "category": "Interior",
+      "title": "Beaded Board Wainscot"
+    },
+    {
+      "href": "/interior/plaster-walls.html",
+      "category": "Interior",
+      "title": "Plaster Walls — Three-Coat System"
+    },
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/roof-pitch-material.html",
+    "title": "Roof Pitch and Material Correctness"
+  },
+  "next": {
+    "href": "/interior/built-in-cabinetry.html",
+    "title": "Built-In Cabinetry"
+  },
+  "suppliers": []
+}

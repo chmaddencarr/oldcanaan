@@ -1,0 +1,99 @@
+{
+  "number": 3,
+  "title": "Bluestone Terraces",
+  "archiveTitle": "Bluestone Terraces",
+  "navTitle": "Bluestone Terraces",
+  "slug": "bluestone-terraces",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2024-10-07",
+  "dateModified": "2024-10-07",
+  "subtitle": "The landscape application — jointing, drainage, and scale.",
+  "description": "Bluestone terrace paving for traditional New England residential landscape — specification, joint treatment, and drainage for paving that holds its grade.",
+  "docTitle": "Bluestone Terraces — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/bluestone-terraces.html",
+  "path": "landscape/bluestone-terraces.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "/images/bluestone-walkway.jpg",
+    "alt": "Bluestone Terraces — Old Canaan Building Materials",
+    "caption": "Pennsylvania bluestone terrace, natural cleft — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A bluestone terrace is not the same specification as a bluestone walk. The terrace is a destination — a place to sit, to gather, to look out from. Its scale is larger. Its relationship to the house and the landscape requires more consideration. And the specific decisions about joint width, finish, and pattern have more visual consequence at terrace scale than they do on a narrow walk."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The best bluestone terraces read as horizontal planes that are part of the landscape, not applied to it. The stone is thick enough — 1.5 to 2 inches — to have presence. The joints are tight. The pattern is either irregular (the natural variation of random-set bluestone) or ashlar (a more formal rectangular pattern with consistent joint lines). The color of the stone harmonizes with the grey-green of New England plantings and the grey of granite and cedar."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Bluestone terrace paving is Pennsylvania or New York bluestone, thermal or natural cleft finish, in irregular or ashlar patterns, minimum 1.5\" thick. Irregular patterns use random-shaped pieces set with tight joints (3/8\" to 1/2\"). Ashlar patterns use rectangular pieces in a running bond or other regular pattern. The base is 4 to 6 inches of compacted crushed stone over undisturbed or compacted subgrade."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Bluestone terrace paving behaves well in New England conditions when correctly installed. The primary failure mode is frost heave — individual stones rising as the base material freezes. This is almost always a drainage problem: water collecting under the stones has no path to drain, saturates the base, and heaves with frost."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Bluestone is the dominant paving stone of traditional New England terraces and gardens for the same reason it is correct for walks: it is the regional stone, quarried in the Northeast, and it weathers in a way that connects the paving to the surrounding landscape."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From stone yards. For a terrace, order slightly more than calculated — 10% overage is standard for irregular patterns, 5% for ashlar. Specify finish (thermal or natural cleft), pattern (irregular or ashlar), and thickness (1.5\" minimum). Confirm domestic origin — Pennsylvania or New York bluestone."
+      ]
+    }
+  ],
+  "standard": "Pennsylvania or New York bluestone, thermal or natural cleft finish, 1.5\" minimum thickness, irregular or ashlar pattern, for terraces at traditional New England residential properties. Four-inch compacted crushed stone base (not crusher run) with positive drainage. Joints filled with stone dust or left open for planting. No imported blue limestone. The terrace reads with the landscape when the stone comes from the landscape.",
+  "faqs": [
+    {
+      "question": "What is the correct joint width for a bluestone terrace?",
+      "answer": "For irregular (random) bluestone, joints typically range from 3/8\" to 3/4\" depending on the size variation of the pieces. For ashlar patterns, consistent 3/8\" to 1/2\" joints are standard. Avoid joints wider than 3/4\" — wide joints collect debris and are visually distracting."
+    },
+    {
+      "question": "Should bluestone terrace joints be mortared or left open?",
+      "answer": "Mortared joints are more stable and prevent weeds. Open joints allow planting of low groundcovers between stones, which is appropriate for an informal garden setting. Mortared joints are correct for formal terraces and terraces adjacent to the house foundation."
+    },
+    {
+      "question": "How do I prevent bluestone terrace stones from heaving in winter?",
+      "answer": "The answer is almost always drainage. Ensure the base is crushed stone (not crusher run with fines) so water drains freely through it. Grade the terrace so water moves away from the house and does not pond anywhere on the surface."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/bluestone.html",
+      "category": "Stone & Gravel",
+      "title": "Bluestone"
+    },
+    {
+      "href": "/stone-gravel/bluestone-pool-coping.html",
+      "category": "Stone & Gravel",
+      "title": "Bluestone Pool Coping"
+    },
+    {
+      "href": "/landscape/gravel-paths.html",
+      "category": "Landscape",
+      "title": "Gravel Paths"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/gravel-paths.html",
+    "title": "Gravel Paths"
+  },
+  "next": {
+    "href": "/landscape/native-meadow-grass.html",
+    "title": "Native Meadow Grass"
+  },
+  "suppliers": []
+}

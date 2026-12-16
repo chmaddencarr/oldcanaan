@@ -1,0 +1,101 @@
+{
+  "number": 23,
+  "title": "Painted Brick",
+  "archiveTitle": "Painted Brick",
+  "navTitle": "Painted Brick",
+  "slug": "painted-brick",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2025-04-28",
+  "dateModified": "2025-04-28",
+  "subtitle": "When it is correct and when it is a mistake that cannot be undone.",
+  "description": "Painted brick on New England buildings — when the paint is historically correct, when it is not, and why repainting is permanent.",
+  "docTitle": "Painted Brick — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/painted-brick.html",
+  "path": "wood-exteriors/painted-brick.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-foundation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Painting brick is a decision that cannot be easily reversed. Once a brick building is painted, the paint must be maintained indefinitely — the alternative is an expensive and often damaging removal process. This is not an argument against ever painting brick. Some New England brick buildings were painted from the beginning and look correct painted. It is an argument for understanding what you are deciding before you decide it."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A painted brick building reads entirely differently from an unpainted brick building. The texture of the brick disappears under the paint; the mortar joints disappear; the color becomes whatever the paint is rather than the inherent color of the brick. On a building where the paint is historically correct — a Federal period house that was painted white from its construction — the painted surface is part of what the building is. On a building where the paint was applied as a later decision, the paint reads as an overlay."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Historically, some New England brick buildings were painted at construction — typically Federal and Greek Revival period houses where a smooth, white exterior was part of the design intent. The paint used was lead-based oil paint. Contemporary exterior masonry paint for brick includes elastomeric coatings (for buildings with known moisture issues), mineral silicate paint (Keim Mineral Paint — highly vapor-permeable and the most durable modern masonry paint), and standard latex exterior paint (least durable, least appropriate)."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Paint on brick must be re-painted on a cycle, indefinitely. The first painting commits the building to this cycle. Paint that fails and is not renewed allows water to infiltrate behind the film, which causes spalling of the brick face as the paint traps moisture. The correct paint for a brick building that will be maintained is a mineral silicate paint — breathable, highly durable, and bonds chemically to the masonry."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Painting brick is correct on buildings where it is historically documented. It is a mistake on unpainted historic brick where the brick face and mortar color are part of the building's character. The test is simple: was it painted originally? If yes, paint it correctly. If no, leave it alone."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Keim Mineral Paint (mineral silicate) from specialty architectural coatings suppliers. It is the most durable and most vapor-permeable exterior masonry paint available and the correct specification for brick that will be painted."
+      ]
+    }
+  ],
+  "standard": "Keim Mineral Paint or equivalent mineral silicate paint for brick buildings that are historically painted or that must be painted for preservation reasons. Do not paint unpainted historic brick. The decision to paint brick is permanent — plan for indefinite repainting on a 15 to 20 year cycle with mineral silicate paint.",
+  "faqs": [
+    {
+      "question": "Can painted brick be unpainted?",
+      "answer": "Yes, but with difficulty and risk. Paint removal from brick typically requires chemical stripping, which can damage the brick face if not done carefully, or abrasive blasting, which almost always damages the brick face. For most painted historic brick buildings, the correct decision is to maintain the paint correctly rather than attempt removal."
+    },
+    {
+      "question": "What is the best paint for an exterior brick building?",
+      "answer": "Keim Mineral Paint — a mineral silicate paint that bonds chemically to the masonry, is highly vapor-permeable, and lasts 20 to 30 years. It is not available at hardware stores and costs more than latex, but it is the only exterior masonry paint that performs correctly over the full life of a building."
+    },
+    {
+      "question": "My brick building was painted by a previous owner and the paint is failing. What do I do?",
+      "answer": "Remove all loose and failing paint by hand scraping and wire brushing. Do not pressure wash or blast. Apply a breathable masonry consolidant to areas of damaged brick face. Repaint with Keim Mineral Paint or a compatible elastomeric coating, following the manufacturer's preparation requirements."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/brick.html",
+      "category": "Stone & Gravel",
+      "title": "Brick"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    },
+    {
+      "href": "/paints-finishes/traditional-color-palettes.html",
+      "category": "Paints & Finishes",
+      "title": "Traditional Color Palettes"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/vertical-grain-douglas-fir.html",
+    "title": "Vertical Grain Douglas Fir"
+  },
+  "next": {
+    "href": "/metal-details/copper-gutters.html",
+    "title": "Copper Gutters"
+  },
+  "suppliers": [
+    "Keim"
+  ]
+}

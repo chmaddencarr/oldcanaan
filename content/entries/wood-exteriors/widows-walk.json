@@ -1,0 +1,99 @@
+{
+  "number": 27,
+  "title": "Widow's Walk Construction",
+  "archiveTitle": "Widow's Walk Construction",
+  "navTitle": "Widow's Walk Construction",
+  "slug": "widows-walk",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2026-02-23",
+  "dateModified": "2026-02-23",
+  "subtitle": "The rooftop platform of the coastal New England house.",
+  "description": "Widow's walk construction for coastal New England buildings — material, railing detail, and the maintenance demands of a rooftop platform.",
+  "docTitle": "Widow's Walk Construction — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/widows-walk.html",
+  "path": "wood-exteriors/widows-walk.html",
+  "imageUrl": "https://oldcanaan.com/images/cedar-shakes-gambrel.jpg",
+  "photo": {
+    "src": "/images/cedar-shakes-gambrel.jpg",
+    "alt": "Widow's Walk Construction — Old Canaan Building Materials",
+    "caption": "Widow's walk platform and railing, coastal Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The widow's walk — a railed platform at the peak of a roof, traditionally associated with coastal New England houses — is one of the most evocative architectural details in the regional vocabulary, and one of the most demanding to maintain. A platform at the highest point of the roof, exposed to the full force of coastal weather, asks more of its waterproofing detail than almost any other feature on the house."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A widow's walk is a flat or gently sloped platform, typically 6 to 10 feet square, set at the ridge of a roof, enclosed by a turned or simple balustrade railing 36 to 42 inches tall. Access is by a hatch or small stair from the attic below. The platform surface is often a small deck or walking surface distinct from the surrounding roofing material."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Construction requires a fully framed and waterproofed platform integrated into the roof structure — typically a built-up or membrane roof system (covered separately in the flat roof materials entry) at the platform itself, with the surrounding roof slopes flashed carefully into the platform's perimeter. The railing is painted wood, turned balusters or simple square stock, matching the architectural vocabulary of the house's other railings and trim."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "The waterproofing detail where the platform meets the surrounding sloped roof is the most vulnerable point in the entire roof system. Coastal exposure accelerates wear on both the waterproofing membrane and the painted wood railing, which requires more frequent maintenance than railings at grade."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A widow's walk is correct on coastal New England houses of the appropriate period and style — particularly Federal and Greek Revival sea captains' houses — where it is historically documented or stylistically appropriate. It is not a feature to add casually; the structural and waterproofing requirements are significant."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Design and construction require a roofing contractor experienced in flat or low-slope membrane roofing integrated with sloped roof framing, plus a carpenter for the railing and platform woodwork. This is not a standard residential roofing scope."
+      ]
+    }
+  ],
+  "standard": "Fully framed and membrane-waterproofed rooftop platform, painted wood balustrade railing matching the house's architectural vocabulary, for widow's walks on coastal New England houses of appropriate period and style. Inspect the platform-to-roof transition annually — this is the most vulnerable detail on the building.",
+  "faqs": [
+    {
+      "question": "What is a widow's walk for?",
+      "answer": "Historically associated with the wives of sea captains watching for returning ships, though the architectural and practical reality is more often that it provided rooftop access for chimney maintenance and a vantage point in coastal communities. The name reflects the romantic tradition more than a documented universal function."
+    },
+    {
+      "question": "Can a widow's walk be added to a house that did not originally have one?",
+      "answer": "Structurally and aesthetically possible, but it is a significant alteration requiring careful design to look original rather than applied. Research the specific architectural period and regional precedent before adding one to a historic building."
+    },
+    {
+      "question": "How often does the railing need repainting?",
+      "answer": "More frequently than railings at grade due to coastal exposure and wind-driven moisture — every 3 to 5 years is typical, compared to 7 to 10 years for sheltered exterior woodwork."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/flat-roof-materials.html",
+      "category": "Roofing",
+      "title": "Flat Roof Materials"
+    },
+    {
+      "href": "/wood-exteriors/exterior-shutters.html",
+      "category": "Wood Exteriors",
+      "title": "Exterior Shutters"
+    },
+    {
+      "href": "/metal-details/roof-flashing.html",
+      "category": "Metal Details",
+      "title": "Roof Flashing"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/built-in-gutters.html",
+    "title": "Gutter Boards and Built-In Gutters"
+  },
+  "next": {
+    "href": "/metal-details/aluminum.html",
+    "title": "Aluminum"
+  },
+  "suppliers": []
+}

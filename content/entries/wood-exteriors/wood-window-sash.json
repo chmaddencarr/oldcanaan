@@ -1,0 +1,101 @@
+{
+  "number": 16,
+  "title": "Wood Window Sash",
+  "archiveTitle": "Wood Window Sash",
+  "navTitle": "Wood Window Sash",
+  "slug": "wood-window-sash",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2025-03-10",
+  "dateModified": "2025-03-10",
+  "subtitle": "The window the house was designed for.",
+  "description": "Wood window sash for traditional New England buildings — species, glazing, profiles, and why replacement windows are almost always the wrong answer.",
+  "docTitle": "Wood Window Sash — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/wood-window-sash.html",
+  "path": "wood-exteriors/wood-window-sash.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The original wood windows in an old New England house are almost certainly better than anything available to replace them. This is not sentiment. It is a material fact. Old-growth pine or fir sash, properly maintained, outperforms vinyl and aluminum replacement windows on every measure that matters over a fifty-year horizon. The industry that sells replacements is not wrong that old windows can be improved. It is wrong about what the improvement should be."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The wood window sash of a traditional New England house is characterized by its muntin profile — the narrow, slightly molded bar that divides the glass — and by the proportion of glass to frame. Federal-period windows have very fine muntins, sometimes as narrow as 7/8 inch face width. Victorian windows have wider, more elaborately profiled muntins. The glass in original windows is wavy and reflective in a way that modern float glass is not — the slight distortion is visible from the street and is part of what makes an old house look like an old house."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Traditional window sash in New England is built from old-growth eastern white pine or Douglas fir — dense, fine-grained, extremely stable material that painted and maintained correctly lasts centuries. The sash is double-hung in most New England residential applications: two sashes in a single frame, each sliding vertically. Glazing is single-pane in original windows, set in linseed oil putty with a triangular face profile."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A wood window sash that is properly maintained — putty reglazed every 15 to 20 years, paint renewed before bare wood is exposed, weather-stripped with appropriate compression strips at the meeting rail — is an excellent performing window. Adding a low-e interior storm window achieves energy performance comparable to a modern double-pane replacement unit at a fraction of the cost and without destroying the historic fabric."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The replacement window industry has convinced a generation of homeowners that old windows are energy problems that must be solved by replacement. The energy argument is largely false — the frame and sash of a double-hung window represent a small fraction of the building envelope's heat loss, and air infiltration at the sash, not conduction through the glass, is the actual issue. Air infiltration is solved by weather-stripping, not replacement."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Repair: find a millwork shop that can reglaze, re-putty, and repair existing sash. Replacement sash: Marvin, Pella, and several specialty millwork shops produce replacement sash in the original profiles. For historic windows requiring new sash, Architectural Components Group in Montague, Massachusetts, produces reproduction sash in period profiles."
+      ]
+    }
+  ],
+  "standard": "Original old-growth pine or fir double-hung sash, reglazed with linseed oil putty on a 15 to 20 year cycle, weather-stripped, and fitted with low-e interior storm windows where energy performance is the concern. Replacement with vinyl or aluminum is not the correct answer for a traditional New England building. Maintain what is there.",
+  "faqs": [
+    {
+      "question": "Are old wood windows really less efficient than replacement windows?",
+      "answer": "The efficiency gap is smaller than the replacement window industry suggests. The frame and glass of a double-hung window represent a small fraction of the building envelope. Air infiltration at poorly maintained sash is the real energy issue, and it is solved by weather-stripping. A maintained original window with an interior storm panel performs comparably to a replacement double-pane unit."
+    },
+    {
+      "question": "What putty is correct for reglazing wood windows?",
+      "answer": "Traditional linseed oil glazing compound — Sarco Type M or equivalent. Oil-based putty penetrates and bonds to both glass and wood, remains slightly flexible as it cures, and lasts 15 to 20 years before reglazing is needed. Latex glazing compounds do not bond as well and do not last as long."
+    },
+    {
+      "question": "How do I know if my original window sash is worth saving?",
+      "answer": "Check the sill and the bottom rail of the lower sash — these are the first areas to show rot. Probe with a screwdriver: if the wood is solid, the sash is saveable. If the wood is punky and gives under light pressure, that specific piece needs repair or replacement. Most original sash has solid stiles and top rails even when the bottom rail needs attention."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/wood-exteriors/exterior-shutters.html",
+      "category": "Wood Exteriors",
+      "title": "Exterior Shutters"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/cobblestone-mortar-joints.html",
+    "title": "Cobblestone Mortar Joints"
+  },
+  "next": {
+    "href": "/wood-exteriors/porch-decking.html",
+    "title": "Porch Decking"
+  },
+  "suppliers": [
+    "Architectural Components Group"
+  ]
+}

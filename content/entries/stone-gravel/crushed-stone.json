@@ -1,0 +1,99 @@
+{
+  "number": 10,
+  "title": "Crushed Stone",
+  "archiveTitle": "Crushed Stone",
+  "navTitle": "Crushed Stone",
+  "slug": "crushed-stone",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2024-01-29",
+  "dateModified": "2024-01-29",
+  "subtitle": "The compacted base beneath everything that holds.",
+  "description": "Crushed trap rock and granite — the base course material for all New England exterior paving. Grade, depth, and specification for traditional work.",
+  "docTitle": "Crushed Stone — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/crushed-stone.html",
+  "path": "stone-gravel/crushed-stone.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-wall-gravel.jpg",
+  "photo": {
+    "src": "/images/stone-wall-gravel.jpg",
+    "alt": "Crushed Stone — Old Canaan Building Materials",
+    "caption": "Three-quarter inch crushed trap rock, Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Crushed stone is not a finish material. It is the material that makes finish materials possible. Every bluestone terrace, every gravel drive, every brick walk that has held its grade for forty years is sitting on crushed stone, compacted in lifts. Getting it right is invisible work. Getting it wrong is a heaved patio and a failed drain."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Angular. Grey to blue-grey. The edges are sharp and fresh from the crusher — nothing like the rounded softness of river-washed gravel. It locks together when compacted. It does not shift. Under foot it feels solid, not loose. You do not walk on it. You walk on what sits above it."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Crushed stone in New England is almost always crushed trap rock or crushed granite, depending on the region. Trap rock — the dark basaltic stone quarried extensively in Connecticut and New Jersey — crushes to a blue-grey angular aggregate with excellent load-bearing characteristics. Crushed granite is lighter in color, warmer in tone, and more common north of Hartford. The standard grades for base work are 3/4\" processed (also called 3/4\" clean) and 3/4\" crusher run, which includes fines and compacts more densely. For drainage applications, specify 1/2\" or 3/4\" clean, no fines."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Properly compacted crushed stone does not move. It sheds water through its voids while maintaining grade. Crusher run, with its fines included, binds tighter under compaction and is preferred for sub-base work beneath pavers and stone. Clean crushed stone — fines washed out — is the correct choice for drainage swales, French drains, and anywhere water management is the primary function. Neither material is appropriate as a surface finish on its own."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "New England frost requires a base that moves with the ground and recovers. Crushed stone, compacted in 4\" lifts to 95% proctor density, accommodates frost heave better than concrete sub-bases, which crack. The angular geometry of crushed trap rock or granite interlocks under load in a way that rounded river gravel cannot. For anything that needs to hold grade over a New England winter, crushed stone base is the correct answer."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Order by the ton from a local stone yard or quarry. For a standard 4\" base over 100 square feet, figure approximately 1.25 tons of 3/4\" crusher run. Specify \"3/4 crusher run trap rock\" or \"3/4 clean crushed granite\" — the distinction matters and the supplier will understand it. Ask whether the material is washed or unwashed. For drainage applications, washed and clean. For base compaction, crusher run with fines."
+      ]
+    }
+  ],
+  "standard": "Three-quarter inch crusher run trap rock or crushed granite, compacted in 4-inch lifts to 95% proctor density, for all base course work beneath stone, brick, and gravel surfaces. Minimum 6 inches total depth in New England frost conditions. For drainage applications, specify 3/4-inch clean washed stone, no fines. This is not finish material. It is structure.",
+  "faqs": [
+    {
+      "question": "What is the difference between crusher run and clean crushed stone?",
+      "answer": "Crusher run includes all the fines and dust produced in crushing. It compacts to a dense, stable mass and is correct for sub-base work. Clean crushed stone has the fines washed out, leaving voids between the aggregate. It drains freely and is correct for French drains and drainage beds. They are not interchangeable."
+    },
+    {
+      "question": "How deep should crushed stone base be for a bluestone patio in Connecticut?",
+      "answer": "A minimum of 6 inches of compacted crushed stone base, placed in two 3-inch lifts, each compacted before the next is added. In areas with poor drainage or heavy clay soil, 8 to 10 inches is more reliable. The depth is not decorative. It is what separates a patio that holds for thirty years from one that heaves in the third winter."
+    },
+    {
+      "question": "Can I use pea gravel instead of crushed stone for a base?",
+      "answer": "No. Pea gravel is rounded and does not interlock. It shifts under load and does not compact to a stable mass. It is appropriate as a surface material in certain applications. It is never appropriate as a structural base."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/pea-gravel.html",
+      "category": "Stone & Gravel",
+      "title": "Native River-Washed Pea Gravel"
+    },
+    {
+      "href": "/stone-gravel/bluestone.html",
+      "category": "Stone & Gravel",
+      "title": "Bluestone"
+    },
+    {
+      "href": "/stone-gravel/belgian-block.html",
+      "category": "Stone & Gravel",
+      "title": "Belgian Block"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/granite-sills.html",
+    "title": "Granite Sills"
+  },
+  "next": {
+    "href": "/stone-gravel/marble-chips.html",
+    "title": "Marble Chips"
+  },
+  "suppliers": []
+}

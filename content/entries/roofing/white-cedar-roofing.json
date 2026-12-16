@@ -1,0 +1,101 @@
+{
+  "number": 5,
+  "title": "White Cedar Roofing",
+  "archiveTitle": "White Cedar Roofing",
+  "navTitle": "White Cedar Roofing",
+  "slug": "white-cedar-roofing",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2024-12-23",
+  "dateModified": "2024-12-23",
+  "subtitle": "The regional alternative, and why it matters that it is regional.",
+  "description": "Eastern white cedar shingles for roofing in New England — why they are the regionally correct alternative to western red cedar in traditional work.",
+  "docTitle": "White Cedar Roofing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/white-cedar-roofing.html",
+  "path": "roofing/white-cedar-roofing.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "/images/slate-detail.jpg",
+    "alt": "White Cedar Roofing — Old Canaan Building Materials",
+    "caption": "Eastern white cedar shingles, natural weathering — coastal New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Eastern white cedar is the native alternative to western red cedar for roofing in New England. It grows here. It has been split into shingles and applied to roofs in this region since the 17th century. It is lighter in color than western red cedar, weathers to a slightly different grey, and is available from regional mills in ways that western red cedar, shipped from the Pacific Northwest, is not. In a region that values the authentic and the local, it is worth knowing the difference."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Eastern white cedar shingles are lighter in color than western red cedar — pale cream to very light grey when new, weathering to a silver-white in exposed conditions. The texture is similar: smooth sawn face, slight taper, consistent thickness at the butt. The grey of weathered eastern white cedar is slightly cooler and lighter than weathered western red cedar, which weathers to a warmer grey-brown."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Eastern white cedar (Thuja occidentalis) is native to the Northeast and is commercially harvested in Maine, Vermont, New Hampshire, and upstate New York. It produces lighter, smaller shingles than western red cedar — typically 16\" and 18\" lengths rather than 24\" — and is graded similarly: clear, select, and utility. For roofing, specify clear or select grade. Eastern white cedar shingles are available from Maine cedar shingle mills and some New England lumber dealers."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Eastern white cedar roofing behaves similarly to western red cedar: 25 to 35 years on a correctly installed skip-sheathed roof. It has good natural decay resistance, though somewhat less than western red cedar. It is lighter in weight, which is a modest structural advantage on older roof framing."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "For a traditional New England building where provenance matters, eastern white cedar is the regionally correct material. It is what the original buildings used. It comes from the same forests that produced the other cedar materials on the building. In the spirit of Old Canaan — connecting the material to its place — eastern white cedar roofing is as specific and as correct as river-washed pea gravel from Connecticut riverbeds."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From Maine cedar shingle mills and New England lumber dealers that source from regional mills. It is not as widely available as western red cedar from national distributors. Call ahead and order early — it is a specialty item at most non-regional dealers."
+      ]
+    }
+  ],
+  "standard": "Eastern white cedar, clear or select grade, 16 or 18-inch length, over 1x4 skip sheathing, for roofing on traditional New England residential buildings where regional material provenance is the specification. Stainless steel nails. Copper flashings. This is the shingle New England produced for its own buildings, and its regional character is part of its correctness.",
+  "faqs": [
+    {
+      "question": "What is the difference between eastern white cedar and western red cedar shingles?",
+      "answer": "Eastern white cedar is native to New England, lighter in color and weight, and weathers to a slightly cooler grey. Western red cedar is from the Pacific Northwest, darker in color, slightly more decay-resistant, and more widely available. Both are appropriate for New England roofing."
+    },
+    {
+      "question": "Where can I buy eastern white cedar shingles in Connecticut?",
+      "answer": "From lumber dealers that source from Maine and Vermont cedar mills. Ring's End, Connecticut's regional lumber dealer, occasionally stocks eastern white cedar. Call ahead — it is not always a stock item."
+    },
+    {
+      "question": "Does eastern white cedar perform as well as western red cedar for roofing?",
+      "answer": "Yes, within its natural range. It has slightly lower natural decay resistance than western red cedar but performs well in New England conditions with proper ventilation and installation."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/eastern-white-cedar.html",
+      "category": "Wood Exteriors",
+      "title": "Eastern White Cedar"
+    },
+    {
+      "href": "/roofing/cedar-shingle-roofing.html",
+      "category": "Roofing",
+      "title": "Cedar Shingle Roofing"
+    },
+    {
+      "href": "/wood-exteriors/wood-shingle-siding.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Shingle Siding"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/ice-and-water-shield.html",
+    "title": "Ice and Water Shield"
+  },
+  "next": {
+    "href": "/roofing/moss-and-lichen.html",
+    "title": "Moss and Lichen"
+  },
+  "suppliers": [
+    "Ring's End"
+  ]
+}

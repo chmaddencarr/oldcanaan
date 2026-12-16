@@ -1,0 +1,99 @@
+{
+  "number": 20,
+  "title": "Copper Downspout Boots",
+  "archiveTitle": "Copper Downspout Boots",
+  "navTitle": "Copper Downspout Boots",
+  "slug": "copper-downspout-boots",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2026-03-09",
+  "dateModified": "2026-03-09",
+  "subtitle": "The detail at grade that finishes the system correctly.",
+  "description": "Copper downspout boots for New England gutter systems — the elbow at grade that directs water away from the foundation, specified on its own.",
+  "docTitle": "Copper Downspout Boots — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/copper-downspout-boots.html",
+  "path": "metal-details/copper-downspout-boots.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "/images/copper-gutters.jpg",
+    "alt": "Copper Downspout Boots — Old Canaan Building Materials",
+    "caption": "Copper downspout boot at grade — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The downspout boot is a small, often overlooked component: the curved elbow piece at the base of a downspout that redirects water from vertical fall to a horizontal or angled discharge away from the foundation. It is mentioned in passing in the broader copper gutter entry, but it deserves its own specification, because getting it wrong undermines the entire drainage system above it."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A copper downspout boot is a simple curved or angled fitting, typically 3 or 4 inches in diameter matching the downspout above it, that turns the water flow from vertical to a controlled discharge direction at grade. In copper, it weathers to match the downspout and gutter system above it, reading as a continuation of the same material rather than a separate component."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Boots are formed from 16-ounce copper sheet, soldered to match the downspout diameter, with the discharge angle cut and formed to direct water 4 to 6 feet from the foundation at minimum, or connected to an underground drainage line. Custom fabrication is standard — boots are not typically a stock item and are formed to the specific downspout and discharge requirement."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A correctly fabricated and positioned boot directs roof water away from the foundation reliably for the life of the copper system. An incorrectly sized or positioned boot — too short a discharge, wrong angle, or simply missing — allows water to pool at the foundation, which is one of the most common causes of basement moisture problems in older New England houses."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The boot is the last component in the water management chain that begins at the roof. A beautiful copper gutter and downspout system that terminates without a properly directed boot has not actually solved the problem it exists to solve — it has just moved standing water from the roof to the foundation."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through the same sheet metal contractor fabricating the gutter and downspout system. Specify discharge length (minimum 4 to 6 feet from foundation) and connection method (free discharge, splash block, or tie-in to underground drain line) explicitly."
+      ]
+    }
+  ],
+  "standard": "Sixteen-ounce copper downspout boots, formed to match downspout diameter, directing discharge minimum 4 to 6 feet from the foundation or connected to an underground drainage line, at every downspout termination on traditional New England buildings. This is the component that determines whether the gutter system actually protects the foundation.",
+  "faqs": [
+    {
+      "question": "How far from the house should a downspout discharge water?",
+      "answer": "Minimum 4 to 6 feet, more if the grade allows. Water discharged immediately at the foundation wall defeats the purpose of the gutter system regardless of how well the boot itself is made."
+    },
+    {
+      "question": "Should downspout boots connect to underground drain lines?",
+      "answer": "Where grading does not allow sufficient surface discharge distance, or where the property has a documented foundation moisture issue, tying into an underground drain line that discharges well away from the house or to a dry well is the correct solution."
+    },
+    {
+      "question": "Can a missing or damaged downspout boot cause basement water problems?",
+      "answer": "Yes, very commonly. A downspout discharging directly at the foundation, whether from a missing boot, an undersized boot, or one positioned incorrectly, is one of the most frequent and most fixable causes of basement moisture in older houses."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-gutters.html",
+      "category": "Metal Details",
+      "title": "Copper Gutters"
+    },
+    {
+      "href": "/metal-details/copper-conductor-heads.html",
+      "category": "Metal Details",
+      "title": "Copper Conductor Heads"
+    },
+    {
+      "href": "/metal-details/bronze-downspout-straps.html",
+      "category": "Metal Details",
+      "title": "Bronze Downspout Straps"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/aluminum.html",
+    "title": "Aluminum"
+  },
+  "next": {
+    "href": "/metal-details/iron-gate-hardware.html",
+    "title": "Iron Gate Hardware"
+  },
+  "suppliers": []
+}
