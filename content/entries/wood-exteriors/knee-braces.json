@@ -1,0 +1,99 @@
+{
+  "number": 18,
+  "title": "Knee Braces and Decorative Brackets",
+  "archiveTitle": "Knee Braces and Decorative Brackets",
+  "navTitle": "Knee Braces and Decorative Brackets",
+  "slug": "knee-braces",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2025-03-24",
+  "dateModified": "2025-03-24",
+  "subtitle": "The structural detail that became ornamental, and how to read the difference.",
+  "description": "Knee braces and decorative brackets on traditional New England buildings — what they are structurally, what they are ornamentally, and how to specify them correctly.",
+  "docTitle": "Knee Braces and Decorative Brackets — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/knee-braces.html",
+  "path": "wood-exteriors/knee-braces.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "Knee Braces and Decorative Brackets — Old Canaan Building Materials",
+    "caption": "Sawn knee brace, Craftsman-period porch — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The knee brace at a porch post is either structural or decorative, and the distinction matters when you are repairing or adding one. On a timber-framed porch, the knee brace — a diagonal member running from the post to the beam — carries real load and is a structural element. On a later porch with dimensional lumber framing, what looks like a knee brace is almost always ornamental, nailed to the post and beam faces without structural function. Knowing which you have determines how you work on it."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A structural knee brace is a solid timber, typically 4x4 or larger, set into mortises in both the post and the beam at 45 degrees. It is heavy, the joint is deep, and removing it would change the structural behavior of the frame. A decorative bracket is a sawn piece of 2x stock or thicker lumber, nailed to the face of the post and beam, often with a curved profile and sometimes with applied ornament. It is present, but removing it would not change anything structural."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Structural knee braces appear on timber-framed porches of the 18th and early 19th centuries. Decorative brackets became common in the Victorian era, when the application of ornamental wood detail to otherwise conventional framing was standard practice. Craftsman-period porches (1905-1930) used large, simple sawn brackets that read as structural but are typically applied. Greek Revival porches used pilasters and entablatures rather than knee braces."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Decorative brackets fail at the fastening — the nails or screws that attach them to the post and beam rust and lose grip, or the end grain of the bracket rots where it bears against the post face. Structural knee braces fail at the mortise, where checking opens the joint to water and rot follows. The repair approach is different for each."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A porch bracket or knee brace that is correct for the building's period and style is an integral part of the building's character. A bracket added without understanding the period — a Victorian sawn bracket on a Federal doorway, or a missing bracket replaced with the wrong profile — reads as wrong immediately to anyone who knows the building type."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Millwork shops can reproduce period bracket profiles. Architectural Millwork suppliers stock a range of standard sawn bracket profiles for Victorian and Craftsman applications. For structural knee braces on timber-framed porches, a timber framer or structural carpenter is the correct resource."
+      ]
+    }
+  ],
+  "standard": "Period-correct bracket profile in clear white pine or clear Douglas fir, back-primed, painted to match trim, for decorative bracket replacement or addition on traditional New England porches. Structural knee braces on timber-framed porches: consult a structural engineer or timber framer before modifying. Do not add decorative brackets that are not period-correct for the building.",
+  "faqs": [
+    {
+      "question": "How do I know if my porch knee braces are structural?",
+      "answer": "If the brace is a solid timber set into mortises in the post and beam — you can see the joint — it is structural. If it is a piece of lumber nailed to the face of the post and beam with the joint exposed and applied, it is decorative. When in doubt, consult a structural engineer before removing or modifying."
+    },
+    {
+      "question": "What is the correct bracket profile for a Craftsman-period porch?",
+      "answer": "A large, simple sawn bracket — typically a tapered rectangular form with a straight or slightly curved lower edge, without Victorian scrollwork. The Craftsman bracket reads as structural even when it is not. Proportions: roughly 12 to 18 inches in each leg, 2 to 3 inches thick."
+    },
+    {
+      "question": "My porch brackets are rotting. Should I replace them in wood or use a synthetic material?",
+      "answer": "Wood, in the same species and profile as the original. A skilled millwork shop can reproduce any bracket profile from a sample. Synthetic brackets made from PVC or urethane foam are dimensionally stable and do not rot, but they read differently than wood at close range and are not appropriate on historic buildings."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/wood-exteriors/trim-boards.html",
+      "category": "Wood Exteriors",
+      "title": "Trim Boards"
+    },
+    {
+      "href": "/wood-exteriors/timber-framing.html",
+      "category": "Wood Exteriors",
+      "title": "Timber Framing"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/porch-decking.html",
+    "title": "Porch Decking"
+  },
+  "next": {
+    "href": "/wood-exteriors/barn-doors.html",
+    "title": "Barn Doors"
+  },
+  "suppliers": []
+}

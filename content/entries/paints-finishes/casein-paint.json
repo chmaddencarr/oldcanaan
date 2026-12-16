@@ -1,0 +1,99 @@
+{
+  "number": 19,
+  "title": "Casein Paint",
+  "archiveTitle": "Casein Paint",
+  "navTitle": "Casein Paint",
+  "slug": "casein-paint",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2026-03-23",
+  "dateModified": "2026-03-23",
+  "subtitle": "The milk-derived binder, distinct from milk paint itself.",
+  "description": "Casein paint for traditional New England interiors — how it differs from milk paint, its specific working properties, and where it is correctly used.",
+  "docTitle": "Casein Paint — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/casein-paint.html",
+  "path": "paints-finishes/casein-paint.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Casein Paint — Old Canaan Building Materials",
+    "caption": "Casein paint, flat interior wall finish — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Casein paint and milk paint are often discussed as if they are the same material, and they are related but not identical. Both use casein — the principal protein in milk — as a binder, but casein paint as a distinct commercial category typically refers to a more refined, more consistently performing formulation than the traditional farmhouse milk paint recipe, and it has its own specific working properties worth knowing."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Casein paint dries to a completely flat, chalky, absorbent finish with no sheen whatsoever — flatter than the flattest modern latex paint. The color has a particular depth because the paint does not form a reflective film; light is absorbed rather than bounced back, producing a quality some painters describe as velvety."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Casein paint is a water-based paint using purified casein protein, often combined with lime, as the binder, with pigment added for color. Commercial casein paints are more refined and standardized than traditional milk paint, which is mixed from raw milk protein and can vary batch to batch. Old Fashioned Milk Paint Company and Real Milk Paint Company produce both traditional milk paint and more refined casein-based products."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Casein paint is not washable or scrubbable in the way a modern latex or alkyd paint is — its flat, absorbent finish is part of its character but also its limitation. It is correct for walls and ceilings in low-traffic, low-moisture rooms. It is not correct for kitchens, bathrooms, or high-traffic surfaces without a protective topcoat."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Casein paint produces an interior wall finish with a depth and quality that no modern paint technology replicates, correct for historically sensitive interiors where the period finish character matters. It is a finish choice for rooms where its limitations — no scrubbing, careful application — are acceptable trade-offs for its appearance."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Old Fashioned Milk Paint Company and Real Milk Paint Company both offer casein-based and traditional milk paint products through their websites and specialty dealers. Mixed fresh from powder for most products; follow manufacturer mixing ratios precisely."
+      ]
+    }
+  ],
+  "standard": "Casein-based paint, mixed from powder per manufacturer specification, for interior walls and ceilings in low-traffic, low-moisture rooms of traditional New England buildings where a flat, absorbent, historically appropriate finish is the specification. Not for kitchens, bathrooms, or surfaces requiring washability without a protective topcoat.",
+  "faqs": [
+    {
+      "question": "Is casein paint the same as milk paint?",
+      "answer": "Related but not identical. Both use casein protein as the binder. Milk paint in the traditional sense is a simpler, more variable farmhouse recipe. Commercial casein paint is typically more refined and consistent. The terms are sometimes used interchangeably by suppliers, so check the specific product formulation."
+    },
+    {
+      "question": "Can casein paint be used in a bathroom?",
+      "answer": "Not without a protective topcoat. Casein paint's flat, absorbent finish does not resist moisture or scrubbing well on its own. For a bathroom application, a clear topcoat formulated for use over casein paint is required, or a different paint system should be specified."
+    },
+    {
+      "question": "Why does casein paint look different from modern flat paint?",
+      "answer": "Casein paint forms essentially no reflective film — it is closer to a stain than a coating in how it sits on the wall surface. This produces a depth and chalky quality distinct from even the flattest modern latex paint, which still has some sheen and film-forming character."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/milk-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Milk Paint"
+    },
+    {
+      "href": "/paints-finishes/limewash.html",
+      "category": "Paints & Finishes",
+      "title": "Limewash"
+    },
+    {
+      "href": "/paints-finishes/venetian-plaster.html",
+      "category": "Paints & Finishes",
+      "title": "Venetian Plaster"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/iron-gate-hardware.html",
+    "title": "Iron Gate Hardware"
+  },
+  "next": {
+    "href": "/paints-finishes/wood-bleaching-oil.html",
+    "title": "Wood Bleaching Oil"
+  },
+  "suppliers": []
+}

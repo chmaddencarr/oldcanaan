@@ -1,0 +1,99 @@
+{
+  "number": 4,
+  "title": "Ice and Water Shield",
+  "archiveTitle": "Ice and Water Shield",
+  "navTitle": "Ice and Water Shield",
+  "slug": "ice-and-water-shield",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2024-12-16",
+  "dateModified": "2024-12-16",
+  "subtitle": "The underlayment that protects the eave, correctly placed and correctly limited.",
+  "description": "Ice and water shield underlayment for New England roofs — where it is required, where it is not, and why it should not cover the entire roof.",
+  "docTitle": "Ice and Water Shield — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/ice-and-water-shield.html",
+  "path": "roofing/ice-and-water-shield.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Ice and water shield is one of the most misunderstood underlayments in New England roofing. It is required at eaves and valleys in a cold climate. It is not a roof replacement. It is not appropriate under the entire roof deck. Its presence everywhere is a sign of a contractor who does not understand what it does or why — and whose work will produce a worse outcome than the correct limited application."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Ice and water shield is a self-adhering rubberized asphalt membrane, typically 36\" to 40\" wide, installed at the eave edge and in valleys before the primary roofing material is applied. It is a black or grey membrane, smooth or granule-surfaced, that seals around roofing nails and creates a waterproof barrier at the roof's most vulnerable locations."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Ice and water shield is required by code in cold climates at the eave edge — typically 24 inches inside the interior wall line — to prevent water infiltration from ice dams. At valleys, it provides secondary waterproofing at the most water-concentrated location on the roof. Standard products: Grace Ice and Water Shield, Henry BlueSkin, and similar rubberized asphalt membranes."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Ice and water shield is not breathable. Under a cedar shingle roof, it prevents the ventilation from below that cedar requires to perform correctly. Under a slate roof, it traps moisture and accelerates decay of the wood substrate. It is correctly used at eaves and valleys — locations where the waterproofing benefit outweighs the ventilation penalty — and nowhere else."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The code-required ice and water shield at the eave edge prevents the most common and most damaging leak in a New England roof: the ice dam backup. Water pooling behind an ice dam infiltrates under any roofing material without a self-adhering membrane below it."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From roofing suppliers. Specify the brand and product. Confirm with the contractor exactly where it will be installed — eave to 24 inches inside the wall line, and at valleys. Reject any proposal to install it under the full roof deck."
+      ]
+    }
+  ],
+  "standard": "Ice and water shield — Grace Ice and Water Shield or equivalent — at eave edge extending 24 inches inside the interior wall line, and in all valleys, for traditional New England roofing in asphalt shingle, cedar shingle, and slate applications. Not installed under the full roof deck. Not installed under cedar shingles beyond the eave requirement.",
+  "faqs": [
+    {
+      "question": "Do I need ice and water shield under a slate roof?",
+      "answer": "At the eave edge only — same as any other New England roof application. The code requirement for ice and water shield at the eave is the same for slate as for asphalt. Under the full slate roof, use 30-lb felt underlayment, not ice and water shield."
+    },
+    {
+      "question": "Why should ice and water shield not cover the entire roof?",
+      "answer": "Under cedar shingles: it prevents the ventilation from below that cedar requires. Under slate: it can trap moisture and reduce the longevity of the wood substrate. Under asphalt shingles: a full application is sometimes specified and is not harmful, but provides limited benefit beyond the eave and valley applications."
+    },
+    {
+      "question": "What is an ice dam and how does ice and water shield prevent it?",
+      "answer": "An ice dam forms when heat escaping from the building melts snow on the roof, which runs down to the cold eave and refreezes. The pool of water behind the ice dam backs up under shingles and infiltrates the structure. Ice and water shield at the eave, being self-adhering and self-sealing around nails, prevents this water from entering the building."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    },
+    {
+      "href": "/roofing/cedar-shingle-roofing.html",
+      "category": "Roofing",
+      "title": "Cedar Shingle Roofing"
+    },
+    {
+      "href": "/roofing/standing-seam-metal-roofing.html",
+      "category": "Roofing",
+      "title": "Standing Seam Metal Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/cedar-shingle-roofing.html",
+    "title": "Cedar Shingle Roofing"
+  },
+  "next": {
+    "href": "/roofing/white-cedar-roofing.html",
+    "title": "White Cedar Roofing"
+  },
+  "suppliers": []
+}

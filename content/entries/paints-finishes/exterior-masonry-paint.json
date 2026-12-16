@@ -1,0 +1,101 @@
+{
+  "number": 17,
+  "title": "Exterior Masonry Paint",
+  "archiveTitle": "Exterior Masonry Paint",
+  "navTitle": "Exterior Masonry Paint",
+  "slug": "exterior-masonry-paint",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2025-07-28",
+  "dateModified": "2025-07-28",
+  "subtitle": "What works on stone and brick, and what traps moisture and fails.",
+  "description": "Exterior masonry paint for traditional New England buildings — mineral silicate paint, elastomeric, and why standard latex is the wrong choice.",
+  "docTitle": "Exterior Masonry Paint — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/exterior-masonry-paint.html",
+  "path": "paints-finishes/exterior-masonry-paint.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-foundation.jpg",
+  "photo": {
+    "src": "/images/fieldstone-foundation.jpg",
+    "alt": "Exterior Masonry Paint — Old Canaan Building Materials",
+    "caption": "Keim mineral silicate paint, historic granite — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Painting exterior masonry is a commitment. The paint system you choose determines how long the maintenance cycle is, how the building breathes, and whether the masonry beneath the paint is protected or damaged. The most common choice — standard exterior latex — is almost always the wrong one. It is the wrong permeability, the wrong durability, and the wrong bond for most masonry substrates."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Correctly painted masonry looks like painted masonry — the texture of the substrate reads through the paint, the surface is matte or near-matte, and the paint does not appear to sit on top of the surface. Incorrectly applied masonry paint looks like a coating applied over a substrate — the texture is obscured, the surface is slightly shiny, and the paint peels."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "The correct paint for exterior masonry on traditional New England buildings is mineral silicate paint — Keim Mineral Paint is the standard product. Mineral silicate paint bonds chemically to the calcium silicate in masonry rather than forming a film on the surface. It is highly vapor-permeable, UV-resistant, and extremely durable — typical service life of 20 to 30 years. Elastomeric coatings are the alternative for buildings with known moisture infiltration issues where bridging of surface cracks is the specification."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Keim Mineral Paint does not peel. It weathers by slowly chalking — becoming thinner — rather than by lifting and peeling the way latex does. It does not trap moisture in the wall. It is the only exterior masonry paint that is truly appropriate for old masonry with inherent moisture movement."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Standard exterior latex on old masonry peels. It is too impermeable for masonry that cycles through wet and dry states. The moisture trapped behind the latex film causes it to lift and peel within a few years. Mineral silicate paint, being vapor-permeable, allows the wall to behave as it must."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Keim Mineral Paint through specialty architectural coatings distributors. It is not available at hardware stores. The product requires a specific primer (Keim Fixativ) and specific surface preparation. Work with a painting contractor who has mineral silicate paint experience."
+      ]
+    }
+  ],
+  "standard": "Keim Mineral Paint over Keim Fixativ primer for all exterior masonry painting on traditional New England buildings. No standard exterior latex on historic masonry. No film-forming coatings on rubble stone or porous brick that must breathe. The paint must be more permeable than the wall it covers.",
+  "faqs": [
+    {
+      "question": "Can I use regular exterior paint on my stone foundation?",
+      "answer": "No. Standard exterior latex on a rubble stone or masonry foundation traps moisture behind the film, which causes the paint to peel and can damage the mortar joints. Mineral silicate paint is the correct choice if the foundation must be painted."
+    },
+    {
+      "question": "What is elastomeric masonry paint used for?",
+      "answer": "Elastomeric coatings are thick, flexible coatings that bridge surface cracks in masonry and provide a waterproof barrier. They are appropriate for concrete block buildings or masonry buildings with surface cracks where water infiltration is the documented problem. They are not appropriate for old porous brick or stone where vapor permeability is required."
+    },
+    {
+      "question": "How do I prepare old painted masonry for repainting?",
+      "answer": "Remove all loose and peeling paint by scraping and wire brushing. Do not pressure wash at high pressure — it drives water into the wall. Apply a masonry consolidant to areas of damaged or friable masonry. Prime with a compatible primer. Apply Keim Mineral Paint or equivalent."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/whitewash.html",
+      "category": "Paints & Finishes",
+      "title": "Whitewash"
+    },
+    {
+      "href": "/paints-finishes/painted-brick.html",
+      "category": "Paints & Finishes",
+      "title": "Painted Brick"
+    },
+    {
+      "href": "/stone-gravel/rubble-stone-foundation.html",
+      "category": "Stone & Gravel",
+      "title": "Rubble Stone Foundation"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/paint-removal.html",
+    "title": "Paint Removal Methods"
+  },
+  "next": {
+    "href": "/paints-finishes/historic-putty.html",
+    "title": "Historic Putty Glazing Compound"
+  },
+  "suppliers": [
+    "Keim"
+  ]
+}

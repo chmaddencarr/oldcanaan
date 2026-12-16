@@ -1,0 +1,99 @@
+{
+  "number": 22,
+  "title": "Vertical Grain Douglas Fir",
+  "archiveTitle": "Vertical Grain Douglas Fir",
+  "navTitle": "Vertical Grain Douglas Fir",
+  "slug": "vertical-grain-douglas-fir",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2025-04-21",
+  "dateModified": "2025-04-21",
+  "subtitle": "The stable, clear lumber for traditional interior and exterior finish work.",
+  "description": "Vertical grain Douglas fir for porch decking, interior flooring, and finish carpentry — why grain orientation matters more than species.",
+  "docTitle": "Vertical Grain Douglas Fir — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/vertical-grain-douglas-fir.html",
+  "path": "wood-exteriors/vertical-grain-douglas-fir.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Douglas fir is sold two ways: flat grain and vertical grain. They are the same species. They behave completely differently. Flat grain Douglas fir cups, checks, and splinters on a porch deck within a few seasons. Vertical grain Douglas fir on the same deck performs for decades. The distinction is one of sawing method, and it matters more than any other single factor in specifying fir for finish applications."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Vertical grain fir has a tight, parallel grain pattern on the face — the growth rings run perpendicular to the board face. The surface is smooth, dense, and accepts paint evenly. Flat grain fir has a cathedral pattern on the face — the growth rings run at an angle or parallel to the face — and the soft earlywood between the hard latewood bands wears unevenly, raises in humidity, and splinters under foot traffic."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Vertical grain Douglas fir (also called edge grain or quarter-sawn fir) is sawn so that the annual growth rings are oriented roughly perpendicular to the face of the board — within 30 degrees of perpendicular by the standard grading definition. It is available from specialty lumber dealers and some millwork suppliers as a stock item. It costs more than flat grain fir because the sawing method produces less yield per log."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Vertical grain Douglas fir is dimensionally stable — it moves very little in width with seasonal humidity changes, and when it does move, it moves in thickness rather than width. It holds paint exceptionally well because the dense, even surface does not raise or splinter under traffic. It is correct for porch decking, interior flooring, and any finish application where stability and paint adhesion are the specification."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Vertical grain fir is the historically correct lumber for porch decking and interior flooring in New England buildings from the late 19th century through the mid-20th century, when old-growth fir was available from Pacific Northwest mills as a standard material. The old-growth fir floors in well-maintained New England houses from this period are still performing correctly."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From specialty lumber dealers. Specify \"vertical grain Douglas fir\" or \"edge grain Douglas fir\" explicitly — the default at most lumber yards is flat grain. In New England, dealers that stock it include specialty hardwood dealers and millwork suppliers. Allow extra lead time — it is not a walk-in purchase at most yards."
+      ]
+    }
+  ],
+  "standard": "Vertical grain (edge grain) Douglas fir for porch decking, interior flooring, and finish carpentry applications where dimensional stability and paint adhesion are the specification. Specify grain orientation explicitly — the default is flat grain and it is not an acceptable substitute. Back-prime all exterior applications before installation.",
+  "faqs": [
+    {
+      "question": "What is the difference between vertical grain and flat grain Douglas fir?",
+      "answer": "Vertical grain has growth rings perpendicular to the board face, producing a tight parallel grain pattern. It is stable, dense, and paints well. Flat grain has growth rings parallel to or angled across the face, producing a cathedral pattern. It cups, checks, and splinters under traffic. For any finish application, specify vertical grain."
+    },
+    {
+      "question": "Is vertical grain Douglas fir the same as quarter-sawn Douglas fir?",
+      "answer": "Essentially yes — both terms describe lumber sawn so that the growth rings are perpendicular to the face. Quarter-sawn is the precise method; vertical grain is the grade standard that allows up to 30 degrees from perpendicular. For most applications, vertical grain Douglas fir and quarter-sawn Douglas fir are interchangeable terms."
+    },
+    {
+      "question": "Can I use flat grain Douglas fir for porch decking?",
+      "answer": "You can. It will cup and splinter within a few seasons under foot traffic and New England moisture cycling. Vertical grain is the correct specification for porch decking."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/porch-decking.html",
+      "category": "Wood Exteriors",
+      "title": "Porch Decking"
+    },
+    {
+      "href": "/interior/wide-plank-pine-flooring.html",
+      "category": "Interior",
+      "title": "Wide Plank Pine Flooring"
+    },
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/copper-weathervanes.html",
+    "title": "Copper Weathervanes"
+  },
+  "next": {
+    "href": "/wood-exteriors/painted-brick.html",
+    "title": "Painted Brick"
+  },
+  "suppliers": []
+}

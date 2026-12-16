@@ -1,0 +1,99 @@
+{
+  "number": 18,
+  "title": "Limestone",
+  "archiveTitle": "Limestone",
+  "navTitle": "Limestone",
+  "slug": "limestone",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2024-03-25",
+  "dateModified": "2024-03-25",
+  "subtitle": "Not a New England stone, but one that arrives here correctly in specific details.",
+  "description": "Indiana Limestone on New England buildings — where it belongs, where it does not, and how to specify it correctly for carved architectural details.",
+  "docTitle": "Limestone — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/limestone.html",
+  "path": "stone-gravel/limestone.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-steps.jpg",
+  "photo": {
+    "src": "/images/stone-steps.jpg",
+    "alt": "Limestone — Old Canaan Building Materials",
+    "caption": "Indiana Limestone carved detail, Federal-period building — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Limestone does not come from New England. There is no significant limestone quarrying in Connecticut, Massachusetts, or Rhode Island. And yet it appears on traditional New England buildings — correctly, in specific places — because it was the right material for carved details at a time when carving in granite was prohibitively expensive. Knowing where it belongs, and where it does not, is the point."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Pale grey to creamy buff, fine-grained, without the sparkle of granite or the warmth of brownstone. Freshly cut, it is almost chalky in its evenness. Aged, it weathers to a silver-grey that harmonizes with granite without matching it. Against brick, it reads as a clean contrast. Its strength is its carvability and its neutrality. It does not dominate. It receives detail."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "The limestone used historically on New England buildings was imported — Indiana Limestone (Salem Limestone) and Ohio Limestone were common for 19th and early 20th century institutional and residential work. Indiana Limestone is an oolitic limestone, cream to grey, with a fine even grain that takes carved profiles cleanly. It is still the standard for limestone carving and architectural detail work. Bluestone is sometimes called limestone by suppliers — it is not. They are different stones."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Indiana Limestone is moderately durable in New England conditions but softer than granite. It does not spall in freeze-thaw if properly installed with drainage. It stains from iron and from improper mortar. It should never be set with Portland cement mortar — the lime mortar used historically is correct and allows the stone to breathe. Carved limestone detail holds well for decades in a sheltered location; exposed horizontal surfaces weather faster."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Limestone is correct on Federal, Greek Revival, and Italianate buildings in New England for carved capitals, keystones, belt courses, and ornamental details where the material's carvability was essential. It is not correct as a general paving or walling material on most New England properties. The question to ask is whether the building's original specification included limestone. If so, match it. If not, the native stones are the right choice."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Indiana Limestone is available from limestone dealers and architectural stone suppliers throughout the Northeast. Specify Indiana Limestone (Salem Limestone) by name. For restoration work, matching the original stone character — color, grain, finish — is the priority. For new carved details, work with a stone carver who specifies the correct grade for the profile required."
+      ]
+    }
+  ],
+  "standard": "Indiana Limestone (Salem Limestone) for carved architectural details — capitals, keystones, belt courses, ornamental panels — on Federal, Greek Revival, and Italianate buildings in New England. Lime mortar setting only. Positive drainage on all horizontal surfaces. Not appropriate as a general landscape or paving material where native New England stones are correct.",
+  "faqs": [
+    {
+      "question": "Is limestone a New England stone?",
+      "answer": "No. There is no significant limestone quarrying in New England. Limestone used on New England buildings was historically imported, primarily from Indiana and Ohio. It was specified for its carvability, not its regionality. Native granite, bluestone, and fieldstone are the correct primary stones for New England exterior work."
+    },
+    {
+      "question": "What mortar should be used with limestone?",
+      "answer": "Lime mortar — not Portland cement mortar. Portland cement is harder than limestone and will cause the stone to crack under movement rather than allowing the softer mortar joint to accommodate it. A Type S or Type N lime mortar is correct for limestone setting and pointing."
+    },
+    {
+      "question": "Can limestone be used for exterior steps in New England?",
+      "answer": "It is not the preferred material. Granite is more durable in freeze-thaw conditions and more appropriate in the regional context. Limestone steps are correct on buildings where limestone is already the primary detail material. In most cases, granite steps are the correct choice."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/brownstone.html",
+      "category": "Stone & Gravel",
+      "title": "Brownstone"
+    },
+    {
+      "href": "/stone-gravel/granite-steps.html",
+      "category": "Stone & Gravel",
+      "title": "Granite Steps"
+    },
+    {
+      "href": "/paints-finishes/pointing-mortar.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/granite-steps.html",
+    "title": "Granite Steps"
+  },
+  "next": {
+    "href": "/stone-gravel/granite-cobblestone.html",
+    "title": "Granite Cobblestone"
+  },
+  "suppliers": []
+}

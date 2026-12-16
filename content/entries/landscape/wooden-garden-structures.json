@@ -1,0 +1,99 @@
+{
+  "number": 9,
+  "title": "Wooden Garden Structures",
+  "archiveTitle": "Wooden Garden Structures",
+  "navTitle": "Wooden Garden Structures",
+  "slug": "wooden-garden-structures",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2024-11-18",
+  "dateModified": "2024-11-18",
+  "subtitle": "Pergolas, arbors, trellises — species, joinery, and longevity.",
+  "description": "Wood species and construction for garden pergolas and arbors in New England — cedar, black locust, and clear pine, correctly chosen for their maintenance approach.",
+  "docTitle": "Wooden Garden Structures — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/wooden-garden-structures.html",
+  "path": "landscape/wooden-garden-structures.html",
+  "imageUrl": "https://oldcanaan.com/images/board-batten.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The garden structure — pergola, arbor, trellis — is one of the few elements in the traditional New England landscape that is entirely constructed rather than cultivated. It frames views, supports plants, provides shade, and marks transitions in the garden. It is also one of the elements most commonly built incorrectly, from wood that cannot survive a New England climate without paint or constant maintenance."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A correct pergola in a traditional New England garden reads as a structure that belongs to the same material vocabulary as the house — painted white if the house trim is white, natural cedar if the building is shingled and unpainted, or black locust if longevity without maintenance is the specification. The members are heavy enough to read as structural — 4x4 or 6x6 posts, 2x6 or 2x8 beams, 2x4 or 2x6 rafters."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Wood species for garden structures in a New England context: white cedar and black locust for unpainted natural structures; clear white pine for painted structures. Douglas fir is acceptable for painted structures where clear pine is unavailable in large dimensions. Pressure-treated pine is correct for post bases in ground contact but incorrect for visible framing above grade."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "White cedar weathers to grey and holds its structural integrity for 20 to 40 years in above-grade conditions. Black locust in above-grade conditions lasts indefinitely. Clear white pine, correctly primed and painted, lasts as long as the paint is maintained. Pressure-treated pine above grade weathers poorly without paint and checks aggressively."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The garden structure is a significant investment and it should be built from material that matches its intended life and maintenance approach. A painted pergola built from pressure-treated pine fails visually almost immediately — the checking and the green tint of the preservative read through paint."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "White cedar and black locust from regional sawmills and specialty lumber dealers. Clear white pine from lumber yards that stock 5/4 and heavier dimensions. For painted structures, prime all wood on all faces before assembly."
+      ]
+    }
+  ],
+  "standard": "Northern white cedar or black locust for unpainted garden structures; clear eastern white pine, back-primed, for painted garden structures. Minimum 4x4 posts, 2x6 beams. Mortised or half-lapped joinery at connections. No pressure-treated pine above grade. The structure should be built from New England wood by someone who understands how New England wood behaves.",
+  "faqs": [
+    {
+      "question": "What wood should I use for a garden pergola in Connecticut that I do not want to paint?",
+      "answer": "Northern white cedar or black locust. Cedar weathers to a clean grey and lasts 20 to 40 years above grade. Black locust is nearly indestructible above grade and weathers similarly. For a structure with posts in the ground, specify black locust for the buried portion regardless of the above-grade species."
+    },
+    {
+      "question": "What is the correct post size for a garden pergola?",
+      "answer": "A minimum of 4x4 for structures under 10 feet tall and 12 feet in span. Six-by-six posts for structures over 10 feet or for any structure that is meant to read as substantial and permanent. Smaller posts read as trellis, not structure."
+    },
+    {
+      "question": "Should garden structures be painted or left natural?",
+      "answer": "Either is correct, but the choice must be made at the beginning and the species selected accordingly. Paint requires maintenance — repainting every five to seven years. A natural cedar or locust structure requires no maintenance once established. Both are correct in the right context."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/black-locust.html",
+      "category": "Wood Exteriors",
+      "title": "Black Locust"
+    },
+    {
+      "href": "/wood-exteriors/cedar-fence-posts.html",
+      "category": "Wood Exteriors",
+      "title": "Cedar Fence Posts"
+    },
+    {
+      "href": "/landscape/espaliered-fruit-trees.html",
+      "category": "Landscape",
+      "title": "Espaliered Fruit Trees"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/granite-post-and-chain.html",
+    "title": "Granite Post and Chain"
+  },
+  "next": {
+    "href": "/roofing/slate-roofing.html",
+    "title": "Slate Roofing"
+  },
+  "suppliers": []
+}

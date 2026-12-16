@@ -1,0 +1,101 @@
+{
+  "number": 10,
+  "title": "Pointing Mortar — Selecting the Right Type",
+  "archiveTitle": "Pointing Mortar — Selecting the Right Type",
+  "navTitle": "Pointing Mortar Types",
+  "slug": "pointing-mortar-types",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2024-09-16",
+  "dateModified": "2024-09-16",
+  "subtitle": "The mortar joint is not a minor detail. It is a structural and waterproofing decision.",
+  "description": "Correct mortar for repointing historic masonry in New England — why Portland cement damages brick, and how to match mortar hardness to masonry.",
+  "docTitle": "Pointing Mortar — Selecting the Right Type — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/pointing-mortar-types.html",
+  "path": "paints-finishes/pointing-mortar-types.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-foundation.jpg",
+  "photo": {
+    "src": "/images/fieldstone-foundation.jpg",
+    "alt": "Pointing Mortar — Selecting the Right Type — Old Canaan Building Materials",
+    "caption": "Historic soft brick repointing with lime mortar — New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The existing pointing mortar entry covers mortar for new masonry. This entry addresses the decision most common on existing New England buildings: what mortar to use when repointing historic brick and stone. The answer matters more than most people realize. The wrong mortar — specifically, a mortar that is harder than the masonry it is joining — will damage the building. This is the most common mortar mistake in historic masonry repair."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Historic mortar in New England buildings is soft. It is soft by design. The mortar joint in a traditional masonry wall is the sacrificial element — it is intended to be softer than the brick or stone it joins so that movement caused by thermal expansion, settlement, and frost is accommodated at the joint, not at the face of the masonry unit."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Historic mortar in New England buildings from before 1900 is almost always a lime mortar — lime putty or hydraulic lime with sand, no Portland cement. Portland cement was not in common use until the late 19th century. Mortar types are classified by ASTM C270 into types M, S, N, O, and K, with M being the hardest and K the softest. Type N (1 part Portland, 1 part lime, 6 parts sand) is the softest Portland-containing mortar appropriate for repointing soft historic brick. Natural hydraulic lime mortars are correct for very soft historic brick and stone."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A mortar that is too hard for the masonry it joins causes spalling at the masonry face adjacent to the joint — the masonry, unable to crack the joint, cracks itself. This damage is irreversible. The evidence is visible on every old New England building that has been repointed with Portland cement mortar: the brick or stone faces adjacent to the repointing are spalled and damaged while the new mortar joint is intact."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The correct mortar for repointing historic masonry is the softest mortar that still provides structural integrity and weather resistance for the specific masonry and exposure. For most pre-1900 brick in New England, that is a lime-only mortar or a hydraulic lime mortar."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Natural hydraulic lime (NHL) is available from specialty masonry suppliers including Edison Coatings and Cathedral Stone Products. Type S mason's lime for lime-only mortars is available from building supply dealers. Sand must match the original in color and gradation — this is the element most commonly ignored and most visible when wrong."
+      ]
+    }
+  ],
+  "standard": "Match mortar compressive strength to the masonry being repointed — softer than or equal to the masonry unit, never harder. For pre-1900 soft brick: natural hydraulic lime mortar or lime putty mortar. For post-1900 brick: Type N Portland-lime mortar at most. For granite and harder stone: Type N or Type S, depending on exposure. Sand color and texture must match the original. This is the specification that protects the masonry rather than the mortar.",
+  "faqs": [
+    {
+      "question": "Why is Portland cement mortar wrong for repointing historic brick?",
+      "answer": "Portland cement mortar is typically harder than historic brick. When the wall moves — thermally, from settlement, from frost — the movement has to go somewhere. If the mortar is softer than the brick, the mortar cracks and can be repointed. If the mortar is harder than the brick, the brick face spalls."
+    },
+    {
+      "question": "How do I know what mortar my historic building originally had?",
+      "answer": "By testing. A preservation specialist can test a sample of the original mortar for compressive strength, composition, and sand gradation. This analysis provides the specification for a matching repointing mortar."
+    },
+    {
+      "question": "What profile should the repointed joint be?",
+      "answer": "Match the original. The most common joint profiles on New England historic masonry are: flush joint (most common on fieldstone); struck joint (mortar beveled from top to bottom, sheds water); rodded or tooled joint (concave profile, most common on brick). Never use a raked joint — a joint raked back from the face — on exterior historic masonry."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/pointing-mortar.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar"
+    },
+    {
+      "href": "/paints-finishes/brick-mortar-joints.html",
+      "category": "Paints & Finishes",
+      "title": "Brick Mortar Joints"
+    },
+    {
+      "href": "/stone-gravel/fieldstone.html",
+      "category": "Stone & Gravel",
+      "title": "Fieldstone"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/lead-paint.html",
+    "title": "Lead Paint"
+  },
+  "next": {
+    "href": "/paints-finishes/brick-mortar-joints.html",
+    "title": "Brick Mortar Joints"
+  },
+  "suppliers": [
+    "Cathedral Stone Products"
+  ]
+}

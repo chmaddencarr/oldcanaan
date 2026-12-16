@@ -1,0 +1,99 @@
+{
+  "number": 19,
+  "title": "Stone Dust Paths",
+  "archiveTitle": "Stone Dust Paths",
+  "navTitle": "Stone Dust Paths",
+  "slug": "stone-dust-paths",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2026-04-27",
+  "dateModified": "2026-04-27",
+  "subtitle": "The compacted fine-aggregate path, distinct from gravel.",
+  "description": "Stone dust paths for traditional New England gardens — a firmer, more formal alternative to loose gravel, correctly specified and distinguished from base-course stone dust.",
+  "docTitle": "Stone Dust Paths — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/stone-dust-paths.html",
+  "path": "landscape/stone-dust-paths.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-wall-gravel.jpg",
+  "photo": {
+    "src": "/images/stone-wall-gravel.jpg",
+    "alt": "Stone Dust Paths — Old Canaan Building Materials",
+    "caption": "Compacted stone dust path, garden setting — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A separate entry in this archive addresses stone dust as a joint-fill and leveling material, with a caution against using it as a structural base. Used correctly as a compacted surface path material in its own right — a different application entirely — stone dust produces a firmer, smoother walking surface than loose gravel, with a more formal, less rustic character."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A well-compacted stone dust path has a smooth, almost paved feel underfoot, firmer and less prone to scattering than pea gravel, with a uniform grey color that reads as more formal and more architectural than the warm tones of native gravel. It compacts to a surface nearly as firm as a paved path while remaining permeable."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Stone dust for path surfacing is compacted in thin lifts (1 to 2 inches) over a compacted crushed stone base, then sealed with a final compaction pass and sometimes a light watering to help bind the surface. This is distinct from using stone dust as the base itself — here it is specifically the finished wearing surface over a properly draining base below."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Properly compacted stone dust paths hold their surface well under foot traffic, resisting the loose, scattering behavior of pea gravel. They require occasional re-compaction and may need a fresh top dressing every several years as the surface wears, particularly in high-traffic areas."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Stone dust paths are correct where a firmer, more formal walking surface than loose gravel is desired, while retaining the permeability and traditional material character that paving would not provide. They suit formal garden settings and high-traffic connector paths differently than the looser character of pea gravel."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From the same stone yards supplying stone dust for other applications. Specify the full system: compacted crushed stone base, then a 1 to 2 inch stone dust wearing surface, compacted in place — distinct from ordering stone dust alone without the proper base beneath it."
+      ]
+    }
+  ],
+  "standard": "Compacted crushed stone base, 4 inches minimum, topped with a 1 to 2 inch compacted stone dust wearing surface, for formal garden paths and high-traffic connector paths on traditional New England properties where a firmer surface than loose gravel is desired. Re-compact and top-dress as the surface wears.",
+  "faqs": [
+    {
+      "question": "What is the difference between a stone dust path and a gravel path?",
+      "answer": "A stone dust path is compacted to a firm, smooth surface using fine aggregate. A gravel path uses larger, loose aggregate (such as pea gravel) that remains individually mobile underfoot. Stone dust paths feel firmer and more formal; gravel paths feel looser and more informal."
+    },
+    {
+      "question": "Does a stone dust path need an edge?",
+      "answer": "Yes, the same as a gravel path — steel, stone, or brick edging holds the compacted surface in place and prevents it from spreading into adjacent lawn or beds over time."
+    },
+    {
+      "question": "How long does a stone dust path last before it needs resurfacing?",
+      "answer": "A well-built stone dust path can go many years before significant resurfacing is needed, though high-traffic areas may need a fresh top dressing and re-compaction every 3 to 5 years to maintain a smooth, firm surface."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/stone-dust.html",
+      "category": "Stone & Gravel",
+      "title": "Stone Dust"
+    },
+    {
+      "href": "/landscape/gravel-paths.html",
+      "category": "Landscape",
+      "title": "Gravel Paths"
+    },
+    {
+      "href": "/landscape/kitchen-garden-layout.html",
+      "category": "Landscape",
+      "title": "Kitchen Garden Layout"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/privet-hedging.html",
+    "title": "Privet Hedging"
+  },
+  "next": {
+    "href": "/landscape/window-boxes.html",
+    "title": "Window Boxes"
+  },
+  "suppliers": []
+}

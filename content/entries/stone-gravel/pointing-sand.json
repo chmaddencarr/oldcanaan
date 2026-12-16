@@ -1,0 +1,99 @@
+{
+  "number": 31,
+  "title": "Pointing Sand",
+  "archiveTitle": "Pointing Sand",
+  "navTitle": "Pointing Sand",
+  "slug": "pointing-sand",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2026-01-19",
+  "dateModified": "2026-01-19",
+  "subtitle": "The ingredient that determines whether the repointed joint matches.",
+  "description": "Sand selection for repointing historic mortar joints in New England — color matching, gradation, and why generic mason's sand is usually wrong.",
+  "docTitle": "Pointing Sand — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/pointing-sand.html",
+  "path": "stone-gravel/pointing-sand.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-foundation.jpg",
+  "photo": {
+    "src": "/images/fieldstone-foundation.jpg",
+    "alt": "Pointing Sand — Old Canaan Building Materials",
+    "caption": "Color-matched pointing sand sample — New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The most common reason a repointed mortar joint looks wrong, even when the mortar hardness is correctly matched, is the sand. Sand is not a neutral filler. It is the primary visible component of cured mortar, and its color and texture determine whether new pointing blends with old or announces itself as a patch."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Cured mortar is mostly sand by volume and appearance — the cement or lime binder fills the voids between sand grains but the sand itself dominates the visible surface. Historic mortar in New England ranges from warm tan and buff (from local pit sand) to grey (from manufactured sand) to occasionally reddish (from sand with high iron content). Matching this color is the single most important visual factor in a successful repointing job."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Pointing sand for historic mortar matching should be natural, not manufactured, and selected for color and gradation to match the original. Mason's sand from a building supply yard is almost always the wrong default — it is typically a uniform grey manufactured sand that does not match historic warm-toned mortars. Sand suppliers specializing in restoration work, such as those serving preservation masons, stock or can source matched sands by region."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Sand grain size (gradation) affects the texture of the cured joint as much as color affects its tone. A fine sand produces a smooth joint; a coarser sand produces visible texture. Both color and gradation should be assessed against a sample of the original mortar before ordering."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A repointing job with correctly matched mortar hardness but mismatched sand color will still look wrong — often worse than a job with slightly mismatched hardness but correct color, because the eye reads color before it reads texture or performance."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Test the existing mortar first: a preservation mason or materials testing lab can analyze a sample for both binder type and sand characteristics. Source sand from restoration-focused masonry suppliers who carry a range of natural sand colors, or from local sand and gravel pits if the original sand source can be identified regionally."
+      ]
+    }
+  ],
+  "standard": "Natural sand selected and tested for color and gradation match against existing historic mortar, sourced from restoration masonry suppliers or regional pits, for repointing work on traditional New England buildings. Test before ordering in volume. Color match matters as much as mortar hardness to a successful repair.",
+  "faqs": [
+    {
+      "question": "Why does my repointed mortar look different from the original even though I used the right type of mortar?",
+      "answer": "Almost always the sand. Mortar hardness type (lime versus Portland-lime) is only one variable. The sand color and texture determine the visible appearance of the cured joint, and standard mason's sand from a building supply yard rarely matches historic mortar tones."
+    },
+    {
+      "question": "How do I find out what sand was used in my original mortar?",
+      "answer": "A materials testing lab or preservation mason can analyze a sample of the existing mortar to identify the sand characteristics. For a small project, visual comparison against sand samples from a restoration supplier is often sufficient."
+    },
+    {
+      "question": "Does sand affect the strength of mortar, not just the color?",
+      "answer": "Yes. Gradation affects the density and workability of the mortar, which in turn affects its strength and durability. A well-graded sand with a range of particle sizes generally produces a stronger, more workable mortar than a poorly graded or uniform sand."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/pointing-mortar-types.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar — Selecting the Right Type"
+    },
+    {
+      "href": "/paints-finishes/brick-mortar-joints.html",
+      "category": "Paints & Finishes",
+      "title": "Brick Mortar Joints"
+    },
+    {
+      "href": "/stone-gravel/rubble-stone-foundation.html",
+      "category": "Stone & Gravel",
+      "title": "Rubble Stone Foundation"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/granite-fence-posts.html",
+    "title": "Granite Fence Posts"
+  },
+  "next": {
+    "href": "/stone-gravel/stone-dust.html",
+    "title": "Stone Dust"
+  },
+  "suppliers": []
+}

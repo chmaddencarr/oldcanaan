@@ -1,0 +1,99 @@
+{
+  "number": 8,
+  "title": "Wood Shake vs. Shingle — The Distinction",
+  "archiveTitle": "Wood Shake vs. Shingle — The Distinction",
+  "navTitle": "Wood Shake vs. Shingle",
+  "slug": "wood-shake-vs-shingle",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2025-10-13",
+  "dateModified": "2025-10-13",
+  "subtitle": "Split face or sawn, and why it matters for the building.",
+  "description": "The difference between wood shakes and wood shingles — how they are made, how they look, and which is correct for traditional New England roofing.",
+  "docTitle": "Wood Shake vs. Shingle — The Distinction — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/wood-shake-vs-shingle.html",
+  "path": "roofing/wood-shake-vs-shingle.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "/images/slate-detail.jpg",
+    "alt": "Wood Shake vs. Shingle — The Distinction — Old Canaan Building Materials",
+    "caption": "Number 1 Blue Label cedar shingles — New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The terms shake and shingle are used interchangeably in casual conversation and almost never in correct specification. They are different products made by different methods that produce different appearances and are appropriate in different contexts. A cedar shake on a Cape Cod cottage reads wrong. A cedar shingle on a rustic Vermont mountain house reads wrong in the other direction. The distinction matters."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A shingle is sawn on both faces — the taper is produced by sawing, and the face is smooth. A shake is split on at least one face — the taper is produced by splitting along the grain, and the face is rough and striated. Shingles produce a smooth, even surface with consistent shadow lines. Shakes produce a rough, dimensional surface with deeper shadow and more textural variation."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Shingles: sawn on both faces, 3/8\" butt, tapered to feather edge, 16\" or 18\" length. Grades: #1 Blue Label (all-clear, edge-grain) for roofing and siding. Shakes: handsplit and resawn (split on the face, sawn on the back), or taper split (both faces split). Heavy shakes have a 3/4\" to 1-1/4\" butt thickness. Standard roofing exposure: shingles 5\" to 7-1/2\" depending on length; shakes 7-1/2\" to 10\" for heavier material."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Shingles, being sawn smooth, dry more quickly after rain and are less susceptible to moss and mold growth than shakes. Shakes, with their rough split face, hold moisture longer and require more ventilation below the material to perform correctly. Both require skip sheathing for correct performance in New England conditions."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Shingles are the correct roofing material for traditional New England residential buildings in the vernacular tradition — the Cape, the Colonial, the saltbox. Shakes are appropriate for mountain lodges, rustic camp buildings, and structures where a heavier, more primitive character is the specification. On most traditional New England houses, the shingle is correct."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Both are available from roofing suppliers. Specify by product type (shingle or shake), grade (#1 Blue Label for shingles, #1 Handsplit and Resawn for shakes), species (western red cedar or eastern white cedar), and length."
+      ]
+    }
+  ],
+  "standard": "Number 1 Blue Label cedar shingles for traditional New England residential roofing. Number 1 Handsplit and Resawn shakes for rustic, mountain, and camp building applications. The distinction is not aesthetic preference — it is determined by the building type and the character it should have.",
+  "faqs": [
+    {
+      "question": "Can I mix shingles and shakes on the same building?",
+      "answer": "No. The two materials have different exposures, different profiles, and different visual characters. Mixing them on the same building produces a roof that reads as inconsistent."
+    },
+    {
+      "question": "Which is more expensive — shakes or shingles?",
+      "answer": "Heavy shakes are typically more expensive than shingles because of the additional labor in splitting. The installation cost is also higher because shakes require a wider exposure and sometimes a different sheathing specification."
+    },
+    {
+      "question": "Do shakes last longer than shingles?",
+      "answer": "Not necessarily. Heavy shakes may have a longer individual life because of their greater thickness, but their rough face holds moisture and can accelerate moss growth and decay if ventilation is inadequate. A correctly installed shingle roof with adequate ventilation performs comparably."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/cedar-shingle-roofing.html",
+      "category": "Roofing",
+      "title": "Cedar Shingle Roofing"
+    },
+    {
+      "href": "/roofing/white-cedar-roofing.html",
+      "category": "Roofing",
+      "title": "White Cedar Roofing"
+    },
+    {
+      "href": "/wood-exteriors/cedar-shake-roofing.html",
+      "category": "Wood Exteriors",
+      "title": "Cedar Shake Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/slate-repair.html",
+    "title": "Slate Repair"
+  },
+  "next": {
+    "href": "/roofing/copper-ridge-caps.html",
+    "title": "Copper Ridge Caps"
+  },
+  "suppliers": []
+}

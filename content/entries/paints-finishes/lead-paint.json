@@ -1,0 +1,99 @@
+{
+  "number": 9,
+  "title": "Lead Paint",
+  "archiveTitle": "Lead Paint",
+  "navTitle": "Lead Paint",
+  "slug": "lead-paint",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2024-09-09",
+  "dateModified": "2024-09-09",
+  "subtitle": "What it was, what it looked like, and what to do about it now.",
+  "description": "Lead paint in New England buildings — identification, failure patterns, and correct remediation approach for traditional residential work.",
+  "docTitle": "Lead Paint — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/lead-paint.html",
+  "path": "paints-finishes/lead-paint.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Lead Paint — Old Canaan Building Materials",
+    "caption": "Lead paint, alligatoring failure pattern — pre-1940 New England house."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Every house in New England built before 1978 has lead paint somewhere. On most houses built before 1940, lead paint is everywhere — body, trim, interior walls, window sashes. This is not a small problem to work around. It is the material reality of the existing building stock. Understanding what lead paint is, how it behaved, and how to address it correctly is not optional for anyone working on traditional New England buildings."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Lead paint is not visually distinguishable from non-lead paint by appearance. What distinguishes aged lead paint is its failure pattern: it fails by checking — a pattern of small rectangular cracks like alligator skin — before it fails by peeling. This checking pattern, visible on the exterior woodwork of pre-1940 buildings throughout New England, is the characteristic signature of lead alkyd paint that has aged beyond its maintenance cycle."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Lead paint uses white lead (lead carbonate or lead sulfate) as the primary pigment binder in a linseed oil or alkyd vehicle. White lead was the standard paint pigment from the Colonial period through the early 20th century, valued for its hiding power, durability, and flexibility. Lead was banned from residential paint use in the United States in 1978. Paint manufactured before 1978 may contain lead; paint manufactured before 1940 almost certainly does."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Lead paint that is in good condition — intact, not peeling or chalking — is not an immediate health hazard and may be encapsulated or painted over rather than removed. Lead paint that is deteriorated — peeling, checking, chalking, or on friction surfaces such as window sashes — requires remediation. The EPA's RRP Rule requires that contractors working on pre-1978 housing be certified in lead-safe work practices."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Lead paint is not \"right\" — it is the material reality of the existing building stock, and understanding it is part of working responsibly on traditional New England buildings. The question is not whether to use lead paint (it is banned) but how to address the lead paint that exists."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Lead paint is not available for purchase. For testing, use a lead test swab (available at hardware stores) or hire a certified lead inspector for a full assessment. For remediation, hire an EPA RRP-certified contractor. For encapsulation, use a latex encapsulant paint designed for the purpose."
+      ]
+    }
+  ],
+  "standard": "Intact lead paint on traditional New England buildings: encapsulate with a compatible paint system. Deteriorated lead paint: remediate by a certified contractor using EPA RRP lead-safe work practices before repainting. New exterior paint over existing lead paint: use a high-quality oil-based alkyd or oil-modified alkyd system that is compatible with the existing substrate.",
+  "faqs": [
+    {
+      "question": "How do I know if my house has lead paint?",
+      "answer": "If your house was built before 1978, assume it has lead paint until tested. If built before 1940, assume lead paint throughout. A lead test swab can test specific surfaces. A certified lead inspector can perform a full assessment. XRF testing — non-destructive, performed by a certified inspector — is the most comprehensive and accurate method."
+    },
+    {
+      "question": "Can lead paint be painted over without removing it?",
+      "answer": "Yes, if the paint is in good condition — intact, not peeling, checking, or chalking. Clean the surface, apply a compatible primer, and topcoat. This is called encapsulation. If the paint is deteriorated, it must be properly remediated before repainting."
+    },
+    {
+      "question": "What causes lead paint to check and crack?",
+      "answer": "The characteristic alligator-skin checking pattern of aged lead paint is caused by the differential hardness of the paint layers — older, harder layers crack under the movement of the wood substrate. It is a sign of paint that has aged past its maintenance cycle and needs repainting or remediation."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    },
+    {
+      "href": "/paints-finishes/traditional-color-palettes.html",
+      "category": "Paints & Finishes",
+      "title": "Traditional Color Palettes"
+    },
+    {
+      "href": "/paints-finishes/linseed-oil-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Linseed Oil Paint"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/traditional-color-palettes.html",
+    "title": "Traditional Color Palettes"
+  },
+  "next": {
+    "href": "/paints-finishes/pointing-mortar-types.html",
+    "title": "Pointing Mortar Types"
+  },
+  "suppliers": []
+}

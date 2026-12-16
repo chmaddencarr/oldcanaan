@@ -1,0 +1,99 @@
+{
+  "number": 8,
+  "title": "Traditional Exterior Color Palettes",
+  "archiveTitle": "Traditional Exterior Color Palettes",
+  "navTitle": "Traditional Color Palettes",
+  "slug": "traditional-color-palettes",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2024-09-02",
+  "dateModified": "2024-09-02",
+  "subtitle": "What the colors of New England buildings actually were, and why.",
+  "description": "Historic exterior paint colors for traditional New England buildings — Federal, Greek Revival, and Victorian palettes, correctly researched and specified.",
+  "docTitle": "Traditional Exterior Color Palettes — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/traditional-color-palettes.html",
+  "path": "paints-finishes/traditional-color-palettes.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Traditional Exterior Color Palettes — Old Canaan Building Materials",
+    "caption": "Historically researched exterior palette, Federal-period house — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The colors of traditional New England buildings were not arbitrary. They were determined by what pigments were available, what linseed oil and lead white did to those pigments in a film, and what the regional vernacular had established over generations. The Federal house is not white because white was fashionable. It is white because lime wash and white lead were the available materials, and because the Federal aesthetic expressed itself in the most neutral possible palette."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Federal period (1780-1820): White or warm off-white body, white trim, dark shutters — dark green, black, or dark red. The white is not a bright modern white. It is the warm, slightly creamy white of lead paint over an oil vehicle. Greek Revival (1820-1850): White or very light grey body, white trim, dark green shutters. Victorian (1860-1900): Much broader palette — body colors in warm ochres, olive greens, terracotta, and grey-brown; trim in lighter tones of the same color family or in cream; accent colors at porches and decorative details in darker or contrasting tones."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Historic exterior paints were lead-based — white lead (lead carbonate) in linseed oil was the standard paint vehicle from the Colonial period through the early 20th century. The color palette was determined by the available earth pigments: yellow ochre, raw umber, burnt umber, Venetian red, lamp black, Prussian blue. Modern paint manufacturers have researched and reproduced these palettes: Benjamin Moore's Historical Color collection, Farrow and Ball's Traditional Palette, and the National Trust Historic Paint collection are among the most carefully researched modern equivalents."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Historic colors in modern paint formulations behave as modern paint does — the historical accuracy is in the color, not the material. For the most accurate color and finish character on a historic building, oil-based alkyd paints in historically researched colors are the closest approximation to the original."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A Greek Revival house painted in contemporary colors — a saturated blue body, a bright white trim — reads as a contemporary choice applied to a historic form. The period color palette is part of what makes a period building read correctly. The colors are not decoration. They are part of the building's historical identity."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Benjamin Moore's Historical Color collection and Farrow and Ball's palette are the most accessible high-quality sources for historically researched exterior colors. For the most rigorous approach, paint analysis of existing historic layers by a preservation specialist can identify original colors from the specific building."
+      ]
+    }
+  ],
+  "standard": "For Federal and Greek Revival buildings: warm white or off-white body (Benjamin Moore White Dove OC-17 or equivalent), white trim, dark green or black shutters. For Greek Revival specifically: true white body, white trim. For Victorian buildings: period-appropriate earth tones from a researched historical palette. Do not apply contemporary color choices to period buildings without researching the appropriate historical palette.",
+  "faqs": [
+    {
+      "question": "What is the correct white for a Federal-period New England house?",
+      "answer": "A warm, slightly creamy white — not a bright or blue-toned white. Benjamin Moore White Dove (OC-17), Farrow and Ball All White (No. 2005), or a similar warm white with slight yellow or grey undertone. The warm white approximates the color of lead paint in linseed oil, which yellowed slightly with age."
+    },
+    {
+      "question": "What color were Victorian house shutters?",
+      "answer": "Victorian shutters were most commonly dark green — a specific forest green or bottle green — or dark brown. Black was used on more formal buildings. Research the specific building's period and regional context before choosing."
+    },
+    {
+      "question": "Should trim always be white on a traditional New England house?",
+      "answer": "On Federal and Greek Revival buildings, yes — white or very close to white trim is historically correct and nearly universal. On Victorian buildings, trim was sometimes a lighter version of the body color, sometimes cream or buff, sometimes white. The all-white-trim house is a 20th century convention that is correct for Federal and Greek Revival buildings."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/linseed-oil-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Linseed Oil Paint"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    },
+    {
+      "href": "/paints-finishes/lead-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Lead Paint"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/exterior-wood-stain.html",
+    "title": "Exterior Wood Stain"
+  },
+  "next": {
+    "href": "/paints-finishes/lead-paint.html",
+    "title": "Lead Paint"
+  },
+  "suppliers": []
+}

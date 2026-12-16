@@ -1,0 +1,101 @@
+{
+  "number": 4,
+  "title": "Native Meadow Grass",
+  "archiveTitle": "Native Meadow Grass",
+  "navTitle": "Native Meadow Grass",
+  "slug": "native-meadow-grass",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2024-10-14",
+  "dateModified": "2024-10-14",
+  "subtitle": "The alternative to lawn that belongs in the New England landscape.",
+  "description": "Native meadow grass for New England properties — species, establishment, and why the mowed edge is the most important design decision.",
+  "docTitle": "Native Meadow Grass — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/native-meadow-grass.html",
+  "path": "landscape/native-meadow-grass.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The lawn is not a New England landscape tradition. The close-cropped grass lawn is an English invention, imported with the English aesthetic, and it requires significant inputs — water, fertilizer, pesticides, mechanical maintenance — to maintain in New England conditions. The native meadow, by contrast, is what New England land does when it is left alone. The question is not whether to have a meadow instead of a lawn. It is how to have a meadow that looks intentional rather than neglected."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A native meadow in a New England setting reads as a field of grasses and wildflowers — little bluestem, switchgrass, goldenrod, aster, black-eyed Susan — in a combination that shifts through the seasons. In summer, the grasses are green to blue-green, the wildflowers in bloom. In fall, the grasses turn copper and bronze and the seed heads catch the light. In winter, the standing stems carry the snow and read against grey sky and white ground."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "A native meadow planting in New England consists primarily of native grasses and forbs appropriate to the regional climate and soil conditions. Key species for Connecticut and southern New England: little bluestem (Schizachyrium scoparium) for its copper fall color and fine texture; switchgrass (Panicum virgatum) for height and movement; Pennsylvania sedge (Carex pensylvanica) for shade and partial shade; purple coneflower (Echinacea purpurea), black-eyed Susan (Rudbeckia hirta), and New England aster (Symphyotrichum novae-angliae) for flower interest."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Native meadow plantings establish slowly — the first year they look like weeds because they are weeds and wildflowers in a state of establishment. Mow once a year in early spring before new growth begins, to a height of 4 to 6 inches, to remove standing material and control woody plant invasion. By year three, a correctly established native meadow requires almost no intervention and no irrigation after establishment."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The native meadow is not a maintenance-reduction trick. It is the correct landscape for properties where the human and natural landscape meet — the edge of a mowed area, the transition from garden to woodland, the slope that is difficult to mow. On properties with meadow acreage, maintaining it as meadow rather than converting it to lawn is both ecologically and aesthetically correct."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From native plant nurseries and meadow seed suppliers. Recommended sources in New England: Native Plant Trust (Framingham, MA), Prides Corner Farms (Lebanon, CT), and High Mowing Seeds for seed mixes. Specify Connecticut or New England ecotype seed where possible — locally-sourced seed is adapted to local conditions and establishes more reliably."
+      ]
+    }
+  ],
+  "standard": "Little bluestem, switchgrass, and Pennsylvania sedge as the grass matrix; purple coneflower, black-eyed Susan, and New England aster as the forb layer, for native meadow plantings at traditional New England properties. Connecticut or New England ecotype plant material preferred. Annual mow in early spring at 4 to 6 inches. Establish a clean mowed edge between the meadow and any adjacent formal landscape to read as intentional.",
+  "faqs": [
+    {
+      "question": "How do I make a native meadow look intentional rather than neglected?",
+      "answer": "Two things: a mowed edge and a clear transition. A clean, mowed edge between the meadow and the adjacent lawn, path, or garden reads as a deliberate landscape choice. A meadow that simply blurs into an unmowed area reads as neglect. The mowed edge is the most important single element."
+    },
+    {
+      "question": "When should I mow a native meadow?",
+      "answer": "Once a year, in early spring — March or early April in Connecticut — before new growth begins. Cut to 4 to 6 inches. Do not mow in fall: the standing stems, seed heads, and dried grasses are the winter landscape and provide important wildlife habitat."
+    },
+    {
+      "question": "Can I convert an existing lawn to a native meadow?",
+      "answer": "Yes, but the transition requires killing or removing the existing lawn grass first. Existing turf grass is competitive and will outcompete meadow plantings if not eliminated. Methods: solarization (covering with clear plastic for 6 to 8 weeks in summer), repeated tillage, or herbicide application followed by native seeding or plugs."
+    }
+  ],
+  "related": [
+    {
+      "href": "/landscape/boxwood.html",
+      "category": "Landscape",
+      "title": "Boxwood Alternatives"
+    },
+    {
+      "href": "/landscape/stone-walls-landscape.html",
+      "category": "Landscape",
+      "title": "Stone Walls in the Landscape"
+    },
+    {
+      "href": "/landscape/gravel-paths.html",
+      "category": "Landscape",
+      "title": "Gravel Paths"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/bluestone-terraces.html",
+    "title": "Bluestone Terraces"
+  },
+  "next": {
+    "href": "/landscape/stone-walls-landscape.html",
+    "title": "Stone Walls in the Landscape"
+  },
+  "suppliers": [
+    "Native Plant Trust"
+  ]
+}

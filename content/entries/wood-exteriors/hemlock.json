@@ -1,0 +1,99 @@
+{
+  "number": 13,
+  "title": "Hemlock",
+  "archiveTitle": "Hemlock",
+  "navTitle": "Hemlock",
+  "slug": "hemlock",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2024-05-20",
+  "dateModified": "2024-05-20",
+  "subtitle": "The workhorse wood of early New England, still correct in its place.",
+  "description": "Eastern hemlock for barns, outbuildings, and rough exterior structures in New England — the structural wood of traditional working buildings.",
+  "docTitle": "Hemlock — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/hemlock.html",
+  "path": "wood-exteriors/hemlock.html",
+  "imageUrl": "https://oldcanaan.com/images/board-batten.jpg",
+  "photo": {
+    "src": "/images/board-batten.jpg",
+    "alt": "Hemlock — Old Canaan Building Materials",
+    "caption": "Rough-sawn hemlock barn siding — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Eastern hemlock framed a significant portion of the pre-industrial building stock of New England. It is not a glamorous wood. It is not as rot-resistant as locust, not as workable as pine, not as clear-grained as cedar. What it is, and has always been, is abundant, strong, and honest. Hemlock framing, rough-sawn from regional mills, is the correct material for outbuildings, barns, fencing, and utilitarian structures where the structural work is what matters and the finish is secondary."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Pale pinkish-tan to light brown, with a slightly coarser grain than white pine. It has a faint reddish tinge in fresh-cut material. It is harder than pine, which means it holds fasteners well and resists surface abrasion. Rough-sawn hemlock has a texture that is distinct from dressed lumber — slightly fuzzy on the surface, with the saw marks visible. Left exterior without finish, it weathers to grey-silver more quickly than cedar."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Eastern hemlock (Tsuga canadensis) is native to New England and is one of the most common timber species in the region. It is harvested from managed forests and available from regional sawmills in green (freshly sawn) and air-dried dimensions. For framing applications, green hemlock is traditional. For fence boards and rough exterior applications, rough-sawn hemlock in 1-inch boards is correct and economical."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Hemlock is not naturally rot-resistant and should not be used in ground contact without treatment. Above grade, in a ventilated application, it performs adequately in New England conditions. For rough board fencing, post-and-rail systems, agricultural structures, and outbuilding sheathing, hemlock is the traditional and appropriate material."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Hemlock is the correct structural wood for barns, farm outbuildings, rough board fencing, and agricultural structures in a traditional New England context. It is what those buildings were made of. Using pine or cedar for rough agricultural construction is more expensive and not more correct. Hemlock's roughness and weight and economy are part of its appropriateness."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From regional sawmills in Connecticut, Massachusetts, Vermont, New Hampshire, and Maine. Hemlock is widely available in rough-sawn dimensions from 1-inch boards to heavy timber sizes. Specify green or air-dried depending on application. For barn framing, large-dimension green hemlock is traditional. For fence boards, air-dried 1-inch rough-sawn is more stable."
+      ]
+    }
+  ],
+  "standard": "Rough-sawn eastern hemlock for barn and outbuilding framing, agricultural fencing, and utilitarian exterior structures in a traditional New England context. Not appropriate for finish carpentry or applications where decay resistance in ground contact is required. This is the structural wood of New England's working buildings, and its economy and roughness are part of its correctness.",
+  "faqs": [
+    {
+      "question": "Can hemlock be used for fence posts?",
+      "answer": "Not in ground contact. Hemlock has low natural decay resistance and will rot at grade in a few years without treatment. For fence posts, specify all-heart cedar or black locust. Hemlock is appropriate for fence rails and boards above grade."
+    },
+    {
+      "question": "Is hemlock the same as Canadian hemlock?",
+      "answer": "Eastern hemlock (Tsuga canadensis) ranges from New England through the Appalachians and into Canada. It is the same species across that range. The tree is unrelated to the poison hemlock plant (Conium maculatum). The wood is safe to handle and work."
+    },
+    {
+      "question": "What is the difference between hemlock and pine for barn framing?",
+      "answer": "Hemlock is harder and denser than eastern white pine, which makes it stronger in structural applications. It is also more difficult to work by hand. Historically, New England barn frames used whatever timber was locally abundant — hemlock in New England forests, pine in areas where pine dominated. Either is appropriate for new agricultural construction. Hemlock is typically more economical from regional mills."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/timber-framing.html",
+      "category": "Wood Exteriors",
+      "title": "Timber Framing"
+    },
+    {
+      "href": "/wood-exteriors/board-and-batten.html",
+      "category": "Wood Exteriors",
+      "title": "Board and Batten"
+    },
+    {
+      "href": "/wood-exteriors/black-locust.html",
+      "category": "Wood Exteriors",
+      "title": "Black Locust"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/cedar-fence-posts.html",
+    "title": "Cedar Fence Posts"
+  },
+  "next": {
+    "href": "/wood-exteriors/timber-framing.html",
+    "title": "Timber Framing"
+  },
+  "suppliers": []
+}

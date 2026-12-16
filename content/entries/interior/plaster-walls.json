@@ -1,0 +1,99 @@
+{
+  "number": 2,
+  "title": "Plaster Walls — Three-Coat System",
+  "archiveTitle": "Plaster Walls — Three-Coat System",
+  "navTitle": "Plaster Walls — Three-Coat System",
+  "slug": "plaster-walls",
+  "category": "interior",
+  "categoryLabel": "Interior",
+  "publishDate": "2025-11-17",
+  "dateModified": "2025-11-17",
+  "subtitle": "The wall the Federal house was designed to have.",
+  "description": "Three-coat lime plaster for traditional New England interiors — scratch coat, brown coat, finish coat, and why it is still the correct wall for historic buildings.",
+  "docTitle": "Plaster Walls — Three-Coat System — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/interior/plaster-walls.html",
+  "path": "interior/plaster-walls.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The three-coat lime plaster wall of the traditional New England house is not a building technique that has been superseded. It has been replaced — by drywall, for cost and speed — but it has not been improved upon. The three-coat plaster wall is harder than drywall, more durable, better at acoustics, better at vapor management, and more appropriate in a historic building. In a restoration context, it is the correct specification. In new traditional construction, it is the correct aspiration."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A three-coat plaster wall has a quality that drywall does not. It is harder — you cannot push a finger through it as you can through drywall. The surface is slightly irregular — the float marks of the finish coat produce a texture that varies slightly across the wall, catching the light differently at different angles. It feels solid because it is solid. An inch of lime plaster over wood lath has mass and thermal capacity that 5/8\" drywall does not approach."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Three-coat lime plaster over wood or metal lath. Scratch coat: lime putty and sand with animal hair fiber, applied to the lath and scratched to create a key for the next coat. Brown coat: lime putty and sand, floated level, the main thickness coat. Finish coat: lime putty, marble dust, and white cement in various proportions, depending on the desired finish character. Total thickness: 7/8\" to 1\" over lath."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Lime plaster is vapor-permeable — it breathes. In an old building with inherent moisture movement, this is the correct wall material because it allows the building to dry. Drywall, being paper-faced, can support mold growth in moisture-prone conditions. Plaster does not. Lime plaster is also resistant to impact damage in a way that drywall is not."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Historic plaster walls should be repaired rather than covered or replaced with drywall wherever the plaster is structurally sound. New construction in the traditional vernacular should specify three-coat plaster where the budget and the building merit it. The wall material is part of the building's character."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "A skilled plastering contractor with three-coat plaster experience. This is not a common skill — find a plasterer before designing around it. Materials: lime putty from Virginia Lime Works or The Lime Works.us; mason's sand; animal hair fiber; finishing materials from specialty suppliers."
+      ]
+    }
+  ],
+  "standard": "Three-coat lime plaster — scratch, brown, and finish coats — over wood lath for interior walls in traditional New England buildings under restoration or new traditional construction where the budget supports it. Lime putty from domestic manufacturers. Finish coat: lime putty and marble dust for smooth finish. This is the wall the house was designed to have.",
+  "faqs": [
+    {
+      "question": "Can plaster walls be repaired, or do they always need to be replaced with drywall?",
+      "answer": "Plaster walls can almost always be repaired. Loose plaster that has lost its bond to the lath can be re-attached with plaster washers before the surface is re-skimmed. Damaged areas can be patched with a compatible plaster mix. Full replacement with drywall is warranted only when the lath itself has failed or the damage is so extensive that repair is impractical."
+    },
+    {
+      "question": "What is the difference between three-coat plaster and skim coat plaster?",
+      "answer": "Three-coat plaster is a full thickness application over lath — scratch coat, brown coat, and finish coat totaling 7/8\" to 1\" in thickness. Skim coat plaster is a thin finish coat applied directly over drywall or existing plaster, typically 1/8\" to 3/16\" thick. Skim coat produces a harder, more plaster-like surface than bare drywall but does not provide the mass or durability of full three-coat work."
+    },
+    {
+      "question": "What causes plaster to crack?",
+      "answer": "Building settlement, seasonal movement of the wood structure, and drying shrinkage in new plaster. Fine hairline cracks in plaster are almost always cosmetic and can be filled before painting. Wide cracks or cracks that follow a pattern indicate structural movement and should be investigated before repair."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/venetian-plaster.html",
+      "category": "Paints & Finishes",
+      "title": "Venetian Plaster"
+    },
+    {
+      "href": "/paints-finishes/limewash.html",
+      "category": "Paints & Finishes",
+      "title": "Limewash"
+    },
+    {
+      "href": "/interior/beaded-board-wainscot.html",
+      "category": "Interior",
+      "title": "Beaded Board Wainscot"
+    }
+  ],
+  "previous": {
+    "href": "/interior/wide-plank-pine-flooring.html",
+    "title": "Wide Plank Pine Flooring"
+  },
+  "next": {
+    "href": "/interior/beaded-board-wainscot.html",
+    "title": "Beaded Board Wainscot"
+  },
+  "suppliers": []
+}

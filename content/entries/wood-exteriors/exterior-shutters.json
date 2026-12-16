@@ -1,0 +1,99 @@
+{
+  "number": 9,
+  "title": "Exterior Shutters",
+  "archiveTitle": "Exterior Shutters",
+  "navTitle": "Exterior Shutters",
+  "slug": "exterior-shutters",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2024-04-22",
+  "dateModified": "2024-04-22",
+  "subtitle": "The difference between shutters that work and shutters that pretend.",
+  "description": "Exterior shutters for traditional New England houses — correct sizing, hardware, and why most shutters installed today are wrong.",
+  "docTitle": "Exterior Shutters — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/exterior-shutters.html",
+  "path": "wood-exteriors/exterior-shutters.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "Exterior Shutters — Old Canaan Building Materials",
+    "caption": "Correctly sized and hung exterior shutters — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Almost every exterior shutter installed in the last fifty years is decorative — fixed to the wall, sized incorrectly, and incapable of closing over the window it pretends to protect. The original shutter was a working element. It closed. It was sized to cover the window completely when closed. It was hinged. Its hardware was substantial. The difference between a real shutter and a fake one is immediately visible to anyone who looks."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Painted wood, in a color that is either the body color of the house or a darker accent — traditionally dark green, black, dark red, or dark grey on a white or light house. The shutter has vertical stiles and horizontal rails with either louvers, raised panels, or board-and-batten construction. It sits flat against the wall when open and covers the window completely when closed. The width of each shutter is exactly half the window width."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "A correct exterior shutter is built from clear white pine or western red cedar, 1-1/8\" to 1-1/4\" thick, with mortise-and-tenon or pinned construction at the joints. Louver shutters have fixed or operable louvers at approximately 3-inch spacing. Hardware is cast iron or forged steel: strap hinges set into the masonry or exterior casing, with a shutter dog or holdback to keep them open against the wall. Vinyl and composite shutters are not appropriate on traditional buildings."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Wood shutters require painting on the cycle of the rest of the exterior wood. They must be painted on all faces — including the back and the edge grain — to prevent moisture infiltration. Louver shutters accumulate paint at the louver joints over repainting cycles and eventually need stripping. Hardware must be kept tight and the hinge pintles checked for security annually. A working shutter, properly maintained, lasts as long as the building."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The decorative shutter is a lie the building tells about itself. It signals that the builder or owner did not understand what shutters are for, and that signal is visible from the street. Correctly sized, correctly hung, and correctly hardwared shutters give the windows a frame that closes, and they demonstrate that the building was built with the knowledge of what its parts are for."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Custom wood shutters are available from millwork shops throughout New England. Measure window width and height precisely, specify material (clear white pine or cedar), shutter type (louver, panel, board-and-batten), and hardware (cast iron strap hinges, shutter dogs). Order shutters sized to cover the window when closed: each shutter width = window opening width divided by two."
+      ]
+    }
+  ],
+  "standard": "Clear white pine or cedar exterior shutters, 1-1/8\" minimum thickness, sized to cover window opening completely when closed. Cast iron or forged steel strap hinges, pintle-mounted to masonry or casing. Shutter dogs to hold open position. Painted on all faces. The size is not decorative preference. It is the specification for a shutter that is actually a shutter.",
+  "faqs": [
+    {
+      "question": "How wide should exterior shutters be?",
+      "answer": "Each shutter should be exactly half the window opening width, so that the two shutters together cover the window completely when closed. A shutter that is smaller than half the window width is a decorative panel, not a shutter. Measure the clear opening of the window — not the overall frame — and divide by two."
+    },
+    {
+      "question": "What is the correct shutter hardware for a traditional New England house?",
+      "answer": "Cast iron or forged steel strap hinges, surface-mounted to the exterior casing or set into masonry on masonry buildings. Shutter dogs — the S-curved or hook hardware that holds the open shutter against the wall — are set into the wall surface at the correct height. Screw-on plastic hardware is not acceptable."
+    },
+    {
+      "question": "Should shutters be painted the same color as the trim or a different color?",
+      "answer": "On traditional New England houses, shutters are typically a distinct accent color — dark green, black, dark red, or dark grey — against a light body and white trim. They should not match the trim. The shutter is an operating element, not a trim element, and it reads correctly when it contrasts with both body and trim."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/wood-exteriors/trim-boards.html",
+      "category": "Wood Exteriors",
+      "title": "Trim Boards"
+    },
+    {
+      "href": "/metal-details/bronze-hardware.html",
+      "category": "Metal Details",
+      "title": "Bronze Hardware"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/black-locust.html",
+    "title": "Black Locust"
+  },
+  "next": {
+    "href": "/wood-exteriors/wood-shingle-siding.html",
+    "title": "Wood Shingle Siding"
+  },
+  "suppliers": []
+}

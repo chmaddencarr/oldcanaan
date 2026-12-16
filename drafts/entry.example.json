@@ -1,0 +1,33 @@
+{
+  "example": true,
+  "title": "Soapstone Sinks",
+  "archiveTitle": "Soapstone Sinks",
+  "navTitle": "Soapstone Sinks",
+  "slug": "soapstone-sinks",
+  "category": "interior",
+  "publishDate": "2026-06-29",
+  "subtitle": "One sentence under the title. Specific, and without enthusiasm.",
+  "description": "One sentence for the meta description. This is what search results and the article summary use.",
+  "photo": {
+    "src": "/images/fieldstone-foundation.jpg",
+    "alt": "Soapstone Sinks — Old Canaan Building Materials",
+    "caption": "What the photograph actually shows, and where."
+  },
+  "opening": "The opening paragraph. It names the material and the decision it forces.",
+  "sections": {
+    "character": "What it looks like, and what it should not be confused with.",
+    "whatItIs": "Composition, grade, and the words to use when specifying it.",
+    "howItBehaves": "What it does over years in a New England climate. Include the numbers.",
+    "whyItsRight": "Where it is the correct specification, and where it is not.",
+    "howToGetIt": "Who sells it or who fabricates it. Name the supplier when there is one."
+  },
+  "standard": "The Old Canaan Standard, as one declarative paragraph: grade, dimension, source, and installation.",
+  "faqs": [
+    {"question": "First question a client or builder actually asks?", "answer": "The answer, with the same numbers used in the body and the Standard."},
+    {"question": "Second question?", "answer": "Second answer."},
+    {"question": "Third question?", "answer": "Third answer."}
+  ],
+  "suppliers": [],
+  "related": [],
+  "showOnHome": false
+}

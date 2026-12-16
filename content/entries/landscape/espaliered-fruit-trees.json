@@ -1,0 +1,101 @@
+{
+  "number": 6,
+  "title": "Espaliered Fruit Trees",
+  "archiveTitle": "Espaliered Fruit Trees",
+  "navTitle": "Espaliered Fruit Trees",
+  "slug": "espaliered-fruit-trees",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2024-10-28",
+  "dateModified": "2024-10-28",
+  "subtitle": "The trained orchard tradition, correct for kitchen gardens and walled enclosures.",
+  "description": "Espalier fruit trees for New England kitchen gardens — species, rootstocks, wall orientation, and the annual pruning commitment that makes it work.",
+  "docTitle": "Espaliered Fruit Trees — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/espaliered-fruit-trees.html",
+  "path": "landscape/espaliered-fruit-trees.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The espalier is a European kitchen garden tradition that arrived in New England with the English and French settlers who understood it. A fruit tree trained flat against a wall — branches directed in a horizontal, fan, or palmette pattern — occupies minimal ground space, maximizes sun exposure on a south-facing wall, and produces fruit more reliably than a free-standing tree in a marginal climate. It is also one of the most beautiful structures in a traditional garden."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The trained espalier against a stone or brick wall reads as a living architectural element — the branches held horizontal, the summer growth pruned to short fruiting spurs, the whole plant presenting a flat plane of leaves, flowers, and fruit against the wall behind it. In winter, the structure is visible: the main branches, the fruiting spurs, the wire or wooden batten support system."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Espalier fruit trees in a New England context are primarily apples and pears, occasionally quince, trained to a wall or fence. The wall provides reflected heat that extends the growing season. Apple and pear varieties for New England espalier should be selected for cold hardiness and disease resistance: Honeycrisp, Liberty, and Cortland for apple; Moonglow and Bartlett for pear. Trees are grafted onto dwarfing or semi-dwarfing rootstocks (M9, M26) to keep them at a manageable scale."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Espalier requires annual pruning — summer pruning in July to remove excessive growth and direct the plant's energy to fruit production, and dormant pruning in late winter to maintain the trained form. Without annual attention, the trained form breaks down within two to three years. This is not a set-and-forget plant. It is a commitment to annual pruning."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The espalier is correct for the walled kitchen garden, the south-facing stone wall of a traditional farmhouse, and any enclosure where space is limited and food production is part of the landscape program. No other plant form does what an espalier does at a wall."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Pre-trained espaliers from specialty nurseries are available at 2 to 3 years of training. Cummins Nursery (Ithaca, NY) is a reliable source for disease-resistant apple and pear varieties on appropriate rootstocks. Plant in early spring. Install the support system — horizontal wires at 18-inch intervals attached to the wall with vine eyes — before planting."
+      ]
+    }
+  ],
+  "standard": "Apple or pear on dwarfing rootstock (M9 or M26), trained to horizontal cordon or palmette form against a south-facing masonry or wood-framed wall, for kitchen garden and walled enclosure plantings at traditional New England properties. Annual summer and dormant pruning required. This is a permanent landscape feature — site it where the wall space can accommodate it for decades.",
+  "faqs": [
+    {
+      "question": "What is the easiest espalier form for a beginning gardener?",
+      "answer": "The horizontal cordon — two or three tiers of horizontal branches extending from a central vertical trunk. It is the simplest form to establish and maintain. The more complex forms — palmette, Belgian fence, fan — require more initial training and more annual attention."
+    },
+    {
+      "question": "What apple varieties are appropriate for espalier in Connecticut?",
+      "answer": "Liberty, Honeycrisp, and Cortland are reliable choices for Connecticut conditions — cold-hardy, disease-resistant, and productive. Avoid varieties that are highly susceptible to fire blight and apple scab, which are the primary disease pressures in New England."
+    },
+    {
+      "question": "Does an espalier need a south-facing wall?",
+      "answer": "South-facing is the correct specification for maximum fruit production. East-facing is acceptable. West-facing receives afternoon heat that can stress the plant in summer. North-facing is not correct for fruit espalier — insufficient light and heat for reliable fruiting."
+    }
+  ],
+  "related": [
+    {
+      "href": "/landscape/gravel-paths.html",
+      "category": "Landscape",
+      "title": "Gravel Paths"
+    },
+    {
+      "href": "/landscape/garden-edging.html",
+      "category": "Landscape",
+      "title": "Garden Edging"
+    },
+    {
+      "href": "/landscape/wooden-garden-structures.html",
+      "category": "Landscape",
+      "title": "Wooden Garden Structures"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/stone-walls-landscape.html",
+    "title": "Stone Walls in the Landscape"
+  },
+  "next": {
+    "href": "/landscape/garden-edging.html",
+    "title": "Garden Edging"
+  },
+  "suppliers": [
+    "Cummins Nursery"
+  ]
+}

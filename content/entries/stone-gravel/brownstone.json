@@ -1,0 +1,101 @@
+{
+  "number": 12,
+  "title": "Brownstone",
+  "archiveTitle": "Brownstone",
+  "navTitle": "Brownstone",
+  "slug": "brownstone",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2024-02-12",
+  "dateModified": "2024-02-12",
+  "subtitle": "The warm red-brown sandstone of the Connecticut River Valley, quarried here and shipped everywhere.",
+  "description": "Portland Brownstone from the Connecticut River Valley — the stone of New England and New York buildings. History, specification, and restoration guidance.",
+  "docTitle": "Brownstone — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/brownstone.html",
+  "path": "stone-gravel/brownstone.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-wall.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The brownstone rowhouses of New York and Boston are built from Connecticut stone. The quarries at Portland, on the Connecticut River, produced the material that defined urban American architecture for fifty years. The stone itself — a fine-grained red-brown Triassic sandstone — is as specific to this valley as any material in New England. It weathers in ways that no other stone does."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Deep red-brown to warm chocolate, with a fine, even grain. Freshly cut, it has a matte surface and a color that reads almost warm-orange in direct sun. Aged, it darkens and softens to a deeper, quieter brown. It does not sparkle. It does not glint. It is dense and even and quiet. Against brick it harmonizes. Against granite it contrasts crisply. It is a warm stone in a landscape of cool grey stones."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Portland Brownstone is a Triassic-age arkosic sandstone, quarried principally at the Brainerd Quarry in Portland, Connecticut. The quarry was the largest brownstone quarry in the United States through the 19th century, shipping stone by barge down the Connecticut River and along the coast to New York, Boston, and beyond. The stone is fine to medium grained, with iron oxide giving it its characteristic color. It is softer than granite — approximately 3-4 on the Mohs scale — and can be carved and worked with relative ease."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Brownstone weathers. It is softer than granite or bluestone and is susceptible to spalling in freeze-thaw cycles if water infiltrates the face. Historic brownstone buildings show characteristic face spalling where the stone has been set with the grain running perpendicular to the face — a known installation error. Correctly set, with the grain running parallel to the face, brownstone holds well. It stains from iron leaching in certain conditions."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "For restoration work on historic Connecticut River Valley buildings, Portland Brownstone is not optional. It is the material. For new work in a traditional vernacular on properties in the Connecticut River corridor, it remains appropriate for sills, steps, lintels, and carved details. Its warmth corrects the coldness that all-granite details can produce."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "The Portland Brownstone Quarry has been intermittently active and is the source of authentic material for restoration. Salvage brownstone from demolished buildings is available through architectural salvage dealers in the Northeast and is often preferable for matching existing work. Specify Portland Brownstone by name. Imitation brownstone — concrete cast to resemble it — is not acceptable for traditional work."
+      ]
+    }
+  ],
+  "standard": "Portland Brownstone, grain set parallel to face, for sills, steps, lintels, and carved details on traditional Connecticut River Valley buildings. Salvage material acceptable and often preferred for restoration. Specify stone origin and confirm grain orientation before installation. Face spalling in existing brownstone indicates incorrect original installation, not material failure.",
+  "faqs": [
+    {
+      "question": "Where does brownstone come from?",
+      "answer": "The brownstone used in New England and New York buildings comes primarily from Portland, Connecticut, on the Connecticut River. The Brainerd Quarry at Portland was the dominant source through the 19th century. Some brownstone was also quarried in New Jersey and Pennsylvania, but Portland material is the New England standard."
+    },
+    {
+      "question": "Why does brownstone spall and how do I prevent it?",
+      "answer": "Brownstone spalls when water infiltrates the face and freezes. The most common cause is installation with grain running perpendicular to the face, which allows water to follow the grain planes inward. Correct installation orients the grain parallel to the face. Existing spalled brownstone can be repaired with matching brownstone epoxy patching compounds. Do not seal brownstone with film-forming sealers."
+    },
+    {
+      "question": "Can brownstone be used for exterior steps?",
+      "answer": "Yes. Brownstone steps are historically correct for Connecticut River Valley properties and Federal and Italianate buildings throughout New England. Specify a minimum 4-inch tread thickness. Nosings should be slightly bullnosed — both period-correct and more durable than a sharp arris."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/granite-sills.html",
+      "category": "Stone & Gravel",
+      "title": "Granite Sills"
+    },
+    {
+      "href": "/stone-gravel/granite-steps.html",
+      "category": "Stone & Gravel",
+      "title": "Granite Steps"
+    },
+    {
+      "href": "/stone-gravel/limestone.html",
+      "category": "Stone & Gravel",
+      "title": "Limestone"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/marble-chips.html",
+    "title": "Marble Chips"
+  },
+  "next": {
+    "href": "/stone-gravel/dry-stack-stone-wall.html",
+    "title": "Dry-Stack Stone Wall"
+  },
+  "suppliers": [
+    "Portland Brownstone Quarry"
+  ]
+}

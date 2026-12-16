@@ -1,0 +1,99 @@
+{
+  "number": 18,
+  "title": "Privet Hedging",
+  "archiveTitle": "Privet Hedging",
+  "navTitle": "Privet Hedging",
+  "slug": "privet-hedging",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2026-04-20",
+  "dateModified": "2026-04-20",
+  "subtitle": "The classic clipped hedge, distinct from yew and hornbeam.",
+  "description": "Privet hedging for traditional New England landscape work — species, shearing, and where it remains correct alongside yew and hornbeam.",
+  "docTitle": "Privet Hedging — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/privet-hedging.html",
+  "path": "landscape/privet-hedging.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "/images/bluestone-walkway.jpg",
+    "alt": "Privet Hedging — Old Canaan Building Materials",
+    "caption": "Sheared privet hedge, formal garden boundary — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Privet is the most common formal hedge plant in New England, more common than the yew and hornbeam already covered in this archive, faster-growing, and correct for a different set of applications. Where yew and hornbeam are correct for architectural, slow-developing formal structure, privet is correct for the faster, more utilitarian hedge — the property boundary, the screen, the quick formal line."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Privet (Ligustrum) forms a dense, fine-textured deciduous (or semi-evergreen in milder microclimates) hedge with small glossy leaves that respond vigorously to shearing. It reads as a more domestic, less architecturally formal hedge than yew — appropriate for the everyday boundary hedge rather than the showpiece garden wall."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "California privet (Ligustrum ovalifolium) and common privet (Ligustrum vulgare) are the species traditionally used in New England hedging, both cold-hardy and tolerant of heavy, repeated shearing. Privet grows quickly — 1 to 2 feet per year once established — reaching a maintainable hedge height of 4 to 6 feet within several years from young nursery stock, far faster than yew or hornbeam."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Privet requires more frequent shearing than yew — typically two to three times per growing season to maintain a crisp formal line, compared to once annually for yew. It tolerates this aggressive maintenance well and recovers quickly from hard pruning if a hedge needs to be reset to a smaller size."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Privet is correct where a formal hedge is needed relatively quickly, where the budget does not support the patient, expensive establishment of yew, or where the more frequent shearing maintenance is an accepted trade-off for faster results and lower initial plant cost."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Widely available from general nurseries and landscape suppliers throughout New England — far more available than yew or hornbeam, reflecting its more common use. Plant young stock in spring at 18 to 24-inch spacing for a dense hedge."
+      ]
+    }
+  ],
+  "standard": "California privet or common privet, planted at 18 to 24-inch spacing, sheared two to three times per growing season to a crisp formal line, for boundary and screening hedges on traditional New England properties where faster establishment than yew or hornbeam is the priority. Correct for the everyday hedge, not the showpiece garden wall.",
+  "faqs": [
+    {
+      "question": "Should I plant privet or yew for a formal hedge?",
+      "answer": "Privet for faster establishment, lower cost, and a more utilitarian boundary hedge. Yew for a slower-developing but more architecturally formal, longer-lived hedge appropriate for a garden's primary structural elements. Many properties use both, in different locations suited to each."
+    },
+    {
+      "question": "How often does a privet hedge need to be sheared?",
+      "answer": "Two to three times during the growing season — typically late spring, midsummer, and possibly early fall — to maintain a crisp, dense formal line. This is more frequent than yew, which requires only one annual shearing."
+    },
+    {
+      "question": "Is privet invasive in New England?",
+      "answer": "Some privet species have shown invasive tendencies in certain regions, spreading via seed into woodland edges. Sheared hedge privet that is maintained and does not set significant seed is generally less of a concern than unmanaged plantings, but check current regional guidance before planting at scale."
+    }
+  ],
+  "related": [
+    {
+      "href": "/landscape/topiary.html",
+      "category": "Landscape",
+      "title": "Topiary — Yew and Hornbeam"
+    },
+    {
+      "href": "/landscape/boxwood.html",
+      "category": "Landscape",
+      "title": "Boxwood and Its Alternatives"
+    },
+    {
+      "href": "/landscape/garden-edging.html",
+      "category": "Landscape",
+      "title": "Garden Edging"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/sand-finish-stucco.html",
+    "title": "Sand-Finish Stucco"
+  },
+  "next": {
+    "href": "/landscape/stone-dust-paths.html",
+    "title": "Stone Dust Paths"
+  },
+  "suppliers": []
+}

@@ -1,0 +1,99 @@
+{
+  "number": 13,
+  "title": "Dry-Stack Stone Wall",
+  "archiveTitle": "Dry-Stack Stone Wall",
+  "navTitle": "Dry-Stack Stone Wall",
+  "slug": "dry-stack-stone-wall",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2024-02-19",
+  "dateModified": "2024-02-19",
+  "subtitle": "Built without mortar, held by gravity and the hand that set it.",
+  "description": "Dry-stack stone wall construction for New England — the correct wall for the climate, built without mortar and designed to last centuries.",
+  "docTitle": "Dry-Stack Stone Wall — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/dry-stack-stone-wall.html",
+  "path": "stone-gravel/dry-stack-stone-wall.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-wall.jpg",
+  "photo": {
+    "src": "/images/fieldstone-wall.jpg",
+    "alt": "Dry-Stack Stone Wall — Old Canaan Building Materials",
+    "caption": "Dry-stack fieldstone wall, Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "New England is defined as much by its stone walls as by any other single material. They run through forests that were once open fields. They border roads that have been there for three centuries. They were built by hands clearing land for agriculture, and they have outlasted the farms by two hundred years. The dry-stack wall — no mortar, no footing, set stone by stone — is one of the most enduring building technologies in human history."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A good dry-stack wall reads as inevitable. The stones settle into each other as if they were always that way. The face is irregular but not chaotic — there is a coursing to it, a horizontal rhythm, even when the stones themselves are random fieldstone. The top is flat or gently crowned, with larger capstones set to shed water. The whole thing is slightly battered — wider at the base than the top — which gives it its stability and its characteristic profile against a hillside."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Dry-stack construction uses fieldstone, split granite, or quarried stone set without mortar, relying on mass, gravity, and careful interlocking of individual stones for stability. A proper dry-stack wall is double-wythe construction — two parallel faces with rubble fill between — with frequent through-stones crossing both wythes to tie the wall together. Base width is typically 24 to 30 inches for a wall 36 to 48 inches tall. The batter — inward lean of each face — is approximately 1 inch per foot of height."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "The dry-stack wall is self-draining. Water moves through it rather than building hydrostatic pressure behind it. In frost, individual stones may shift slightly, but the wall as a system accommodates movement that would crack a mortared wall. A well-built dry-stack wall requires almost no maintenance. What it needs is the occasional reset of a stone displaced by frost or tree roots."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The mortared stone wall looks like a dry-stack wall but behaves entirely differently. It cannot drain. It cannot flex. It cracks at mortar joints and requires repointing on a cycle. In a New England frost environment, the mortared wall is the inferior technology. The dry-stack wall is not a rustic approximation of something better. It is the correct engineering solution for the climate."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Dry-stack walling is a craft skill. Find a mason with specific experience in dry-stack construction — not every stone mason builds dry. Ask to see existing work, and look for walls with consistent batter, flat caps, and visible through-stones. Material is local fieldstone — available from land clearing operations, stone dealers, and wall dismantling projects. Specify fieldstone by character: flat-bedded, minimum 4-inch thickness, no round cobbles."
+      ]
+    }
+  ],
+  "standard": "Double-wythe dry-stack construction, local fieldstone, minimum 24-inch base width for a 36-inch wall. Through-stones at maximum 4-foot spacing horizontally, every other course vertically. One-inch batter per foot of height on each face. Flat capstone course, minimum 6-inch thickness. No mortar. This is the correct wall for New England.",
+  "faqs": [
+    {
+      "question": "What is the difference between a dry-stack wall and a mortared stone wall?",
+      "answer": "A dry-stack wall uses no mortar. It is held by gravity, mass, and the interlocking of individual stones. It drains freely and accommodates frost movement. A mortared wall uses mortar to bind the stones but loses the ability to flex and drain. In New England frost conditions, dry-stack is the more durable system for freestanding walls."
+    },
+    {
+      "question": "How long does a dry-stack stone wall last?",
+      "answer": "Indefinitely, if built correctly. The stone walls that cross through New England forests were built in the 17th and 18th centuries and remain structurally intact. The material does not deteriorate. What fails is poor construction — insufficient batter, missing through-stones, round cobbles that roll out of the face. A well-built dry-stack wall requires no maintenance cycle."
+    },
+    {
+      "question": "Can I use dry-stack construction for a retaining wall?",
+      "answer": "Yes, with appropriate design. A dry-stack retaining wall requires more batter than a freestanding wall — typically 2 inches per foot of height — and a drainage layer of crushed stone behind the wall face. For retaining walls over 3 feet in height, consult a structural engineer familiar with dry-stack construction."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/fieldstone.html",
+      "category": "Stone & Gravel",
+      "title": "Fieldstone"
+    },
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    },
+    {
+      "href": "/landscape/stone-walls-landscape.html",
+      "category": "Landscape",
+      "title": "Stone Walls in the Landscape"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/brownstone.html",
+    "title": "Brownstone"
+  },
+  "next": {
+    "href": "/stone-gravel/mica-schist.html",
+    "title": "Mica Schist"
+  },
+  "suppliers": []
+}

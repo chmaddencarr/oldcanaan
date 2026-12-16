@@ -1,0 +1,99 @@
+{
+  "number": 12,
+  "title": "Copper Gutters — Half Round vs. K-Style",
+  "archiveTitle": "Copper Gutters — Half Round vs. K-Style",
+  "navTitle": "Copper Gutters",
+  "slug": "copper-gutters",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2025-05-05",
+  "dateModified": "2025-05-05",
+  "subtitle": "The profile is a design decision, not a hardware choice.",
+  "description": "Copper gutters for traditional New England buildings — half-round vs. K-style, correct sizing, and why the profile matters.",
+  "docTitle": "Copper Gutters — Half Round vs. K-Style — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/copper-gutters.html",
+  "path": "metal-details/copper-gutters.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "/images/copper-gutters.jpg",
+    "alt": "Copper Gutters — Half Round vs. K-Style — Old Canaan Building Materials",
+    "caption": "Half-round copper gutters, round downspouts — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Copper gutters come in two profiles. Half-round is the traditional profile — a semicircle, open at the top, hung from the fascia on spaced hangers. K-style is the contemporary profile — a flat back, ogee front, resembling a piece of crown molding. Both are available in copper. Only one is correct on a traditional New England building, and it is not the K-style."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Half-round copper gutters read as a complete element — a round profile that catches the eye as a piece of the building rather than a utilitarian channel bolted to the fascia. The round downspout that pairs with them completes the system. K-style copper gutters, despite their material, read as contemporary — the flat back pressed against the fascia and the ogee front produce a profile that belongs on a tract house, not on a Federal or Colonial Revival building."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Half-round copper gutters are available in 4\", 5\", and 6\" diameter, with 5\" being the standard residential size for a New England roof. They are hung from the fascia on copper or steel spike-and-ferrule hangers or on half-round gutter brackets at 24\" to 36\" spacing. The downspouts are round corrugated copper tube, 3\" or 4\" diameter, connected to the gutter with a drop outlet and secured to the wall with copper or lead straps."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Copper gutters, correctly hung with appropriate slope (1/16\" per foot minimum toward the downspout), perform without maintenance for 50 to 80 years. The primary maintenance items are cleaning leaves and debris from the gutter — copper gutters are open-topped and collect debris — and checking hangers annually for tightness."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Half-round copper gutters are the historically correct gutter profile for traditional New England buildings. K-style copper is a modern profile produced in copper — the material is right but the shape is wrong. The shape is what reads from the street."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From sheet metal contractors and architectural copper suppliers. Specify: half-round, 5\" diameter, 16 oz copper, with round copper downspouts, 3\" or 4\" diameter. Copper conductor heads at all downspout connections are covered separately in the archive."
+      ]
+    }
+  ],
+  "standard": "Half-round copper gutters, 5-inch diameter, 16-ounce copper, on copper bracket hangers at 24-inch spacing, with round copper downspouts, 3 to 4 inch diameter, for traditional New England residential buildings. No K-style profile, regardless of material. The half-round profile is the correct traditional gutter form.",
+  "faqs": [
+    {
+      "question": "What size copper gutter do I need for a New England house?",
+      "answer": "Five-inch half-round is the standard residential size for a roof slope of 6:12 or less with a drainage area up to 1,000 square feet per downspout. For steeper slopes or larger drainage areas, 6-inch half-round. Undersized gutters overflow in heavy rain and damage the fascia."
+    },
+    {
+      "question": "How often do copper gutters need to be cleaned?",
+      "answer": "At minimum twice a year — once in late fall after leaves have fallen, once in early spring. In areas with heavy tree coverage, four times a year. Debris that sits in a gutter retains moisture and accelerates corrosion at the gutter bottom, even in copper."
+    },
+    {
+      "question": "Can I add leaf guards to copper gutters?",
+      "answer": "Yes, but choose carefully. Solid-cover gutter guards that redirect water over a curved nose work with half-round gutters and do not change the gutter's visual profile significantly. Screen or mesh guards inserted into the gutter change its appearance when viewed from below."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/copper-conductor-heads.html",
+      "category": "Metal Details",
+      "title": "Copper Conductor Heads"
+    },
+    {
+      "href": "/metal-details/lead-coated-copper.html",
+      "category": "Metal Details",
+      "title": "Lead-Coated Copper"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/painted-brick.html",
+    "title": "Painted Brick"
+  },
+  "next": {
+    "href": "/metal-details/copper-roof-cresting.html",
+    "title": "Copper Roof Cresting"
+  },
+  "suppliers": []
+}

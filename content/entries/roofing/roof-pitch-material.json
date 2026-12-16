@@ -1,0 +1,99 @@
+{
+  "number": 14,
+  "title": "Roof Pitch and Material Correctness",
+  "archiveTitle": "Roof Pitch and Material Correctness",
+  "navTitle": "Roof Pitch and Material Correctness",
+  "slug": "roof-pitch-material",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2026-06-01",
+  "dateModified": "2026-06-01",
+  "subtitle": "Which roofing material belongs on which slope, and why the wrong pairing fails.",
+  "description": "Roof pitch and material compatibility for traditional New England buildings — the minimum slopes for slate, cedar, and metal, and what happens when they are violated.",
+  "docTitle": "Roof Pitch and Material Correctness — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/roof-pitch-material.html",
+  "path": "roofing/roof-pitch-material.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-roof.jpg",
+  "photo": {
+    "src": "/images/slate-roof.jpg",
+    "alt": "Roof Pitch and Material Correctness — Old Canaan Building Materials",
+    "caption": "Mixed pitch roof, slate and standing seam — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Every roofing material in this archive has a minimum pitch at which it performs correctly, and below that pitch, water that should run off instead has time to work its way under the material through capillary action and wind-driven rain. This is one of the most consequential and most frequently violated specifications in residential roofing — a beautiful material installed on too shallow a slope fails, regardless of how well everything else was done."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The relationship between pitch and material is invisible until it fails — a slate or cedar roof on too shallow a slope looks identical to a correctly pitched one until the first significant wind-driven rain event, at which point water intrusion begins at the precise locations the math predicted."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Minimum pitches for traditional materials in a New England climate: slate, 4:12 minimum (8:12 or steeper strongly preferred for longevity); cedar shingle, 4:12 minimum (3:12 with special detailing in limited cases); cedar shake, 4:12 minimum; standing seam copper or metal, as low as 1:12 to 2:12 depending on seam type and detailing, which is precisely why metal is the correct choice for the low-slope sections discussed elsewhere in this archive. Below these minimums, water has more time and more capillary opportunity to migrate under the material before gravity carries it off."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A slate or shingle roof installed below its minimum pitch will leak, typically not immediately but within a few years as wind-driven rain and ice find their way under the material at a rate the installation cannot keep pace with. This is a design and specification failure, not a material defect — the slate or shingle is performing exactly as a too-shallow installation would be expected to."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Matching material to pitch correctly is not a stylistic choice — it is the load-bearing premise of the entire roofing system. A building with mixed roof pitches — a steep main roof with a lower-pitched porch or ell roof — should transition materials at the appropriate pitch, typically from slate or cedar on the steep sections to standing seam metal on the lower-pitched sections, exactly as several entries in this archive's roofing category already describe individually."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Confirm actual roof pitch with a roofing contractor or by direct measurement before specifying any roofing material — do not assume pitch from appearance alone. For any roof section below 4:12, default to a metal roofing system rather than attempting to force slate or shingle below its functional minimum."
+      ]
+    }
+  ],
+  "standard": "Slate and cedar shingle or shake: minimum 4:12 pitch, with steeper pitches preferred for longevity. Standing seam copper or metal: appropriate down to 1:12 to 2:12 depending on seam detailing. Match material to measured pitch before specification — transition to metal roofing at any section below 4:12 rather than forcing slate or shingle below their functional minimum.",
+  "faqs": [
+    {
+      "question": "What happens if slate is installed on too shallow a roof?",
+      "answer": "Water and wind-driven rain have more time and opportunity to work beneath the slate through capillary action at low pitches, leading to leaks within a few years even though the installation may appear correct and the material is performing exactly as a too-shallow application would."
+    },
+    {
+      "question": "Can I mix roofing materials on one house if the pitches are different?",
+      "answer": "Yes, and this is the correct approach. A steep main roof in slate or cedar transitioning to a standing seam metal roof on a lower-pitched porch or ell section is both historically common and functionally correct — each material is used within its appropriate pitch range."
+    },
+    {
+      "question": "How do I find out the pitch of my roof?",
+      "answer": "A roofing contractor can measure it directly, or it can be calculated from the rise and run visible in the attic framing or from an elevation drawing if available. Pitch is expressed as inches of rise per 12 inches of horizontal run — for example, 6:12 means 6 inches of rise for every 12 inches of run."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    },
+    {
+      "href": "/roofing/cedar-shingle-roofing.html",
+      "category": "Roofing",
+      "title": "Cedar Shingle Roofing"
+    },
+    {
+      "href": "/roofing/standing-seam-metal-roofing.html",
+      "category": "Roofing",
+      "title": "Standing Seam Metal Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/copper-dormers.html",
+    "title": "Copper Dormers"
+  },
+  "next": {
+    "href": "/interior/raised-panel-wainscot.html",
+    "title": "Wainscot Paneling — Raised Panel"
+  },
+  "suppliers": []
+}

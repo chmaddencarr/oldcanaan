@@ -1,0 +1,99 @@
+{
+  "number": 18,
+  "title": "Lead Roof Valleys",
+  "archiveTitle": "Lead Roof Valleys",
+  "navTitle": "Lead Roof Valleys",
+  "slug": "lead-roof-valleys",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2025-06-16",
+  "dateModified": "2025-06-16",
+  "subtitle": "The oldest valley material, still correct in restoration work.",
+  "description": "Lead valley flashing for slate and historic roofing in New England — where lead is appropriate, how it is installed, and its documented service life.",
+  "docTitle": "Lead Roof Valleys — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/lead-roof-valleys.html",
+  "path": "metal-details/lead-roof-valleys.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Lead is the oldest metal flashing material in Western building tradition. It predates copper in roofing applications and remains in use on historic buildings and in restoration work where its properties — extreme malleability, self-healing at minor abrasions, very long service life — make it the correct material. In contemporary New England roofing practice it is used primarily for valley flashing on slate roofs and for step flashing in historic restoration where lead was the original material."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Lead flashing is a dull grey, slightly blue-grey, soft to the touch. It can be bent by hand. It conforms to irregular surfaces without cracking. Over decades it develops a stable patina of lead carbonate — grey-white — that is self-protective. It does not develop the visual interest of copper patina, but it does not require it. It is a working material."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Sheet lead for roofing applications is available in several weights. For valley flashing: 4 lb lead (1/16\" thick) minimum; 6 lb lead preferred for high-water-volume valleys. Lead valleys are installed as a continuous strip of sufficient width to extend 6 inches minimum onto each roof slope, with the center bend at the valley angle. Joints are lapped a minimum of 6 inches."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Lead moves significantly with temperature change — more than copper. Valley sections should not exceed 8 to 10 feet in length without an expansion provision. Lead in contact with fresh concrete or lime mortar can corrode — isolate with a bituminous tape. Documented service life in valley applications: 60 to 100 years."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Lead is historically correct for valley flashing on slate roofs in the British-influenced building tradition. It remains the correct specification for restoration work where lead was the original material, and where its extreme malleability allows it to conform to irregular historic roof surfaces that copper sheet cannot."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From roofing lead suppliers. Specify by weight: 4 lb or 6 lb sheet lead in rolls. Work with a sheet metal contractor or roofer who has lead flashing experience — lead requires different tools and technique than copper."
+      ]
+    }
+  ],
+  "standard": "Six-pound sheet lead for valley flashing on slate roofs in restoration applications where lead was the original material. Maximum 10-foot sections without expansion provision. Isolated from masonry with bituminous tape. Lapped joints minimum 6 inches. This is a restoration material — for new construction, specify copper.",
+  "faqs": [
+    {
+      "question": "Is lead safe to use as a roofing material?",
+      "answer": "Yes, in exterior roofing applications where it is not in contact with potable water collection. Lead valley and flashing material is stable in place and does not present a health hazard in normal use. Rainwater from lead-flashed roofs should not be collected for drinking water or vegetable garden irrigation."
+    },
+    {
+      "question": "How does lead compare to copper for valley flashing?",
+      "answer": "Lead is more malleable than copper and conforms more readily to irregular surfaces. Copper lasts longer — 75 to 100 years versus 60 to 100 for lead — and develops a more visible patina. For new construction, copper is the standard specification. For restoration matching original lead, lead is correct."
+    },
+    {
+      "question": "Can lead flashing be repaired?",
+      "answer": "Yes. Lead is self-healing at minor surface abrasions and can be patched with lead solder. Significant splits or holes are repaired with a lead patch soldered in place. Lead work requires a roofer or sheet metal worker with specific lead experience."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/metal-details/roof-flashing.html",
+      "category": "Metal Details",
+      "title": "Roof Flashing"
+    },
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/bronze-downspout-straps.html",
+    "title": "Bronze Downspout Straps"
+  },
+  "next": {
+    "href": "/paints-finishes/barn-red.html",
+    "title": "Barn Red"
+  },
+  "suppliers": []
+}

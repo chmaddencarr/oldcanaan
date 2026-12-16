@@ -1,0 +1,99 @@
+{
+  "number": 25,
+  "title": "Exterior Wood Glue and Epoxy Repair",
+  "archiveTitle": "Exterior Wood Glue and Epoxy Repair",
+  "navTitle": "Exterior Wood Glue and Epoxy Repair",
+  "slug": "exterior-wood-glue-epoxy",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2026-02-09",
+  "dateModified": "2026-02-09",
+  "subtitle": "The adhesive and the consolidant, and which solves which problem.",
+  "description": "Exterior wood glue and epoxy repair systems for traditional New England buildings — when to glue, when to consolidate, and when to simply replace.",
+  "docTitle": "Exterior Wood Glue and Epoxy Repair — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/exterior-wood-glue-epoxy.html",
+  "path": "wood-exteriors/exterior-wood-glue-epoxy.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "Exterior Wood Glue and Epoxy Repair — Old Canaan Building Materials",
+    "caption": "Epoxy consolidation repair, window sill — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Two different products get called \"wood glue\" and \"epoxy\" in conversation about repairing exterior wood, and they solve two different problems. Adhesive glue joins two solid pieces of wood. Epoxy consolidant and filler systems repair wood that has partially deteriorated — rot, insect damage, checking — restoring structural integrity to material that would otherwise need to be cut out and replaced."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A correctly executed epoxy repair, sanded and primed, is invisible. The wood beneath retains its original profile and grain pattern at the surface, even where the substrate has been substantially rebuilt with consolidant and filler. A glued joint, correctly clamped and cured, is as strong as or stronger than the surrounding wood."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "For structural glued joints in exterior applications: a waterproof exterior wood glue rated Type I (fully waterproof) such as Titebond III, or a two-part epoxy adhesive for high-strength bonding. For rot repair: a two-part epoxy system — typically a liquid consolidant that penetrates and hardens punky wood fiber, followed by a thicker epoxy filler/putty that rebuilds lost material, sanded and shaped to match the original profile. Abatron LiquidWood and WoodEpox are the standard professional system."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Epoxy-consolidated and filled wood, once cured, is more resistant to future moisture damage than the original wood at that location — the epoxy fills the cellular structure that would otherwise absorb water. It must be backed by addressing the moisture source that caused the original rot; epoxy repair without correcting the underlying water intrusion simply delays the next failure."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Epoxy repair allows retention of historic material — original sills, casings, and trim profiles — that would otherwise require full replacement and loss of original fabric. This is the correct approach whenever the remaining sound wood is sufficient to anchor the repair, generally when at least 50 percent of the cross-section is sound."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Abatron products through preservation suppliers and some paint and hardware stores. For structural exterior glue, Titebond III or a marine-grade epoxy adhesive from a boatbuilding supplier."
+      ]
+    }
+  ],
+  "standard": "Two-part epoxy consolidant and filler system (Abatron LiquidWood and WoodEpox, or equivalent) for rot and insect damage repair on historic exterior wood where at least half the original cross-section remains sound. Type I waterproof exterior glue for structural joint repair. Address the moisture source before any repair — the epoxy does not solve a leak.",
+  "faqs": [
+    {
+      "question": "When should I use epoxy repair instead of replacing a rotted sill?",
+      "answer": "When the remaining sound wood is sufficient to support the repair — generally at least half the original cross-section. Epoxy repair retains original historic material and profile. Full replacement is correct when deterioration is too extensive for the epoxy to anchor to."
+    },
+    {
+      "question": "Does epoxy repair last as long as the original wood?",
+      "answer": "The repaired area is typically more moisture-resistant than the surrounding original wood, because the epoxy fills the wood's cellular structure. The original wood adjacent to the repair remains susceptible to the same moisture issues if the underlying cause is not addressed."
+    },
+    {
+      "question": "Can epoxy-repaired wood be painted?",
+      "answer": "Yes. Sand the cured epoxy smooth, prime with an oil-based primer compatible with epoxy surfaces, and paint as normal. The repaired area should be indistinguishable from the surrounding wood once painted."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/wood-window-sash.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Window Sash"
+    },
+    {
+      "href": "/wood-exteriors/exterior-wood-putty.html",
+      "category": "Wood Exteriors",
+      "title": "Exterior Wood Putty and Glazing"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/redwood.html",
+    "title": "Redwood"
+  },
+  "next": {
+    "href": "/wood-exteriors/built-in-gutters.html",
+    "title": "Gutter Boards and Built-In Gutters"
+  },
+  "suppliers": []
+}

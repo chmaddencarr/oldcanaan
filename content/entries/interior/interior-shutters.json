@@ -1,0 +1,99 @@
+{
+  "number": 4,
+  "title": "Interior Shutters",
+  "archiveTitle": "Interior Shutters",
+  "navTitle": "Interior Shutters",
+  "slug": "interior-shutters",
+  "category": "interior",
+  "categoryLabel": "Interior",
+  "publishDate": "2025-12-01",
+  "dateModified": "2025-12-01",
+  "subtitle": "The window treatment that is also a building element.",
+  "description": "Interior shutters for traditional New England houses — louvered and paneled, correct proportions, and why they belong in specific rooms.",
+  "docTitle": "Interior Shutters — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/interior/interior-shutters.html",
+  "path": "interior/interior-shutters.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The interior shutter is the window treatment that predates every other window treatment in the American tradition. It is not a blind, a curtain, or a shade. It is a wood element, hinged to the window casing, that closes to control light and provide privacy and opens flat against the wall reveal. In the traditional New England house, it belongs in specific rooms and at specific windows. Its presence or absence is part of the building's character."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Interior shutters, when open, fold flat against the wall within the window reveal. When closed, they fill the window opening with either horizontal louvers (for light control with privacy) or raised panels (for complete light blockage and privacy). The wood is painted — white in almost all traditional New England applications. The hardware is simple: a hinged bar that secures the shutters in the closed position."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Interior shutters in traditional New England buildings are built from clear white pine, 1-1/8\" to 1-1/4\" thick, in either louvered or panel construction. Louvered shutters have fixed or adjustable horizontal louvers at approximately 2-1/2\" to 3\" spacing. Panel shutters have raised wood panels in a stile-and-rail frame. Both are painted. They are hinged to the window casing at multiple points and fold back against the wall in pairs."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Interior shutters require more careful installation than any other window treatment because they must fold flat within a reveal that is typically 4\" to 6\" deep and close accurately over a window opening that may not be perfectly square. The hardware — the hinges, the tilt rod for adjustable louvers, the closing bar — requires periodic maintenance."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Interior shutters are the historically correct window treatment for the formal rooms of Federal, Greek Revival, and Colonial Revival buildings in New England — the parlor, the study, the dining room. They are not appropriate in every room of every building, but in the rooms where they belong, no curtain or blind provides the same character."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Custom interior shutters from millwork shops — this is the correct source for period-appropriate proportions and profiles. Plantation shutters from contemporary suppliers are too wide in the louver (3-1/2\" or 4\" is the contemporary standard; 2-1/2\" is the traditional) and read as California rather than New England."
+      ]
+    }
+  ],
+  "standard": "Clear white pine interior shutters, 1-1/8\" thickness, 2-1/2-inch fixed or adjustable louvers for louvered style, painted white, in folding bi-fold configuration within window reveal, for formal rooms of Federal and Greek Revival buildings in New England. No 3-1/2-inch plantation shutter louvers. The louver width is the specification that makes the difference.",
+  "faqs": [
+    {
+      "question": "What is the difference between plantation shutters and traditional interior shutters?",
+      "answer": "The louver width. Traditional interior shutters have louvers at 2-1/2\" to 3\" spacing. Contemporary plantation shutters have louvers at 3-1/2\" to 4-1/2\". The wider louvre reads as contemporary Californian. The narrower reads as traditional New England."
+    },
+    {
+      "question": "Should interior shutters have fixed or adjustable louvers?",
+      "answer": "Either is appropriate for a traditional building. Fixed louvers are simpler, more durable, and more correct for formal Federal period buildings. Adjustable louvers provide light control. The decision depends on the room and the use."
+    },
+    {
+      "question": "How deep must the window reveal be for interior shutters?",
+      "answer": "The reveal must accommodate the stacked thickness of folded shutters when open — typically 1-1/4\" per panel plus hardware clearance. For a two-panel bifold configuration, the reveal must be at least 3\" deep. For a four-panel configuration on a wide window, 5\" to 6\". Measure the reveal depth before ordering."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/exterior-shutters.html",
+      "category": "Wood Exteriors",
+      "title": "Exterior Shutters"
+    },
+    {
+      "href": "/interior/beaded-board-wainscot.html",
+      "category": "Interior",
+      "title": "Beaded Board Wainscot"
+    },
+    {
+      "href": "/interior/plaster-walls.html",
+      "category": "Interior",
+      "title": "Plaster Walls — Three-Coat System"
+    }
+  ],
+  "previous": {
+    "href": "/interior/beaded-board-wainscot.html",
+    "title": "Beaded Board Wainscot"
+  },
+  "next": {
+    "href": "/interior/wide-plank-oak-flooring.html",
+    "title": "Wide Plank Oak Flooring"
+  },
+  "suppliers": []
+}

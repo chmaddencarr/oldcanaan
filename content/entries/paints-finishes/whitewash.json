@@ -1,0 +1,99 @@
+{
+  "number": 5,
+  "title": "Whitewash",
+  "archiveTitle": "Whitewash",
+  "navTitle": "Whitewash",
+  "slug": "whitewash",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2024-08-12",
+  "dateModified": "2024-08-12",
+  "subtitle": "The lime wash on masonry, specific in its application and its appearance.",
+  "description": "Whitewash — hydrated lime and water on masonry — for New England barns, cellars, and rough exterior stone. Application, behavior, and correct use.",
+  "docTitle": "Whitewash — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/whitewash.html",
+  "path": "paints-finishes/whitewash.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Whitewash is lime and water. It is not paint. It does not form a film. It penetrates the masonry substrate and bonds chemically to the calcium carbonate in the stone or brick, becoming part of the surface rather than a coating on top of it. A freshly whitewashed wall looks almost luminously white. Over years, it weathers to a soft, chalky white with the texture of the masonry reading through."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Matte, slightly chalky, white with the texture and color variation of the substrate reading through. Where the brush overlapped, there are faint striations. Where the masonry is uneven, the whitewash is slightly thicker in the recesses and thinner on the high points. The overall effect is not the flat uniformity of latex paint — it is a surface that breathes and varies."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Traditional whitewash is hydrated lime (calcium hydroxide) mixed with water to a consistency slightly thinner than paint — approximately one part lime to four to six parts water. The mixture is brushed onto damp masonry in thin coats. Three to four coats, each allowed to dry completely between applications, builds an appropriate depth. The lime cures by carbonation — absorbing CO2 from the air and converting back to calcium carbonate."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Whitewash is not permanent in the sense that paint is permanent. It weathers gradually, wearing from the surface in exposed conditions. A whitewashed wall in a protected location holds for decades. In exposed conditions, surface chalking occurs over years and the finish slowly becomes thinner. Refreshing whitewash every five to ten years in exposed conditions is the traditional maintenance approach."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Whitewash is the historically correct masonry finish for New England buildings from the Colonial period through the 19th century. Barn interiors were whitewashed for sanitary purposes and light reflection. Foundation walls, rough stone outbuildings, and interior masonry were all whitewash territory. It is not a painted finish that tries to hide the masonry. It is a treatment that reveals it."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Hydrated lime (Type S mason's lime) is available from masonry suppliers and some building supply dealers. Mix fresh — do not let the mixed whitewash sit more than several hours before use. Do not use agricultural lime (calcium carbonate) or quicklime (calcium oxide). Type S hydrated lime is the correct material."
+      ]
+    }
+  ],
+  "standard": "Type S hydrated lime mixed with water to brushing consistency, applied in three to four thin coats to damp masonry, for whitewashing barn interiors, cellar walls, and rough exterior masonry on traditional New England buildings. Allow each coat to dry before applying the next. The finish is not film-forming and will weather gradually. This is the correct treatment for masonry that should read as masonry.",
+  "faqs": [
+    {
+      "question": "What is the difference between whitewash and limewash?",
+      "answer": "In common use the terms are often interchangeable, but strictly speaking, whitewash is lime and water in a thin, translucent mixture. Limewash is a more refined preparation — typically lime putty and water, sometimes with added pigment — that produces a slightly more durable, more even finish. Limewash is more often specified for interior plaster and finished masonry. Whitewash is the traditional term for the utility wash on rough masonry, barns, and cellar walls."
+    },
+    {
+      "question": "Can whitewash be applied over painted masonry?",
+      "answer": "Not successfully. Whitewash requires a porous, absorbent masonry substrate to bond. A painted surface prevents the lime from penetrating and bonding. Existing paint must be removed before whitewashing."
+    },
+    {
+      "question": "Will whitewash wash off in rain?",
+      "answer": "It weathers gradually, not immediately. A correctly applied whitewash in a sheltered location is surprisingly durable. In exposed conditions, surface chalking occurs over years and the finish slowly becomes thinner. Refreshing every five to ten years is the traditional maintenance approach."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/limewash.html",
+      "category": "Paints & Finishes",
+      "title": "Limewash"
+    },
+    {
+      "href": "/paints-finishes/milk-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Milk Paint"
+    },
+    {
+      "href": "/paints-finishes/pointing-mortar.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/oil-based-exterior-paint.html",
+    "title": "Oil-Based Exterior Paint"
+  },
+  "next": {
+    "href": "/paints-finishes/limewash.html",
+    "title": "Limewash"
+  },
+  "suppliers": []
+}

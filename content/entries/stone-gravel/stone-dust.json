@@ -1,0 +1,99 @@
+{
+  "number": 32,
+  "title": "Stone Dust",
+  "archiveTitle": "Stone Dust",
+  "navTitle": "Stone Dust",
+  "slug": "stone-dust",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2026-01-26",
+  "dateModified": "2026-01-26",
+  "subtitle": "The fine material that joins gravel and binds pavers, and why it is not crushed stone.",
+  "description": "Stone dust for paver joints and base work in New England — what it is, where it is correct, and where it should never be used.",
+  "docTitle": "Stone Dust — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/stone-dust.html",
+  "path": "stone-gravel/stone-dust.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-wall-gravel.jpg",
+  "photo": {
+    "src": "/images/stone-wall-gravel.jpg",
+    "alt": "Stone Dust — Old Canaan Building Materials",
+    "caption": "Stone dust joint fill, paver walkway — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Stone dust is the fine byproduct of stone crushing — smaller and more uniform than crusher run, finer than sand in some gradations. It has specific, narrow correct uses: paver joint fill and a thin leveling layer under flagstone. It is frequently misused as a base material, where it compacts poorly and retains water in ways that cause exactly the frost heave problems a base is supposed to prevent."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Stone dust is grey, fine, almost powdery when dry, and pasty when wet. It compacts to a smooth, even surface in thin layers but does not drain the way coarser crushed stone does. In paver joints, it locks pavers together tightly and resists weed growth better than coarse sand."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Stone dust, also called stone screenings, is the fine particulate residue from crushing operations, typically passing a 1/4\" or smaller screen. It is sold by the ton from quarries and stone yards, often as a low-cost byproduct. Correct uses: paver joint fill (swept into joints after laying), thin leveling course (1/2\" to 1\" maximum) under flagstone set on a compacted gravel base."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Stone dust retains moisture more than coarser aggregate and does not drain freely. Used as a structural base material — a common error — it compacts into an impermeable layer that holds water against the underside of pavers or stone, accelerating frost heave rather than preventing it."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Stone dust is correct only in thin layers and joint applications where its fine, compactable nature is the advantage. As a base material, crushed stone or crusher run is correct because it drains. Conflating the two — using stone dust as base — is one of the most common paving failures in New England."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From any stone yard or quarry, sold by the ton. Specify \"stone dust\" or \"stone screenings\" explicitly and clarify the intended use (joint fill versus leveling course) so the supplier provides the correct gradation."
+      ]
+    }
+  ],
+  "standard": "Stone dust for paver joint fill and thin (1/2 to 1 inch maximum) leveling courses under flagstone, never as a structural base material, for traditional New England paving work. Use crushed stone or crusher run for all base applications. This is a finishing material, not a foundation material.",
+  "faqs": [
+    {
+      "question": "Can stone dust be used as a base for a patio?",
+      "answer": "No. Stone dust compacts into a poorly draining layer that retains water and accelerates frost heave. Use compacted crushed stone or crusher run for the structural base, with stone dust only as a thin leveling course directly under the paving units if needed."
+    },
+    {
+      "question": "What is the difference between stone dust and sand for paver joints?",
+      "answer": "Stone dust compacts tighter and resists weed growth better than coarse sand. Polymeric sand, a third option, includes a binding additive for even greater joint stability. Stone dust is the traditional, lower-cost choice and performs well in most residential applications."
+    },
+    {
+      "question": "Why did my patio heave even though I used a thick stone dust base?",
+      "answer": "Stone dust does not drain. A thick stone dust base traps water that freezes and expands, heaving the surface above it. The fix is to excavate and replace with properly compacted, free-draining crushed stone."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/crushed-stone.html",
+      "category": "Stone & Gravel",
+      "title": "Crushed Stone"
+    },
+    {
+      "href": "/landscape/bluestone-terraces.html",
+      "category": "Landscape",
+      "title": "Bluestone Terraces"
+    },
+    {
+      "href": "/stone-gravel/pea-gravel.html",
+      "category": "Stone & Gravel",
+      "title": "Native River-Washed Pea Gravel"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/pointing-sand.html",
+    "title": "Pointing Sand"
+  },
+  "next": {
+    "href": "/wood-exteriors/redwood.html",
+    "title": "Redwood"
+  },
+  "suppliers": []
+}

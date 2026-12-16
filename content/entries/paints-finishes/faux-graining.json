@@ -1,0 +1,99 @@
+{
+  "number": 21,
+  "title": "Faux Graining and Marbleizing",
+  "archiveTitle": "Faux Graining and Marbleizing",
+  "navTitle": "Faux Graining and Marbleizing",
+  "slug": "faux-graining",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2026-04-06",
+  "dateModified": "2026-04-06",
+  "subtitle": "The decorative finish tradition of imitating better materials in paint.",
+  "description": "Faux graining and marbleizing for traditional New England interiors — the historic decorative painting tradition and where it remains correct.",
+  "docTitle": "Faux Graining and Marbleizing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/faux-graining.html",
+  "path": "paints-finishes/faux-graining.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Faux Graining and Marbleizing — Old Canaan Building Materials",
+    "caption": "Faux-grained door panel, Federal-period interior — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Faux graining — painting an inexpensive wood to resemble a finer one — and marbleizing — painting a surface to resemble marble — are decorative painting traditions with deep roots in New England interiors, particularly from the Federal through Victorian periods, when the appearance of expensive materials was achieved through skilled paint work rather than the materials themselves."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Skilled faux graining is remarkably convincing at a glance — a pine door grained to resemble mahogany or oak carries the color, figure, and even simulated highlights of the more expensive wood. Marbleizing similarly replicates the veining and depth of stone on a flat painted surface. The skill is in the brushwork and the layering of translucent glazes."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Traditional graining uses oil-based glazes over a painted base coat, manipulated with specialized tools — graining combs, feathers, sponges, and brushes — to create the figure of the target wood species while the glaze is still workable. Marbleizing layers translucent paint and glazes to build up veining and depth resembling specific marble types. Both are executed by specialist decorative painters; this is not a standard house-painting skill."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A correctly executed and varnished faux finish is durable and can last decades with appropriate care, similar to any quality painted surface. It requires periodic revarnishing to maintain the depth and protect the glazework beneath."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Faux graining and marbleizing are historically correct decorative techniques for Federal through Victorian period New England interiors, particularly on doors, mantels, and trim where the original specification called for an economical wood or material to be elevated through decorative paint. On a restoration project where evidence of original faux finish is found, replicating it is the correct approach."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Specialist decorative painters with documented faux finishing and historic graining experience — this is a narrow skill set, not standard painting contractor work. Seek references and examples of comparable historic work before commissioning."
+      ]
+    }
+  ],
+  "standard": "Skilled decorative faux graining or marbleizing, executed by a specialist with documented historic technique experience, for restoration of original decorative finishes on Federal through Victorian period New England interior woodwork. Varnish topcoat required, renewed on a maintenance cycle similar to other fine furniture finishes.",
+  "faqs": [
+    {
+      "question": "How do I know if my house originally had faux-grained woodwork?",
+      "answer": "Look for evidence under later paint layers — a small test patch in an inconspicuous area, or paint analysis by a conservator, can reveal original decorative finishes that were later painted over in a solid color."
+    },
+    {
+      "question": "Is faux graining the same as wood graining wallpaper or vinyl finishes?",
+      "answer": "No. Traditional faux graining is hand-executed decorative painting using oil glazes and specialized tools. Modern wood-look wallpapers and vinyl finishes are manufactured products and not part of the same craft tradition, though they aim for a similar visual effect."
+    },
+    {
+      "question": "Can faux graining be done on new woodwork, not just restoration?",
+      "answer": "Yes, on new traditional construction where the decorative tradition is being deliberately continued, a skilled decorative painter can execute graining or marbleizing on new millwork, following the same historic techniques."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/shellac.html",
+      "category": "Paints & Finishes",
+      "title": "Shellac"
+    },
+    {
+      "href": "/paints-finishes/venetian-plaster.html",
+      "category": "Paints & Finishes",
+      "title": "Venetian Plaster"
+    },
+    {
+      "href": "/interior/interior-window-trim.html",
+      "category": "Interior",
+      "title": "Interior Window Trim"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/wood-bleaching-oil.html",
+    "title": "Wood Bleaching Oil"
+  },
+  "next": {
+    "href": "/paints-finishes/sand-finish-stucco.html",
+    "title": "Sand-Finish Stucco"
+  },
+  "suppliers": []
+}

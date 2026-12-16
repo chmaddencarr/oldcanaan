@@ -1,0 +1,99 @@
+{
+  "number": 20,
+  "title": "Rubble Stone Foundation",
+  "archiveTitle": "Rubble Stone Foundation",
+  "navTitle": "Rubble Stone Foundation",
+  "slug": "rubble-stone-foundation",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2025-01-06",
+  "dateModified": "2025-01-06",
+  "subtitle": "The foundation beneath the house, and what it tells you.",
+  "description": "Rubble stone foundations in New England — what they are, how they behave, and how to maintain them without causing damage.",
+  "docTitle": "Rubble Stone Foundation — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/rubble-stone-foundation.html",
+  "path": "stone-gravel/rubble-stone-foundation.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-foundation.jpg",
+  "photo": {
+    "src": "/images/fieldstone-foundation.jpg",
+    "alt": "Rubble Stone Foundation — Old Canaan Building Materials",
+    "caption": "Rubble stone foundation, 18th-century Connecticut house."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Every old house in New England sits on a rubble stone foundation. The stones were pulled from the fields being cleared for the house site, stacked with lime mortar or dry, and expected to carry the building for as long as anyone could imagine. Many of them have done exactly that. Understanding what a rubble foundation is — and what it is not — is the beginning of maintaining one correctly."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The rubble foundation is irregular fieldstone stacked without a consistent course. No two are alike. The stones are whatever the site produced: granite, schist, gneiss, occasionally brownstone or sandstone in the Connecticut River valley. The mortar, where present, is lime — soft, sacrificial, repointed on a cycle measured in decades. The wall is thick: 18 to 24 inches is standard for a load-bearing foundation wall."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "A rubble stone foundation uses undressed or minimally dressed fieldstone set in lime mortar or dry-stacked, in walls 18 to 30 inches thick, to transfer the load of the building to the bearing soil below. New England rubble foundations typically extend below frost depth — 42 inches in Connecticut — and are set on a footing of large flat stones or poured directly on ledge where available. They are not waterproofed in the modern sense. They drain through their mass and through the lime mortar joints."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A rubble foundation breathes. Moisture migrates through it in both directions — in during wet weather, out as conditions dry. This is correct behavior, not a failure. Waterproofing the interior face of a rubble foundation with a modern membrane or coating traps moisture in the wall and accelerates deterioration of the mortar and, eventually, the stones. The foundation is designed to be damp. Manage the water at the exterior — grade, gutters, downspouts — and the interior dampness resolves."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The rubble foundation is the correct foundation for an old New England building because it is what the building was designed around. Its flexibility — the ability to absorb minor settlement and frost movement through lime mortar joints that crack and can be repointed — is a feature, not a bug. Replacing a rubble foundation with poured concrete changes the building's structural behavior in ways that can damage the structure above."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Rubble stone foundations are repaired, not replaced, in traditional building practice. Find a mason with specific lime mortar experience. Repoint deteriorated joints with a mortar softer than the stone — NHL 2 or NHL 3.5 natural hydraulic lime. Never use Portland cement mortar in a rubble foundation. Manage exterior water before doing any interior work."
+      ]
+    }
+  ],
+  "standard": "Rubble fieldstone foundation, lime mortar joints, repointed with natural hydraulic lime (NHL 2 or NHL 3.5) on a cycle determined by inspection. No Portland cement repointing. No interior waterproofing membranes. No parged coatings that seal the wall face. Manage water at the exterior. The foundation is designed to breathe and it performs correctly when it is allowed to.",
+  "faqs": [
+    {
+      "question": "Can I waterproof the inside of my rubble stone foundation?",
+      "answer": "Not with film-forming products. A rubberized or epoxy coating on the interior face of a rubble foundation traps moisture in the wall, which accelerates mortar deterioration and can cause spalling. The correct approach is to manage water at the exterior — grade away from the foundation, clean gutters, extend downspouts — and accept that a rubble foundation will be somewhat damp."
+    },
+    {
+      "question": "What mortar should I use to repoint a rubble stone foundation?",
+      "answer": "Natural hydraulic lime mortar — NHL 2 for soft stone, NHL 3.5 for harder stone. Never Portland cement. Portland is harder than the stone and the lime mortar it replaces, and it causes spalling at the stone faces. Natural hydraulic lime is softer than the stone, sacrificial, and correct."
+    },
+    {
+      "question": "My rubble foundation is bowing inward. What does that mean?",
+      "answer": "Inward bowing of a rubble foundation wall indicates lateral earth pressure exceeding the wall's resistance — typically from saturated soil or the loss of mortar cohesion over a large area. This is a structural issue requiring assessment by an engineer experienced with historic masonry. Do not attempt to push the wall back or tie it without professional guidance."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/fieldstone.html",
+      "category": "Stone & Gravel",
+      "title": "Fieldstone"
+    },
+    {
+      "href": "/stone-gravel/dry-stack-stone-wall.html",
+      "category": "Stone & Gravel",
+      "title": "Dry-Stack Stone Wall"
+    },
+    {
+      "href": "/paints-finishes/pointing-mortar-types.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar — Selecting the Right Type"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/granite-cobblestone.html",
+    "title": "Granite Cobblestone"
+  },
+  "next": {
+    "href": "/stone-gravel/ashlar-masonry.html",
+    "title": "Ashlar Masonry"
+  },
+  "suppliers": []
+}

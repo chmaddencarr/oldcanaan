@@ -1,0 +1,99 @@
+{
+  "number": 30,
+  "title": "Granite Fence Posts",
+  "archiveTitle": "Granite Fence Posts",
+  "navTitle": "Granite Fence Posts",
+  "slug": "granite-fence-posts",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2026-01-12",
+  "dateModified": "2026-01-12",
+  "subtitle": "The post that does not rot, does not rust, and does not move.",
+  "description": "Granite fence posts for New England properties — dimensions, setting, and where they belong relative to wood and iron alternatives.",
+  "docTitle": "Granite Fence Posts — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/granite-fence-posts.html",
+  "path": "stone-gravel/granite-fence-posts.html",
+  "imageUrl": "https://oldcanaan.com/images/front-door-granite.jpg",
+  "photo": {
+    "src": "/images/front-door-granite.jpg",
+    "alt": "Granite Fence Posts — Old Canaan Building Materials",
+    "caption": "Granite fence posts with wood rail — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A granite fence post combines the permanence of granite with the function of a fence post. It does not rot like wood, does not require the maintenance of iron, and once set, does not move. It is heavier and more expensive than the alternatives, and on the right property — where permanence is part of the message — it is the correct choice."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A granite fence post is a simple square or rectangular shaft, typically 6 to 8 inches square, with a sawn or split top, set vertically at the same intervals as a wood post-and-rail fence. The wood or iron rail threads through drilled holes or mounts to brackets set into the stone. The contrast of stone post against wood rail is one of the most permanent-feeling fence details in New England."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Granite fence posts are quarried and cut to order, typically 6\" to 8\" square, 4 to 6 feet in length with 18 to 24 inches set below grade. Holes for rail mounting are drilled at the quarry or fabricator to the specification provided. New England granite sources — New Hampshire and Maine quarries — supply this as a custom order item."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Granite posts do not move once set in a proper concrete or compacted base below frost depth. They require no maintenance. The rail material threaded through or mounted to them — wood or iron — requires its own maintenance cycle independent of the post."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Granite posts are correct at significant entries, agricultural property boundaries with permanent intent, and anywhere a wood or iron post would read as too modest for the property. They are not correct for a simple garden fence where the scale would overwhelm the setting."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From granite fabricators who can drill rail holes to specification. Provide rail material and dimension before ordering so holes are correctly sized and positioned. Lead time is several weeks for custom drilling."
+      ]
+    }
+  ],
+  "standard": "New England granite, 6 to 8 inch square posts, 4 to 6 feet in length, drilled for rail mounting to specification, set 18 to 24 inches below grade in concrete, for permanent fence boundaries on traditional New England properties. Reserve for significant entries and boundaries where scale and permanence are both part of the specification.",
+  "faqs": [
+    {
+      "question": "How are rails attached to granite fence posts?",
+      "answer": "Either through drilled holes that the rail passes through (for round wood rails) or via brackets and hardware mounted to pre-drilled anchor points in the stone face. Specify the rail system before ordering so the fabricator drills correctly."
+    },
+    {
+      "question": "Are granite fence posts more expensive than wood or iron?",
+      "answer": "Yes, substantially, due to the material cost and custom fabrication required. They are a premium specification reserved for entries and boundaries where the cost is justified by the scale and permanence of the property."
+    },
+    {
+      "question": "Can granite posts be used with an existing wood rail fence?",
+      "answer": "Yes, if the rail dimension and spacing are provided to the fabricator before drilling. Retrofitting granite posts into an existing wood fence run is more complex than specifying both together from the start."
+    }
+  ],
+  "related": [
+    {
+      "href": "/landscape/granite-post-and-chain.html",
+      "category": "Landscape",
+      "title": "Granite Post and Chain"
+    },
+    {
+      "href": "/wood-exteriors/wood-fencing.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Fencing"
+    },
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/slate-flagging.html",
+    "title": "Slate Flagging"
+  },
+  "next": {
+    "href": "/stone-gravel/pointing-sand.html",
+    "title": "Pointing Sand"
+  },
+  "suppliers": []
+}

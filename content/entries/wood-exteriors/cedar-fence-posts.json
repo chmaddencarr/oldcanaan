@@ -1,0 +1,99 @@
+{
+  "number": 12,
+  "title": "Cedar Fence Posts",
+  "archiveTitle": "Cedar Fence Posts",
+  "navTitle": "Cedar Fence Posts",
+  "slug": "cedar-fence-posts",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2024-05-13",
+  "dateModified": "2024-05-13",
+  "subtitle": "The post that goes in the ground, and what happens to it there.",
+  "description": "All-heart western red cedar fence posts for New England — why heartwood matters, correct setting depth, and why concrete is the wrong base.",
+  "docTitle": "Cedar Fence Posts — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/cedar-fence-posts.html",
+  "path": "wood-exteriors/cedar-fence-posts.html",
+  "imageUrl": "https://oldcanaan.com/images/weathered-cedar-fence.jpg",
+  "photo": {
+    "src": "/images/weathered-cedar-fence.jpg",
+    "alt": "Cedar Fence Posts — Old Canaan Building Materials",
+    "caption": "All-heart cedar fence posts, dry-set — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The fence post is the most abused element in exterior construction. It sits in the ground, where moisture is constant. It sits at grade, where freeze-thaw cycles are most severe. It carries the fence load. And it is almost always specified incorrectly, which is why most wood fences fail at the post long before the rails and pickets show any distress. The post is the specification. Get the post right and the fence stands for a generation."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Cedar fence posts are not the dressed lumber posts from a chain yard. They are round or square, from the heartwood of western red cedar or northern white cedar, with the red-brown to golden heartwood visible at the cross-section. The heartwood is the durable part. The sapwood — the pale outer ring — is not durable in ground contact and should be absent or minimal."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "The correct fence post for New England conditions is 4x4 or 4x6 stock in all-heart western red cedar, or a round post from northern white cedar, minimum 3.5 inches in diameter at the ground line. All-heart means the heartwood extends to the full face of the post with no sapwood. The standard post depth in New England is one-third the post height plus 6 inches, with a minimum depth of 24 inches."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "All-heart cedar in ground contact will last 20 to 30 years in New England conditions. The heartwood of western red cedar contains natural preservatives — thujaplicins — that inhibit rot and insect attack. Mixed heartwood and sapwood material will fail at the sapwood zones first, typically at or just above grade where moisture cycling is most severe."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Pressure-treated pine is the default post material and it works. But it arrives on site wet with chemical preservative, it shrinks and checks as it dries, and it requires disposal considerations at end of life. All-heart cedar arrives dry, is stable, and is the historically correct post material for traditional New England fence work."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Specify \"all-heart western red cedar 4x4 fence posts\" from a lumber yard that stocks cedar. Not all yards carry all-heart stock — call ahead. If all-heart is unavailable, round northern white cedar posts from a regional supplier are the alternative. Do not substitute standard cedar 4x4 dimensional lumber, which contains significant sapwood and will rot at grade."
+      ]
+    }
+  ],
+  "standard": "All-heart western red cedar, 4x4 minimum, for fence posts on traditional New England residential properties. Set minimum 24 inches below grade in compacted crusher run with positive drainage away from the post. No concrete collar at grade — concrete traps moisture at the most vulnerable point of the post. This is the post that does not rot on the maintenance cycle of the fence itself.",
+  "faqs": [
+    {
+      "question": "Should fence posts be set in concrete?",
+      "answer": "Not if the goal is post longevity. Concrete set around a wood post creates a moisture trap at grade — the most vulnerable point of the post. Water infiltrates between the concrete and the wood, cannot drain, and accelerates decay. Set cedar posts in compacted crushed stone, which drains freely and allows the post base to dry between rain events."
+    },
+    {
+      "question": "What is the correct post depth for a 6-foot fence in Connecticut?",
+      "answer": "A minimum of 24 inches, set in a compacted crushed stone base with positive drainage. The one-third-plus-six rule gives 30 inches for a 6-foot fence, which is a sound specification."
+    },
+    {
+      "question": "What is the difference between all-heart cedar and standard cedar lumber?",
+      "answer": "Standard cedar lumber from a lumber yard contains both heartwood and sapwood. The heartwood is the dense, red-brown core of the tree, which contains natural preservatives. The sapwood is the pale outer ring, which does not. In ground contact, sapwood rots quickly. All-heart cedar is graded to exclude sapwood from the faces. It is the correct specification for any cedar in ground contact."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/black-locust.html",
+      "category": "Wood Exteriors",
+      "title": "Black Locust"
+    },
+    {
+      "href": "/wood-exteriors/wood-fencing.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Fencing"
+    },
+    {
+      "href": "/stone-gravel/crushed-stone.html",
+      "category": "Stone & Gravel",
+      "title": "Crushed Stone"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/trim-boards.html",
+    "title": "Trim Boards"
+  },
+  "next": {
+    "href": "/wood-exteriors/hemlock.html",
+    "title": "Hemlock"
+  },
+  "suppliers": []
+}

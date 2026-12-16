@@ -1,0 +1,101 @@
+{
+  "number": 7,
+  "title": "Cast Iron",
+  "archiveTitle": "Cast Iron",
+  "navTitle": "Cast Iron",
+  "slug": "cast-iron",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2024-07-01",
+  "dateModified": "2024-07-01",
+  "subtitle": "The railings, grates, and hardware of traditional New England buildings.",
+  "description": "Cast iron for exterior railings, fence panels, and hardware on Federal through Victorian buildings in New England — correct applications and restoration guidance.",
+  "docTitle": "Cast Iron — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/cast-iron.html",
+  "path": "metal-details/cast-iron.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Cast iron is the material of traditional exterior railings, drain grates, cellar window guards, and hardware on New England buildings from the Federal period through the Victorian era. It is heavy, brittle, and does not bend — which is why it makes excellent compression members and poor tension members, why it is correct for posts and balusters and wrong for spans that carry bending load."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Dark grey to black, with a texture that ranges from smooth at machined surfaces to slightly porous at cast surfaces. It does not have the brightness of steel or the warmth of bronze. It is the color of a winter sky and the weight of something permanent. A cast iron railing does not flex when you push it. It is absolutely rigid and it communicates that rigidity in a way that hollow steel tube does not."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Cast iron is an iron-carbon alloy with a carbon content of 2 to 4 percent, making it hard and brittle compared to wrought iron and steel. It is formed by pouring molten metal into sand molds, which allows the production of complex shapes — the scrollwork, anthemion panels, and decorative balusters of Victorian-era ironwork. Architectural cast iron is available as reproduction from Robinson Iron in Alabama, which has been producing architectural cast iron for historic restoration projects for decades."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Cast iron does not corrode as rapidly as steel but it does rust. It requires paint — traditionally black or dark green — applied over a rust-inhibiting primer. Cast iron is brittle and will crack or fracture under impact loads that wrought iron or steel would simply bend under. Repairs require welding by a skilled metal fabricator familiar with cast iron's specific welding challenges."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Cast iron is correct for railings, newel posts, fence panels, and cellar grates on Federal, Greek Revival, Italianate, and Victorian buildings in New England where cast iron is historically documented. Hollow-section steel tube painted to resemble cast iron is not correct — the profile, the weight, and the casting surface are all wrong."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through architectural metalwork suppliers and foundries specializing in historic reproduction. Robinson Iron (Alexander City, Alabama) is the primary domestic source for reproduction architectural cast iron. For salvage original cast iron, architectural salvage dealers in New England occasionally have period railings and fence panels."
+      ]
+    }
+  ],
+  "standard": "Reproduction or salvage cast iron, factory prime and finish in black or dark green, for exterior railings, fence panels, and decorative hardware on Federal through Victorian period buildings in New England. No hollow steel tube substitutes. The weight and the casting character are the specification.",
+  "faqs": [
+    {
+      "question": "What is the difference between cast iron and wrought iron?",
+      "answer": "Cast iron is poured into molds and has a high carbon content, making it hard and brittle. Wrought iron is hammered and worked while hot and has a very low carbon content, making it tough and ductile. Historic wrought iron railings can be bent and repaired by a blacksmith. Cast iron railings cannot — they crack. Most \"wrought iron\" railings sold today are actually mild steel."
+    },
+    {
+      "question": "Can cast iron be welded for repairs?",
+      "answer": "Yes, but with difficulty. Cast iron requires preheat, specific electrodes (nickel-based), and controlled cooling to prevent cracking at the weld zone. For important restoration work, find a metalwork specialist with specific cast iron experience."
+    },
+    {
+      "question": "How should cast iron railings be painted?",
+      "answer": "Wire brush or sandblast to remove rust and loose paint. Prime with a rust-inhibiting primer. Finish with an oil-based enamel in black or dark green. Two finish coats over primer. Address any rust spots immediately before repainting."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/wrought-iron.html",
+      "category": "Metal Details",
+      "title": "Wrought Iron"
+    },
+    {
+      "href": "/metal-details/bronze-hardware.html",
+      "category": "Metal Details",
+      "title": "Bronze Hardware"
+    },
+    {
+      "href": "/metal-details/galvanized-steel.html",
+      "category": "Metal Details",
+      "title": "Galvanized Steel"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/bronze-hardware.html",
+    "title": "Bronze Hardware"
+  },
+  "next": {
+    "href": "/metal-details/galvanized-steel.html",
+    "title": "Galvanized Steel"
+  },
+  "suppliers": [
+    "Robinson Iron"
+  ]
+}

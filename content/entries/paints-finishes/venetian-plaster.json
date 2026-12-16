@@ -1,0 +1,101 @@
+{
+  "number": 15,
+  "title": "Venetian Plaster",
+  "archiveTitle": "Venetian Plaster",
+  "navTitle": "Venetian Plaster",
+  "slug": "venetian-plaster",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2025-07-14",
+  "dateModified": "2025-07-14",
+  "subtitle": "The lime-based interior finish that builds depth, not film.",
+  "description": "Venetian plaster — grassello and marmorino — for traditional New England interiors. What it is, what it produces, and where it belongs.",
+  "docTitle": "Venetian Plaster — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/venetian-plaster.html",
+  "path": "paints-finishes/venetian-plaster.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Venetian plaster is not a paint effect. It is a plaster technique — multiple thin coats of lime putty and marble dust, applied and burnished to a smooth, slightly reflective surface that has depth because it is built up from the wall rather than applied to it. In traditional New England interiors it belongs in formal rooms: entrance halls, parlors, dining rooms. In contemporary use it is frequently applied everywhere and often done incorrectly."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Venetian plaster has a depth that paint does not. Looking at it, you look into the surface rather than at a surface. The slight translucency of the lime layers creates a sense of thickness. The burnished surface has a low, even sheen — not glossy, not matte — that changes with the light. It reads as a substantial wall rather than a coated one."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Venetian plaster in the traditional sense is either grassello (pure lime putty, burnished) or marmorino (lime putty and marble dust, burnished). It is applied in two to three thin coats over a properly prepared plaster or drywall substrate, each coat partially dried before the next is applied, with the final coat burnished with a steel trowel to produce the characteristic sheen. Authentic products: Kalsomino from Keim, Marmorino from Oikos, or traditional lime putty and marble dust from specialty suppliers."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Venetian plaster is durable and low-maintenance. It does not peel — it is a plaster, not a coating. Minor damage can be repaired by a skilled plasterer. It breathes, which makes it correct for old buildings with inherent moisture movement. It is not appropriate in areas subject to direct water contact."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Venetian plaster is the historically correct finish for the formal interior plaster walls of Federal and Greek Revival period houses in New England. The smooth, lustrous plaster wall of the Federal entrance hall is this material. Contemporary reproductions in authentic products are appropriate for restoration and for new traditional work."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From specialty plastering contractors experienced in Venetian plaster techniques. The skill of the applicator matters more than the product. A poorly executed Venetian plaster application reads as a textured paint effect. A correctly executed one reads as what it is."
+      ]
+    }
+  ],
+  "standard": "Grassello or marmorino Venetian plaster, two to three coats over properly prepared substrate, burnished to smooth sheen, for formal interior walls in Federal and Greek Revival period buildings in New England. Applied by a skilled plaster contractor with documented Venetian plaster experience. This is a plaster technique, not a paint effect.",
+  "faqs": [
+    {
+      "question": "Is Venetian plaster the same as limewash?",
+      "answer": "No. Limewash is a thin wash of lime putty applied to a porous surface for a soft, varied, matte appearance. Venetian plaster is a multi-coat application of lime putty and marble dust built up and burnished to a smooth, slightly reflective surface. They are different materials producing different results."
+    },
+    {
+      "question": "Can Venetian plaster be applied over drywall?",
+      "answer": "Yes, with proper preparation. The drywall must be skim-coated to a smooth surface, primed with a tinted plaster primer, and the corners and transitions properly reinforced. The result over prepared drywall is nearly indistinguishable from the result over traditional plaster."
+    },
+    {
+      "question": "How do I repair a damaged area of Venetian plaster?",
+      "answer": "A skilled plasterer can patch damaged areas with matching material. The patch is virtually invisible if the existing plaster is in good condition and the new material is correctly color-matched. Patching requires the same material and technique as the original application."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/limewash.html",
+      "category": "Paints & Finishes",
+      "title": "Limewash"
+    },
+    {
+      "href": "/paints-finishes/whitewash.html",
+      "category": "Paints & Finishes",
+      "title": "Whitewash"
+    },
+    {
+      "href": "/interior/plaster-walls.html",
+      "category": "Interior",
+      "title": "Plaster Walls — Three-Coat System"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/shellac.html",
+    "title": "Shellac"
+  },
+  "next": {
+    "href": "/paints-finishes/paint-removal.html",
+    "title": "Paint Removal Methods"
+  },
+  "suppliers": [
+    "Keim"
+  ]
+}

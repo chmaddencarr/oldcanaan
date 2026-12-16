@@ -1,0 +1,101 @@
+{
+  "number": 6,
+  "title": "Bronze Hardware",
+  "archiveTitle": "Bronze Hardware",
+  "navTitle": "Bronze Hardware",
+  "slug": "bronze-hardware",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2024-06-24",
+  "dateModified": "2024-06-24",
+  "subtitle": "The door hardware that belongs on a traditional New England entry.",
+  "description": "Silicon bronze and architectural bronze exterior hardware for traditional New England houses — what it is, how it weathers, and why it is the correct choice.",
+  "docTitle": "Bronze Hardware — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/bronze-hardware.html",
+  "path": "metal-details/bronze-hardware.html",
+  "imageUrl": "https://oldcanaan.com/images/copper-gutters.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The hardware on the front door of a traditional New England house is one of the most handled and most scrutinized details on the building. It is touched every day. It is seen at close range. It is one of the few exterior details that people actually hold. Bronze gets this right. It has weight. It has warmth. It develops a patina over decades that looks like what it is — a material that has been used and touched and lived with."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Silicon bronze and architectural bronze are warm gold-brown when new, darkening to a deep chocolate-brown or near-black in heavy-use areas over years of handling. The transition from bright to dark is gradual and uneven — the high points of a knob or handle stay brighter where hands touch them, the recesses darken first. This variation is not a defect. It is the material recording its own use."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Architectural bronze hardware for exterior use is either silicon bronze (an alloy of copper and silicon, highly corrosion-resistant) or architectural bronze (copper with zinc and small amounts of lead). For exterior applications in a salt-air or coastal environment, silicon bronze is preferred. Hardware is available in several standard finishes: oil-rubbed bronze, natural bronze, or statuary bronze. For traditional New England work, natural or oil-rubbed bronze is correct."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Bronze exterior hardware requires essentially no maintenance if left to weather naturally. The patina that develops is protective and stable. If a specific finish is required to be maintained, it must be reapplied as it wears. For most traditional applications, natural weathering is the correct approach."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Polished brass tarnishes and requires maintenance to stay bright. Nickel is too cold for traditional buildings. Stainless steel reads as contemporary. Bronze is the historically correct hardware metal for traditional American residential buildings and it weathers as a traditional material should — with use, not against it."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From architectural hardware dealers and through kitchen and bath showrooms that carry traditional lines. Reputable manufacturers include Baldwin, Emtek, and Rocky Mountain Hardware (which produces solid silicon bronze castings). For restoration work, period hardware from architectural salvage dealers is often the best source."
+      ]
+    }
+  ],
+  "standard": "Silicon bronze or architectural bronze exterior hardware — lockset, deadbolt, door knocker, house numbers — for traditional New England residential entries. Natural weathering finish or oil-rubbed bronze. No polished brass. No nickel. No stainless steel. The hardware should be solid casting, not plated. Weight and patina are the point.",
+  "faqs": [
+    {
+      "question": "What is the difference between bronze and brass hardware?",
+      "answer": "Brass is an alloy of copper and zinc, with a bright yellow color when polished. Bronze is an alloy of copper with silicon or tin, with a darker, warmer brown tone. Brass requires polishing to maintain its appearance. Bronze weathers to a deep brown patina that is both durable and visually correct for traditional buildings."
+    },
+    {
+      "question": "Should exterior bronze hardware be sealed or lacquered?",
+      "answer": "No, for hardware that will weather naturally. Lacquer over bronze delays the patina development but eventually wears unevenly, leaving a patchy appearance that is worse than bare bronze. The simplest and most correct approach is to select hardware that is intended to weather and let it do so."
+    },
+    {
+      "question": "What bronze hardware is appropriate for a Federal-period New England house?",
+      "answer": "Simple, clean casting profiles — a round or oval knob, a straight-shank lockset, a simple ring knocker or urn knocker. The Federal period is characterized by restraint and fine detail. The hardware should feel substantial in the hand but read quietly from the street."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/wrought-iron.html",
+      "category": "Metal Details",
+      "title": "Wrought Iron"
+    },
+    {
+      "href": "/metal-details/cast-iron.html",
+      "category": "Metal Details",
+      "title": "Cast Iron"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/steel-windows.html",
+    "title": "Steel Windows"
+  },
+  "next": {
+    "href": "/metal-details/cast-iron.html",
+    "title": "Cast Iron"
+  },
+  "suppliers": [
+    "Rocky Mountain Hardware"
+  ]
+}

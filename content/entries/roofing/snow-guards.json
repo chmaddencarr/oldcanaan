@@ -1,0 +1,99 @@
+{
+  "number": 12,
+  "title": "Snow Guards and Snow Rails",
+  "archiveTitle": "Snow Guards and Snow Rails",
+  "navTitle": "Snow Guards and Snow Rails",
+  "slug": "snow-guards",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2026-05-18",
+  "dateModified": "2026-05-18",
+  "subtitle": "The detail that keeps a metal or slate roof from discharging its load all at once.",
+  "description": "Snow guards and snow rails for metal and slate roofs in New England — why a smooth steep roof needs them and how to specify them correctly.",
+  "docTitle": "Snow Guards and Snow Rails — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/snow-guards.html",
+  "path": "roofing/snow-guards.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-detail.jpg",
+  "photo": {
+    "src": "/images/slate-detail.jpg",
+    "alt": "Snow Guards and Snow Rails — Old Canaan Building Materials",
+    "caption": "Copper snow guards, standing seam roof — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A steep metal or slate roof sheds snow efficiently, which is exactly the problem. Without intervention, accumulated snow releases suddenly in large, heavy sheets directly off the eave, onto whatever is below — a walkway, a parked car, a person. Snow guards and rails manage this release, breaking the load into smaller, safer increments or holding it in place until it melts."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Individual snow guards are small, discreet elements — cast or formed pieces, often in a pattern across the lower roof slope, that interrupt the sliding snow layer without being visually prominent from the ground. Snow rails are a more continuous horizontal bar system, more visible but providing a more robust barrier for heavier snow loads."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "For standing seam metal roofs, snow guards are typically clamped to the seams without roof penetration, in a pattern determined by roof pitch, snow load, and panel spacing — usually two to three rows near the eave on a steep roof. For slate roofs, individual cast bronze or copper snow guards are set into the slate courses near the eave, fastened through pre-drilled holes with appropriate flashing."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Correctly specified and installed snow guards distribute the load of sliding snow across many small points rather than concentrating it at the eave edge, preventing the sudden, dangerous slide common on unprotected steep metal or slate roofs. Underspecified systems — too few guards, or guards rated for a lower load than the roof actually experiences — can fail or simply be overwhelmed in a heavy snow year."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Any steep metal or slate roof in New England over a walkway, entry, deck, or parking area needs snow management at the eave. This is a safety specification, not an optional decorative addition, and should be engineered to the specific roof pitch and regional snow load, not simply added as an afterthought with a generic product."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Snow retention manufacturers (S-5! for clamped metal roof systems, and specialty slate roofing suppliers for cast slate guards) provide load calculations based on roof pitch, panel or slate type, and regional snow load data. Work with the roofing contractor to specify pattern and quantity engineered to the specific roof, not a standard retrofit kit."
+      ]
+    }
+  ],
+  "standard": "Engineered snow guard or snow rail system, specified to the roof's pitch, material, and regional snow load — clamped (non-penetrating) systems for standing seam metal, cast bronze or copper guards set into slate courses near the eave — at all steep metal and slate roof sections over walkways, entries, and parking areas in New England. This is a safety specification, engineered per roof, not a generic retrofit.",
+  "faqs": [
+    {
+      "question": "Does every metal roof need snow guards?",
+      "answer": "Every steep metal or slate roof in a snow-load climate that discharges over a walkway, entry, deck, or parking area needs them. A roof draining only onto an open, unused area away from foot or vehicle traffic has a weaker case for them, though it remains good practice."
+    },
+    {
+      "question": "Can snow guards be added to an existing metal roof without removing it?",
+      "answer": "Yes, for standing seam roofs — clamp-style guards attach to the seams without penetrating the roof panels, making retrofit straightforward. For existing slate roofs, adding guards requires careful work to avoid damaging adjacent slates."
+    },
+    {
+      "question": "How many snow guards do I need?",
+      "answer": "This should be calculated, not guessed, based on roof pitch, panel or slate dimensions, and the regional ground snow load for your specific location. Manufacturers and experienced roofing contractors provide this calculation as part of a proper installation."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    },
+    {
+      "href": "/roofing/standing-seam-metal-roofing.html",
+      "category": "Roofing",
+      "title": "Standing Seam Metal Roofing"
+    },
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/rain-chains-splash-blocks.html",
+    "title": "Rain Chains and Splash Blocks"
+  },
+  "next": {
+    "href": "/roofing/copper-dormers.html",
+    "title": "Copper Dormers"
+  },
+  "suppliers": []
+}

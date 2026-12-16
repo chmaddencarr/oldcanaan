@@ -1,0 +1,99 @@
+{
+  "number": 14,
+  "title": "Timber Framing",
+  "archiveTitle": "Timber Framing",
+  "navTitle": "Timber Framing",
+  "slug": "timber-framing",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2024-05-27",
+  "dateModified": "2024-05-27",
+  "subtitle": "The exposed structural wood of traditional New England building.",
+  "description": "Timber framing for traditional New England residential and agricultural buildings — species, joinery, and the frame as finish material.",
+  "docTitle": "Timber Framing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/timber-framing.html",
+  "path": "wood-exteriors/timber-framing.html",
+  "imageUrl": "https://oldcanaan.com/images/board-batten.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The timber frame is the skeleton of early New England building, and in the best buildings it was also the finish. The hewn post in the corner of a Colonial keeping room, the mortised summer beam crossing overhead, the rafters visible from below — these are structural elements that were never hidden because there was no reason to hide them. The tradition of exposed timber framing is not a design style. It is a building tradition with specific materials, specific joinery, and specific character."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Hewn or sawn timber, typically 6x6 to 12x12 in cross-section, with the marks of the adze or broadaxe visible on hand-hewn members. The wood is dense and dry — decades of equilibrium moisture content. The color ranges from pale honey to deep amber to grey-silver depending on species, age, and exposure. Joints are mortise-and-tenon, secured with wooden pegs driven through draw-bored holes. The geometry is direct: posts carry beams, beams carry rafters."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Traditional New England timber framing used eastern white pine for lighter members and oak — red oak or white oak — for primary structural timber where strength and rot resistance were required. Hemlock was common for secondary framing. In contemporary timber frame construction, Douglas fir is widely used for its strength and clear-grain character, and white oak continues to be used for heavy timbers and exposed elements in traditional work. The joinery is traditional mortise-and-tenon with pegs, not metal plates."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Exposed timber checks — develops surface cracks along the grain — as it dries. This is normal and does not indicate structural failure. Deep checks are a sign of well-dried wood. The wood continues to move seasonally with humidity changes, which is why timber frame joinery is designed to accommodate movement. Properly designed and executed, a timber frame structure is among the most durable building systems available."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Timber framing is the historically correct structural system for traditional New England buildings and is appropriate for new construction in a traditional vernacular. The exposed structure is part of the interior finish, not a separate system. A timber frame building designed to hide its structure is a building that does not understand what it is."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Work with a timber frame company or craftsman experienced in traditional joinery. Specify the species: white oak for primary structural members and exposed finish timber where the grain character matters; Douglas fir where clear, straight-grain timber is the priority. Confirm that joinery is mortise-and-tenon with pegs, not metal plate connectors that will be concealed."
+      ]
+    }
+  ],
+  "standard": "White oak or Douglas fir timber frame, mortise-and-tenon joinery with draw-bored pegs, for traditional New England residential and agricultural construction where exposed structure is the design intent. Hewn finish on select members for historic character. No metal plate connectors in exposed locations. The frame is the finish.",
+  "faqs": [
+    {
+      "question": "What wood is used in traditional New England timber framing?",
+      "answer": "Eastern white pine, white oak, red oak, and hemlock were the primary species historically, with species selection based on what was locally abundant and the structural requirements of specific members. White oak was preferred for sill plates and members near the ground. In contemporary work, Douglas fir has become common for its dimensional stability and clear grain."
+    },
+    {
+      "question": "What are the checks in timber framing and are they a problem?",
+      "answer": "Checks are surface cracks that develop as timber dries from its green state to equilibrium with the surrounding air. They are normal, expected, and do not indicate structural failure. A large check may run deep into a timber but rarely affects the structural capacity. Historic timber frames show extensive checking throughout and remain sound."
+    },
+    {
+      "question": "Is timber framing appropriate for a new house in New England?",
+      "answer": "Yes. Timber framing is historically correct for New England residential construction and produces buildings with a spatial quality that stick-frame construction cannot replicate. It requires a timber frame specialist and costs more than conventional framing. The result is a building that will stand for centuries and that reads correctly in the New England vernacular."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/hemlock.html",
+      "category": "Wood Exteriors",
+      "title": "Hemlock"
+    },
+    {
+      "href": "/wood-exteriors/white-oak.html",
+      "category": "Wood Exteriors",
+      "title": "White Oak"
+    },
+    {
+      "href": "/wood-exteriors/black-locust.html",
+      "category": "Wood Exteriors",
+      "title": "Black Locust"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/hemlock.html",
+    "title": "Hemlock"
+  },
+  "next": {
+    "href": "/wood-exteriors/wood-fencing.html",
+    "title": "Wood Fencing"
+  },
+  "suppliers": []
+}

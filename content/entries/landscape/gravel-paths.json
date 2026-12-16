@@ -1,0 +1,99 @@
+{
+  "number": 2,
+  "title": "Gravel Paths",
+  "archiveTitle": "Gravel Paths",
+  "navTitle": "Gravel Paths",
+  "slug": "gravel-paths",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2024-09-30",
+  "dateModified": "2024-09-30",
+  "subtitle": "The grade, the edge, the depth — and why most gravel paths fail at one of the three.",
+  "description": "Gravel paths for traditional New England gardens — correct base, edging, and gravel selection for paths that hold their grade.",
+  "docTitle": "Gravel Paths — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/gravel-paths.html",
+  "path": "landscape/gravel-paths.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-wall-gravel.jpg",
+  "photo": {
+    "src": "/images/stone-wall-gravel.jpg",
+    "alt": "Gravel Paths — Old Canaan Building Materials",
+    "caption": "Native pea gravel garden path, steel edging — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A gravel path is simple. Gravel, contained, at grade. The failures are predictable and almost always the same: wrong gravel grade, no edging, insufficient depth. The result is a path that migrates at the edges, grows weeds through the middle, and turns to mud in wet weather. The correct path does none of these things."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A correct gravel path is firm underfoot — not loose, not muddy, not weedy. The surface is even, slightly compacted, with a gentle crown or cross-slope to shed water. The edges are defined — a steel edging set flush with the surface, or a stone or brick edging set slightly proud. The gravel itself reads as a material choice, not as a default."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Gravel paths in a New England context are typically one of three materials: native pea gravel (river-washed, 3/8\" grade, warm grey to buff), crushed granite or trap rock (angular, grey to blue-grey, 3/8\" to 1/2\"), or Vermont marble chips (white, angular, 3/8\", formal garden settings). The base is compacted crusher run, minimum 4 inches. The surface gravel is 2 to 3 inches deep over the base. Edging is 3/16\" steel, set flush with the finished surface, or stone or brick edging for formal garden settings."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A correctly built gravel path drains freely, compacts slightly with use, and does not shift significantly within its edging. Weeds germinate in the gravel surface but are easily pulled when young. A landscape fabric layer under the gravel — sometimes specified to suppress weeds — creates a different problem: it prevents the gravel from compacting into the base, resulting in a path that shifts underfoot. Skip the fabric."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Gravel is the historically correct path material for kitchen gardens, cutting gardens, and informal garden paths at traditional New England properties. It is permeable, durable, and visually appropriate in a way that concrete and asphalt are not. The choice of gravel type establishes the register of the garden: pea gravel for informal, marble chips for formal, crushed stone for utilitarian."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From stone yards. Order base material (crusher run) and surface material separately. Calculate base at 1.25 tons per 100 square feet at 4-inch depth, surface material at 0.75 tons per 100 square feet at 2-inch depth. Steel edging from a landscape supplier. Install base first, compact, then install edging, then apply surface gravel and rake level."
+      ]
+    }
+  ],
+  "standard": "Four-inch compacted crusher run base, 2-inch surface dressing of specified gravel, 3/16\" steel edging flush with finished surface. No landscape fabric. Surface material appropriate to setting: pea gravel for informal and kitchen garden paths, Vermont marble chips for formal garden paths, crushed granite for utilitarian service paths. This is a path that holds its grade and its edges.",
+  "faqs": [
+    {
+      "question": "What gravel is best for a garden path in Connecticut?",
+      "answer": "For an informal kitchen or cutting garden path: native river-washed pea gravel, 3/8\" grade. For a formal walled garden: Vermont marble chips, 3/8\" grade. For a service or utility path: crushed trap rock or granite, 3/8\" grade. The choice is appropriate to the register of the garden."
+    },
+    {
+      "question": "How do I keep weeds out of a gravel path?",
+      "answer": "Depth and maintenance. A 2-inch layer of gravel over a compacted base gives weeds less to root in than a thin scattering over soil. Pull weeds when small. Do not use landscape fabric — it prevents the gravel from compacting and creates a path that shifts underfoot."
+    },
+    {
+      "question": "How do I edge a gravel path?",
+      "answer": "Steel edging — 3/16\" thick, 4\" deep — is the most durable and least visible option. It holds the gravel edge indefinitely. Stone edging, set slightly proud of the gravel surface, is correct for formal garden settings. Brick edging set on edge (soldier course) is appropriate for kitchen garden settings."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/pea-gravel.html",
+      "category": "Stone & Gravel",
+      "title": "Native River-Washed Pea Gravel"
+    },
+    {
+      "href": "/stone-gravel/marble-chips.html",
+      "category": "Stone & Gravel",
+      "title": "Marble Chips"
+    },
+    {
+      "href": "/landscape/garden-edging.html",
+      "category": "Landscape",
+      "title": "Garden Edging"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/brick-mortar-joints.html",
+    "title": "Brick Mortar Joints"
+  },
+  "next": {
+    "href": "/landscape/bluestone-terraces.html",
+    "title": "Bluestone Terraces"
+  },
+  "suppliers": []
+}

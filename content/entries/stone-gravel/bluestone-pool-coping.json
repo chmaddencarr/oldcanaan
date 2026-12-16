@@ -1,0 +1,99 @@
+{
+  "number": 15,
+  "title": "Bluestone Pool Coping",
+  "archiveTitle": "Bluestone Pool Coping",
+  "navTitle": "Bluestone Pool Coping",
+  "slug": "bluestone-pool-coping",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2024-03-04",
+  "dateModified": "2024-03-04",
+  "subtitle": "The same stone, a different specification.",
+  "description": "Pennsylvania bluestone pool coping — thermal finish, correct dimensions, domestic origin. The specification for traditional New England pool work.",
+  "docTitle": "Bluestone Pool Coping — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/bluestone-pool-coping.html",
+  "path": "stone-gravel/bluestone-pool-coping.html",
+  "imageUrl": "https://oldcanaan.com/images/bluestone-walkway.jpg",
+  "photo": {
+    "src": "/images/bluestone-walkway.jpg",
+    "alt": "Bluestone Pool Coping — Old Canaan Building Materials",
+    "caption": "Thermal finish bluestone pool coping — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Bluestone is the paving stone of traditional New England terraces and walks. At the pool's edge, it serves the same visual purpose but a completely different structural one. The coping stone sits at water's edge, cantilevers over the pool shell, gets wet constantly, and must drain back toward the deck rather than into the pool. The specification is not the same as the patio."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The same blue-grey to warm grey color as general bluestone, but at the pool edge it reads differently because of what surrounds it. Against water, against the reflection of sky, bluestone coping has a gravity and restraint that no other material matches in a traditional New England setting. It does not compete with the water. It frames it."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Pennsylvania or New York bluestone in a thermal finish, cut to coping dimensions: typically 12 to 14 inches wide, 2 inches thick, with a bullnose or square-eased front edge and a back edge cut square. Thermal finish — the flame-textured surface — is specified at the pool for slip resistance. Natural cleft is too irregular for reliable drainage slope and too variable in thickness for the tight tolerances coping installation requires."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Bluestone coping in a pool application is exposed to constant moisture, pool chemistry, and freeze-thaw cycling. The stone itself handles this well — bluestone is dense and low-absorption. The mortar bed and the expansion joints are where failures occur. Coping must be set with appropriate expansion joints at maximum 8-foot intervals. The mortar must be a flexible, polymer-modified mix appropriate for wet conditions. Failures in bluestone coping are almost always installation failures, not stone failures."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Concrete coping reads as a utilitarian material at the edge of a body of water that deserves better. Brick is correct in some contexts but reads small at the pool scale. In New England, at a traditional property, bluestone coping is the correct answer. It is what the stone does best: lie flat, hold its color, and let the water be the thing you look at."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Order from a stone yard as \"thermal finish bluestone coping,\" specifying width (12\" is standard), thickness (2\"), and edge profile (bullnose is most common). Confirm the stone is Pennsylvania or New York bluestone, not imported blue limestone from Belgium or China, which is a different material with different behavior in frost."
+      ]
+    }
+  ],
+  "standard": "Pennsylvania or New York bluestone, thermal finish, 12 inches wide by 2 inches thick, bullnose front edge, for pool coping in traditional New England residential work. Polymer-modified mortar bed. Expansion joints at maximum 8-foot intervals. Confirm domestic origin before ordering. The thermal finish is non-negotiable for safety at the water's edge.",
+  "faqs": [
+    {
+      "question": "What is the difference between thermal and natural cleft bluestone?",
+      "answer": "Natural cleft bluestone has a surface that split naturally along the stone's bedding planes — slightly rough, irregular, and variable in texture. Thermal finish bluestone has been flamed with a torch after cutting, producing a consistent, slightly rough texture that is more slip-resistant and more dimensionally uniform. For pool coping, thermal finish is correct. For patio paving, either is appropriate."
+    },
+    {
+      "question": "Can I use the same bluestone for my patio and my pool coping?",
+      "answer": "The same stone species, yes. The same specification, no. Pool coping requires thermal finish for slip resistance, precise thickness for cantilevering, and a specific edge profile. Patio bluestone can be natural cleft and in irregular or ashlar patterns. Order them separately and specify each correctly."
+    },
+    {
+      "question": "What causes bluestone pool coping to crack?",
+      "answer": "Almost always missing or inadequate expansion joints, or rigid mortar that does not accommodate seasonal movement. Bluestone coping expands and contracts with temperature. Without expansion joints at regular intervals, that movement cracks the stone or pops it off the bond beam. Specify flexible, polymer-modified mortar and expansion joints at maximum 8 feet."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/bluestone.html",
+      "category": "Stone & Gravel",
+      "title": "Bluestone"
+    },
+    {
+      "href": "/landscape/bluestone-terraces.html",
+      "category": "Landscape",
+      "title": "Bluestone Terraces"
+    },
+    {
+      "href": "/stone-gravel/granite-steps.html",
+      "category": "Stone & Gravel",
+      "title": "Granite Steps"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/mica-schist.html",
+    "title": "Mica Schist"
+  },
+  "next": {
+    "href": "/stone-gravel/crushed-oyster-shell.html",
+    "title": "Crushed Oyster Shell"
+  },
+  "suppliers": []
+}

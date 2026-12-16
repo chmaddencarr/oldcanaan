@@ -1,0 +1,99 @@
+{
+  "number": 17,
+  "title": "Porch Decking",
+  "archiveTitle": "Porch Decking",
+  "navTitle": "Porch Decking",
+  "slug": "porch-decking",
+  "category": "wood-exteriors",
+  "categoryLabel": "Wood Exteriors",
+  "publishDate": "2025-03-17",
+  "dateModified": "2025-03-17",
+  "subtitle": "The horizontal surface underfoot, and why the species matters more than the finish.",
+  "description": "Porch decking for traditional New England houses — white oak, Douglas fir, and the correct installation method for a deck that does not cup or rot.",
+  "docTitle": "Porch Decking — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/wood-exteriors/porch-decking.html",
+  "path": "wood-exteriors/porch-decking.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "The porch deck is one of the most failure-prone exterior surfaces on a New England house. It is exposed to rain from above, trapped moisture from below when ventilation is inadequate, and the full cycle of New England seasons. Most porch decks fail not because the wood is wrong but because the installation method traps moisture, the species chosen rots without adequate protection, or the paint system is applied to wet wood and never properly adheres."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A correctly installed porch deck reads as a flat, painted or oiled horizontal surface with narrow gaps between boards — 1/8\" to 3/16\" for drainage — and a slight slope to the exterior for water shedding. The boards run parallel to the house on most traditional New England porches. The color is typically the body color of the house or a darker porch grey."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "The correct species for painted porch decking in New England is clear Douglas fir or clear vertical-grain white oak. Both are dense enough to resist surface abrasion and stable enough to minimize cupping and checking. Southern yellow pine is an acceptable alternative for its hardness and availability. Pressure-treated pine is correct for the structural framing below the deck but not for the finished decking surface where it will be painted."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Porch decking fails when moisture is trapped in the assembly. Boards that are face-nailed and painted on the top surface only trap moisture on the underside and cup. Back-priming — sealing all faces of each board before installation — is the single most important step in porch deck longevity. Install with a 1/8\" gap for drainage and ensure the substructure has adequate cross-ventilation."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A painted wood porch deck is correct on a traditional New England house. Composite decking materials are not appropriate on a historic building and read as wrong in context. The porch is a transition between inside and outside and it should use the same material vocabulary as the rest of the building."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Clear Douglas fir porch decking is available from lumber yards as a stock item. Vertical-grain white oak is a specialty order from hardwood dealers. Specify the species, grade (clear), and thickness (1-1/8\" for standard 16\" joist spacing). Back-prime all boards before installation."
+      ]
+    }
+  ],
+  "standard": "Clear Douglas fir or vertical-grain white oak, 1-1/8\" thickness, back-primed on all faces, 1/8\" gap between boards, slight slope to exterior, for porch decking on traditional New England residential buildings. Oil-based primer and two oil-based finish coats. Adequate substructure ventilation. This is the deck that does not cup in the second summer.",
+  "faqs": [
+    {
+      "question": "What is the best wood for a painted porch deck in New England?",
+      "answer": "Clear Douglas fir for availability and cost-effectiveness. Vertical-grain white oak for maximum hardness and durability. Both back-primed before installation. Both painted with an oil-based porch and floor enamel. Southern yellow pine is an acceptable third choice."
+    },
+    {
+      "question": "Why does my porch deck cup?",
+      "answer": "Almost always moisture imbalance — the top surface is painted and relatively sealed, the bottom surface is not primed and absorbs moisture freely. The unprimed bottom swells, the painted top does not, and the board cups. Back-prime all faces before installation to equalize moisture exchange across the board."
+    },
+    {
+      "question": "How do I slope a porch deck for drainage?",
+      "answer": "The substructure — the sleepers or joists — should be installed with a fall of 1/8\" per foot toward the exterior edge of the porch. This is done at the framing stage, not by shimming the decking boards. A correctly sloped substructure produces a decking surface that appears flat but drains completely after rain."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/white-oak.html",
+      "category": "Wood Exteriors",
+      "title": "White Oak"
+    },
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    }
+  ],
+  "previous": {
+    "href": "/wood-exteriors/wood-window-sash.html",
+    "title": "Wood Window Sash"
+  },
+  "next": {
+    "href": "/wood-exteriors/knee-braces.html",
+    "title": "Knee Braces and Decorative Brackets"
+  },
+  "suppliers": []
+}

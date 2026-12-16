@@ -1,0 +1,99 @@
+{
+  "number": 7,
+  "title": "Exterior Wood Stain",
+  "archiveTitle": "Exterior Wood Stain",
+  "navTitle": "Exterior Wood Stain",
+  "slug": "exterior-wood-stain",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2024-08-26",
+  "dateModified": "2024-08-26",
+  "subtitle": "What goes on cedar and how to choose correctly.",
+  "description": "Semi-transparent oil-based stain for cedar shingle siding — why to stain instead of paint, correct products, and the New England color palette.",
+  "docTitle": "Exterior Wood Stain — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/exterior-wood-stain.html",
+  "path": "paints-finishes/exterior-wood-stain.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "/images/linseed-elevation.jpg",
+    "alt": "Exterior Wood Stain — Old Canaan Building Materials",
+    "caption": "Semi-transparent oil stain on cedar shingle siding — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The decision between paint and stain on exterior wood is not primarily an aesthetic decision. It is a material decision. Cedar shingle siding should not be painted. It should be stained or left to weather. Clapboard should not be stained. It should be painted. The reasons are rooted in how each material is made, how it moves, and what it is designed to receive."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A semi-transparent oil-based stain on cedar shingle siding produces a surface that reads as wood — the grain and the texture are visible, the color is applied as a tone rather than a coating. The shingles remain individually visible as shingles. Neither a semi-transparent nor a solid-color stain looks like painted siding. Neither is trying to."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Exterior wood stains range from water-thin clear penetrating oils through semi-transparent (light pigment, grain fully visible) to semi-solid (moderate pigment, grain partially visible) to solid (full pigment, grain obscured). For cedar shingle siding, semi-transparent or semi-solid oil-based stain is the correct specification. The middle grades — semi-transparent and semi-solid — are the correct range."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Semi-transparent oil-based stain on cedar shingles penetrates the wood rather than forming a film. It cannot peel. When it fails, it fails by wearing away — fading and losing water repellency — rather than by lifting and peeling the way paint does. Recoating is simpler because there is no failing film to remove."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Paint on cedar shingles traps moisture in the shingle because the paint film is relatively impermeable. Cedar shingles move significantly with moisture content changes, and paint applied over them eventually cracks and peels at the joints between shingles. Stain, which penetrates rather than films, accommodates this movement."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From paint dealers. Specify: oil-based, semi-transparent or semi-solid, for cedar shingle siding. Leading products include Cabot Australian Timber Oil and similar penetrating oil-based stains. Color selection should be guided by the weathered cedar palette — grey-green, silver-grey, or driftwood tones are historically correct for coastal and vernacular New England."
+      ]
+    }
+  ],
+  "standard": "Semi-transparent or semi-solid oil-based penetrating stain for cedar shingle siding on traditional New England residential buildings. Apply to shingles before installation for full coverage including hidden faces. Recoat every 3 to 7 years depending on exposure. Do not use latex paint or solid latex stain on cedar shingles. The stain wears. It does not peel.",
+  "faqs": [
+    {
+      "question": "Should I paint or stain cedar shingle siding?",
+      "answer": "Stain. Paint on cedar shingles eventually peels because cedar moves with moisture and cracks the paint film. A penetrating oil-based stain accommodates this movement, wears without peeling, and is simpler to recoat. If a solid color is required, a solid-color penetrating stain is preferable to paint."
+    },
+    {
+      "question": "What color stain is correct for a New England cedar-shingled house?",
+      "answer": "The traditionally correct color range for New England cedar shingle siding is the range of weathered grey — from silver-grey to grey-green to driftwood — which approximates the natural weathering color of unfinished cedar. Warm brown and red-brown stains read as West Coast, not New England."
+    },
+    {
+      "question": "How do I prepare cedar shingles before staining?",
+      "answer": "If staining new shingles, apply stain before installation — pre-staining covers all faces including the hidden portions impossible to reach after installation. For existing weathered shingles, clean the surface with a deck cleaner or dilute oxalic acid solution to remove grey surface oxidation, allow to dry completely, then apply stain."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/eastern-white-cedar.html",
+      "category": "Wood Exteriors",
+      "title": "Eastern White Cedar"
+    },
+    {
+      "href": "/wood-exteriors/cedar-shingle-stain.html",
+      "category": "Paints & Finishes",
+      "title": "Cedar Shingle Stain"
+    },
+    {
+      "href": "/wood-exteriors/wood-shingle-siding.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Shingle Siding"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/limewash.html",
+    "title": "Limewash"
+  },
+  "next": {
+    "href": "/paints-finishes/traditional-color-palettes.html",
+    "title": "Traditional Color Palettes"
+  },
+  "suppliers": []
+}

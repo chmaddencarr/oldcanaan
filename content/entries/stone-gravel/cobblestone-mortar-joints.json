@@ -1,0 +1,99 @@
+{
+  "number": 27,
+  "title": "Cobblestone Mortar Joints",
+  "archiveTitle": "Cobblestone Mortar Joints",
+  "navTitle": "Cobblestone Mortar Joints",
+  "slug": "cobblestone-mortar-joints",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2025-02-24",
+  "dateModified": "2025-02-24",
+  "subtitle": "The joint between the stones, and why it fails before the stones do.",
+  "description": "Mortar joints for mortared cobblestone and Belgian block paving in New England — correct specification and why the joint is always the maintenance item.",
+  "docTitle": "Cobblestone Mortar Joints — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/cobblestone-mortar-joints.html",
+  "path": "stone-gravel/cobblestone-mortar-joints.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-steps.jpg",
+  "photo": {
+    "src": "/images/stone-steps.jpg",
+    "alt": "Cobblestone Mortar Joints — Old Canaan Building Materials",
+    "caption": "Belgian block with sand-set joints — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Mortared cobblestone and Belgian block paving fails at the mortar joint. The stones themselves are essentially indestructible. The mortar between them is not. In a New England freeze-thaw environment, water in a mortar joint freezes and expands and eventually pops the mortar out. Correctly specified mortar, with the right flexibility and the right drainage, stays in place. Incorrectly specified mortar — too hard, too inflexible, or over a base that doesn't drain — fails in the first hard winter."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The joint in a mortared cobblestone or Belgian block installation is narrow — 3/8\" to 1/2\" — and flush or slightly below the top of the stone. It does not dominate the surface. The stone reads as the surface; the joint reads as the line between stones. A joint that is cracked or missing reads as a maintenance failure, not as the character of the material."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Mortar for cobblestone and Belgian block in a New England climate should be a Type S polymer-modified mortar — strong enough to resist traffic loads, flexible enough to accommodate slight seasonal movement, and set over a base that drains freely. The base is the critical element: 6 inches of compacted crushed stone, well-graded and free-draining, prevents water accumulation under the paving that would freeze and heave the stones."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Polymer-modified Type S mortar in a cobblestone or Belgian block application with a well-drained base performs well in New England conditions. The polymer additive provides enough flexibility to survive freeze-thaw movement without cracking. Without drainage, no mortar specification will survive. The water has to go somewhere."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The alternative to mortared joints — sand or stone dust joints — is correct for some applications but migrates with traffic over time. Mortared joints are the appropriate specification for driveway courts, entry aprons, and any installation where stability and appearance must be maintained over decades without periodic resetting."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Polymer-modified Type S mortar is available from masonry suppliers. Specify the polymer additive explicitly — standard Type S without polymer modification is too brittle for paving joint applications in a freeze-thaw climate. The base specification — 6 inches compacted crushed stone — is non-negotiable."
+      ]
+    }
+  ],
+  "standard": "Polymer-modified Type S mortar, 3/8\" to 1/2\" joint width, flush or slightly below stone surface, over 6-inch compacted crushed stone base, for mortared cobblestone and Belgian block paving in New England. The base drainage is the specification that determines whether the mortar survives. Without it, no mortar works.",
+  "faqs": [
+    {
+      "question": "Why do cobblestone mortar joints crack?",
+      "answer": "Almost always insufficient base drainage. Water accumulates under the paving, freezes, expands, and pops the mortar out. The second cause is mortar that is too rigid — standard Portland cement mortar without polymer modification cracks under the slight movement all paving undergoes seasonally."
+    },
+    {
+      "question": "Can I use polymeric sand instead of mortar for Belgian block joints?",
+      "answer": "Yes, for installations where some joint movement is acceptable. Polymeric sand is easier to install and allows minor settling without cracking. Mortar is appropriate where a completely stable, maintenance-free joint is required."
+    },
+    {
+      "question": "How do I repair cracked cobblestone mortar joints?",
+      "answer": "Rake out the failed mortar to a minimum 3/4-inch depth. Clean the joint faces. Apply polymer-modified mortar in thin lifts. Tool to match the original profile. If joints are failing broadly across a large area, the base drainage is the problem and repointing alone will not solve it."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/belgian-block.html",
+      "category": "Stone & Gravel",
+      "title": "Belgian Block"
+    },
+    {
+      "href": "/stone-gravel/granite-cobblestone.html",
+      "category": "Stone & Gravel",
+      "title": "Granite Cobblestone"
+    },
+    {
+      "href": "/paints-finishes/pointing-mortar-types.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar — Selecting the Right Type"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/brownstone-restoration.html",
+    "title": "Brownstone Restoration Compound"
+  },
+  "next": {
+    "href": "/wood-exteriors/wood-window-sash.html",
+    "title": "Wood Window Sash"
+  },
+  "suppliers": []
+}

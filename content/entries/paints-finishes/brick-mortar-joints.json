@@ -1,0 +1,99 @@
+{
+  "number": 11,
+  "title": "Brick Mortar Joints",
+  "archiveTitle": "Brick Mortar Joints",
+  "navTitle": "Brick Mortar Joints",
+  "slug": "brick-mortar-joints",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2024-09-23",
+  "dateModified": "2024-09-23",
+  "subtitle": "The joint profile is a design decision and a waterproofing decision simultaneously.",
+  "description": "Brick mortar joint profiles for New England buildings — rodded, struck, flush, and why raked joints are always wrong for exterior masonry.",
+  "docTitle": "Brick Mortar Joints — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/brick-mortar-joints.html",
+  "path": "paints-finishes/brick-mortar-joints.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-foundation.jpg",
+  "photo": {
+    "src": "/images/fieldstone-foundation.jpg",
+    "alt": "Brick Mortar Joints — Old Canaan Building Materials",
+    "caption": "Rodded mortar joint, traditional brick — New England."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The mortar joint in a brick wall is usually the last thing anyone specifies carefully and the first thing that fails. The profile of the joint — flush, struck, rodded, raked — determines how water sheds from the wall face. The color of the mortar determines how the wall reads from the street. The width of the joint determines the scale of the coursing. These are not incidental details. They are the face of the wall."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A rodded joint — concave, formed by drawing a rounded tool across the fresh mortar — reads as traditional and is the most common joint on American brick construction from the 19th century onward. It sheds water reasonably well and compresses the mortar surface for better weather resistance. A raked joint — mortar raked back from the face — is a contemporary choice that looks dramatic and is wrong for any exterior application: it collects water, accelerates freeze-thaw damage, and reads as designed rather than built."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Joint profiles are formed by the mason after the mortar has begun to set but before it has hardened fully — a window of one to three hours depending on temperature and mortar mix. Width is determined by the brick dimension and the coursing: standard American brick with a 3/8\" joint courses at 2-5/8\" per course (2-1/4\" brick plus 3/8\" joint). The 3/8\" joint is the standard."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "The joint profile affects water management at the wall face. A concave or rodded joint sheds water most effectively. A struck joint also sheds water. A raked joint traps water on the ledge created by raking. In a New England frost environment, trapped water in a raked joint freezes, expands, and eventually damages both the joint and the face of the brick adjacent to it."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "The joint profile, the mortar color, and the joint width together define the visual character of a brick wall as much as the brick itself does. A historically correct brick in an incorrect joint reads wrong. On a traditional building, the mortar joint should be specified as carefully as any other finish material."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Specify joint profile, mortar color, and joint width explicitly in the masonry specification. Mortar can be tinted to match existing or to achieve a desired color relationship with the brick. A light mortar with dark brick reads as a grid. A mortar that closely matches the brick reads as a monolithic wall."
+      ]
+    }
+  ],
+  "standard": "Rodded (concave) joint, 3/8\" width, mortar color specified to complement brick color, for new brick masonry on traditional New England buildings. No raked joints on exterior masonry. Match joint profile of existing work in additions and repairs. The joint is part of the wall's visual character and its water management. Specify it.",
+  "faqs": [
+    {
+      "question": "What is the most common mortar joint profile on historic New England brick buildings?",
+      "answer": "The rodded or tooled concave joint is the most common on American brick construction from the mid-19th century onward. Earlier work — Federal period and before — more commonly used a flush joint or a struck joint. Research the existing joint profile carefully before specifying."
+    },
+    {
+      "question": "What color should mortar be on a brick building?",
+      "answer": "It depends on the effect desired and the period of the building. A light grey or buff mortar on a red brick wall emphasizes the coursing grid. A mortar that closely matches the brick color creates a monolithic reading. For restoration, match the existing mortar color as closely as possible."
+    },
+    {
+      "question": "Why should I avoid raked mortar joints on exterior brick?",
+      "answer": "A raked joint creates a horizontal ledge that collects water. In New England frost conditions, that water freezes, expands, and damages the brick face and the joint itself. It is also historically incorrect for any traditional building period."
+    }
+  ],
+  "related": [
+    {
+      "href": "/paints-finishes/pointing-mortar-types.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar Types"
+    },
+    {
+      "href": "/paints-finishes/pointing-mortar.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar"
+    },
+    {
+      "href": "/stone-gravel/brick.html",
+      "category": "Stone & Gravel",
+      "title": "Brick"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/pointing-mortar-types.html",
+    "title": "Pointing Mortar Types"
+  },
+  "next": {
+    "href": "/landscape/gravel-paths.html",
+    "title": "Gravel Paths"
+  },
+  "suppliers": []
+}

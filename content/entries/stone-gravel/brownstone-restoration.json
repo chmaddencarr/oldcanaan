@@ -1,0 +1,101 @@
+{
+  "number": 26,
+  "title": "Brownstone Restoration Compound",
+  "archiveTitle": "Brownstone Restoration Compound",
+  "navTitle": "Brownstone Restoration Compound",
+  "slug": "brownstone-restoration",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2025-02-17",
+  "dateModified": "2025-02-17",
+  "subtitle": "Repairing the spalled face without replacing the stone.",
+  "description": "Brownstone epoxy patching for spalled and damaged Portland Brownstone on New England buildings — products, technique, and limits.",
+  "docTitle": "Brownstone Restoration Compound — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/brownstone-restoration.html",
+  "path": "stone-gravel/brownstone-restoration.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-wall.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Face spalling on Portland Brownstone is the most common brownstone repair problem in New England. The stone spalls — thin layers of the face separate and fall away — when water infiltrates the face and freezes. The result is a cratered, rough surface where a smooth, even face once was. Replacing the stone is expensive and, for intact buildings, often not the right approach. The correct repair is a brownstone epoxy compound, matched to the color and texture of the original."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A well-executed brownstone repair is nearly invisible. The patching compound, matched to the color of the specific stone and textured to match the surrounding surface, blends within months of weathering. A poorly executed repair reads as a grey patch — the wrong color, the wrong texture, the wrong everything."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Brownstone repair compounds are two-part epoxy or polymer-modified cementitious mortars formulated and pigmented to match Portland Brownstone. The standard product is Jahn Restoration Mortars M70 or M80, available in brownstone color. Color matching requires testing on a sample of the actual stone to be repaired — brownstone varies in color by quarry location and weathering, and no single product color matches all brownstone."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Epoxy brownstone repair, correctly executed, bonds to the existing stone and performs with essentially no maintenance. It does not expand and contract at the same rate as the stone, which can cause interface cracking in freeze-thaw conditions if applied too thickly. Layers should not exceed 1/2 inch in depth. Deeper repairs require a bonding layer and multiple applications."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Brownstone repair compound allows retention of original material — the correct approach in historic preservation. A spalled brownstone building with well-executed repairs reads correctly. The same building with replaced stones, which cannot be sourced to match the original quarry lot, reads as patched regardless of how carefully the replacement is chosen."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Jahn Restoration Mortars are available through preservation products suppliers including Cathedral Stone Products and Edison Coatings. Request color samples for the specific brownstone being repaired and test on an inconspicuous area before committing to a full repair."
+      ]
+    }
+  ],
+  "standard": "Jahn M70 or M80 restoration mortar, color-matched to the specific brownstone being repaired, for face repair of spalled Portland Brownstone on traditional New England buildings. Maximum 1/2-inch application depth per layer. Test color match on inconspicuous area before full application. This is a preservation repair — retain original material wherever it is structurally sound.",
+  "faqs": [
+    {
+      "question": "What causes brownstone to spall?",
+      "answer": "Water infiltrating the stone face and freezing. Brownstone set with grain running perpendicular to the face — an installation error — is particularly vulnerable because water follows the grain planes inward. Correct installation orients the grain parallel to the face. Existing spalled brownstone indicates either incorrect original installation or paint or sealant that has trapped moisture."
+    },
+    {
+      "question": "Can I repair brownstone myself?",
+      "answer": "Simple shallow repairs are within the capability of a careful owner. Color matching is the difficult part — it requires sample testing. Deep repairs and repairs on significant historic buildings should be done by a preservation mason with brownstone experience."
+    },
+    {
+      "question": "Should I seal brownstone after repair?",
+      "answer": "No film-forming sealers. A breathable penetrating consolidant — Conservare OH100 or similar — can be applied to friable or powdering stone to stabilize it before repair. Do not seal the repaired surface with a film-forming product."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/brownstone.html",
+      "category": "Stone & Gravel",
+      "title": "Brownstone"
+    },
+    {
+      "href": "/paints-finishes/pointing-mortar-types.html",
+      "category": "Paints & Finishes",
+      "title": "Pointing Mortar — Selecting the Right Type"
+    },
+    {
+      "href": "/stone-gravel/ashlar-masonry.html",
+      "category": "Stone & Gravel",
+      "title": "Ashlar Masonry"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/granite-curbing.html",
+    "title": "Granite Curbing"
+  },
+  "next": {
+    "href": "/stone-gravel/cobblestone-mortar-joints.html",
+    "title": "Cobblestone Mortar Joints"
+  },
+  "suppliers": [
+    "Cathedral Stone Products"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "number": 9,
+  "title": "Copper Roofing",
+  "archiveTitle": "Copper Roofing",
+  "navTitle": "Copper Roofing",
+  "slug": "copper-roofing",
+  "category": "metal-details",
+  "categoryLabel": "Metal Details",
+  "publishDate": "2024-07-15",
+  "dateModified": "2024-07-15",
+  "subtitle": "The standing seam and the flat roof, distinct from flashing and gutters.",
+  "description": "Copper roofing for traditional New England buildings — standing seam and flat roof applications, specification, and why it lasts a century.",
+  "docTitle": "Copper Roofing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/metal-details/copper-roofing.html",
+  "path": "metal-details/copper-roofing.html",
+  "imageUrl": "https://oldcanaan.com/images/cedar-copper.jpg",
+  "photo": {
+    "src": "/images/cedar-copper.jpg",
+    "alt": "Copper Roofing — Old Canaan Building Materials",
+    "caption": "Sixteen-ounce copper standing seam roof, Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The existing copper entry covers flashing, gutters, and downspouts. This entry is about copper as a primary roofing material — the standing seam copper roof on a tower or dormer, the copper flat roof over a bay window or porch, the copper mansard on a Victorian house. These are different applications, different specifications, and different installation systems. The material is the same. The work is not."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The standing seam copper roof is identified by its parallel ribs running vertically down the roof slope, each seam a mechanical lock between two copper panels. New, it is the bright penny-copper color. Over years, it browns, then darkens to near-black, then, in coastal or humid conditions, begins to develop the green verdigris that is the most recognizable patina in architecture."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Standing seam copper roofing uses 16-ounce (nominal) or 20-ounce cold-rolled copper sheet, formed into panels with standing seams at 12\" to 18\" spacing. The panels are attached to the substrate with concealed cleats that allow thermal movement. For flat roof and low-slope applications, copper is installed in a batten seam or flat-locked system with soldered joints. Flat roof copper requires 20-ounce material minimum. The substrate is typically solid wood sheathing."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Copper roofing expands and contracts significantly with temperature change. The installation system must accommodate this movement through concealed floating cleats, not fixed fasteners. Copper that is restrained from moving will develop stress cracks at fixed points. Correctly installed, a copper roof lasts 100 years or more. The patina is self-protective — the verdigris is a stable copper carbonate that seals the surface against further corrosion."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Copper is the historically correct roofing material for towers, dormers, bays, porches, and low-slope roof sections on traditional New England buildings from the Federal period onward. On the right building, it is the correct specification. None of the alternatives develops the patina of copper or has the documented service life."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through architectural sheet metal contractors who specialize in copper roofing. Specify 16-ounce copper for standing seam slopes, 20-ounce for flat and low-slope applications. Confirm the substrate is solid wood board sheathing, not engineered wood panels."
+      ]
+    }
+  ],
+  "standard": "Sixteen-ounce cold-rolled copper, standing seam with concealed floating cleats at 16-inch panel width, for sloped copper roofing on traditional New England residential buildings. Twenty-ounce for flat and low-slope applications with soldered seams. Solid wood board substrate only. Work by a sheet metal contractor with documented copper roofing experience. The service life of correctly installed copper roofing is measured in generations.",
+  "faqs": [
+    {
+      "question": "What is the difference between copper roofing and lead-coated copper roofing?",
+      "answer": "Lead-coated copper is copper sheet with a thin lead coating applied at the mill. The lead coating holds paint, prevents the development of green verdigris patina, and provides a more stable, matte grey appearance. It is specified where the green copper patina is not desired or where the roof will be painted."
+    },
+    {
+      "question": "How long does a copper roof last?",
+      "answer": "Correctly installed copper roofing lasts 100 years or more. The oldest copper roofs in New England have been in service since the 18th century. The patina that develops is self-protective. Failures in copper roofing are almost always installation failures — restrained expansion causing cracking — not material failures."
+    },
+    {
+      "question": "Does copper roofing require any maintenance?",
+      "answer": "Almost none. Inspect annually for mechanical damage. Do not paint copper roofing. Do not apply sealants. Do not allow dissimilar metals to contact the copper. The material takes care of itself."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper.html",
+      "category": "Metal Details",
+      "title": "Copper"
+    },
+    {
+      "href": "/metal-details/lead-coated-copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Lead-Coated Copper Roofing"
+    },
+    {
+      "href": "/roofing/standing-seam-metal-roofing.html",
+      "category": "Roofing",
+      "title": "Standing Seam Metal Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/metal-details/galvanized-steel.html",
+    "title": "Galvanized Steel"
+  },
+  "next": {
+    "href": "/metal-details/lead-coated-copper-roofing.html",
+    "title": "Lead-Coated Copper Roofing"
+  },
+  "suppliers": []
+}

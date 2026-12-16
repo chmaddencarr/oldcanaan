@@ -1,0 +1,99 @@
+{
+  "number": 20,
+  "title": "Wood Bleaching Oil",
+  "archiveTitle": "Wood Bleaching Oil",
+  "navTitle": "Wood Bleaching Oil",
+  "slug": "wood-bleaching-oil",
+  "category": "paints-finishes",
+  "categoryLabel": "Paints & Finishes",
+  "publishDate": "2026-03-30",
+  "dateModified": "2026-03-30",
+  "subtitle": "The finish that accelerates cedar to its silver-grey future.",
+  "description": "Bleaching oil for cedar shingle siding in New England — what it does, how it differs from natural weathering, and when to specify it.",
+  "docTitle": "Wood Bleaching Oil — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/paints-finishes/wood-bleaching-oil.html",
+  "path": "paints-finishes/wood-bleaching-oil.html",
+  "imageUrl": "https://oldcanaan.com/images/cedar-shakes-gambrel.jpg",
+  "photo": {
+    "src": "/images/cedar-shakes-gambrel.jpg",
+    "alt": "Wood Bleaching Oil — Old Canaan Building Materials",
+    "caption": "Bleaching oil applied to cedar shingles — coastal Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Cedar left entirely alone weathers to silver-grey over two to three years. Bleaching oil accelerates and evens out that process, producing a consistent silver-grey appearance within months rather than years, and correcting the uneven, sometimes blotchy weathering that occurs naturally on shaded or partially sheltered surfaces."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Bleaching oil produces a more uniform silver-grey than natural weathering alone, particularly valuable on elevations with mixed sun exposure where unfinished cedar would otherwise weather unevenly — darker and slower to grey in shaded areas, faster and lighter where exposed to full sun and rain."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Bleaching oil is a thin, semi-transparent oil-based product containing a small amount of pigment (typically grey) along with chemical agents that accelerate the natural greying process of the wood. Cabot and similar manufacturers produce bleaching oil products specifically formulated for cedar and redwood shingles and shakes."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Bleaching oil is typically applied once, shortly after installation, and allowed to work in conjunction with natural weathering thereafter — it accelerates and evens the initial transition but does not require repeated reapplication the way a true stain does. Some products are formulated for reapplication every several years to maintain uniformity."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Bleaching oil is correct where a uniform, immediately consistent silver-grey is the specification — particularly on new construction or additions where matching an existing weathered cedar surface on the rest of the building is the goal, and waiting two to three years for natural weathering to catch up is not acceptable."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From paint and stain suppliers carrying Cabot or similar exterior wood finish lines. Apply to new, unweathered shingles before or shortly after installation for the most even result."
+      ]
+    }
+  ],
+  "standard": "Bleaching oil applied to new cedar shingle siding and shake roofing on traditional New England buildings where an immediately uniform silver-grey appearance is the specification, particularly to match existing weathered cedar elsewhere on the property. Apply once, shortly after installation, to unweathered material for the most even result.",
+  "faqs": [
+    {
+      "question": "Should I use bleaching oil on new cedar shingles or just let them weather naturally?",
+      "answer": "If matching an existing weathered surface or achieving a uniform appearance quickly is the priority, bleaching oil is correct. If the natural two-to-three-year weathering process and its inherent variation is acceptable, no treatment is needed at all — natural weathering is also a correct and traditional outcome."
+    },
+    {
+      "question": "Does bleaching oil protect the wood, or only change its color?",
+      "answer": "Primarily a color and uniformity treatment, not a structural protective treatment. Cedar's natural decay resistance is what protects it; bleaching oil affects appearance, not the wood's inherent durability."
+    },
+    {
+      "question": "Can bleaching oil be used on already-weathered cedar to even out blotchy areas?",
+      "answer": "Yes, with caution — uneven weathering can sometimes be corrected with a fresh application, but results vary depending on how established the existing color variation is. Test on an inconspicuous area first."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/wood-shingle-siding.html",
+      "category": "Wood Exteriors",
+      "title": "Wood Shingle Siding"
+    },
+    {
+      "href": "/wood-exteriors/eastern-white-cedar.html",
+      "category": "Wood Exteriors",
+      "title": "Eastern White Cedar"
+    },
+    {
+      "href": "/paints-finishes/exterior-wood-stain.html",
+      "category": "Paints & Finishes",
+      "title": "Exterior Wood Stain"
+    }
+  ],
+  "previous": {
+    "href": "/paints-finishes/casein-paint.html",
+    "title": "Casein Paint"
+  },
+  "next": {
+    "href": "/paints-finishes/faux-graining.html",
+    "title": "Faux Graining and Marbleizing"
+  },
+  "suppliers": []
+}

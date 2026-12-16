@@ -1,0 +1,99 @@
+{
+  "number": 13,
+  "title": "Copper Dormers",
+  "archiveTitle": "Copper Dormers",
+  "navTitle": "Copper Dormers",
+  "slug": "copper-dormers",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2026-05-25",
+  "dateModified": "2026-05-25",
+  "subtitle": "The small roof within the roof, and why its material matters disproportionately.",
+  "description": "Copper-clad dormers on traditional New England roofs — why this small element gets disproportionate attention and how to specify it correctly.",
+  "docTitle": "Copper Dormers — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/copper-dormers.html",
+  "path": "roofing/copper-dormers.html",
+  "imageUrl": "https://oldcanaan.com/images/cedar-copper.jpg",
+  "photo": {
+    "src": "/images/cedar-copper.jpg",
+    "alt": "Copper Dormers — Old Canaan Building Materials",
+    "caption": "Copper-clad dormer roof and cheeks — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A dormer is a small fraction of a roof's total area, but it sits at eye level from the street in a way the main roof slope does not, and it is often the single most visually prominent roofing detail on the entire building. Specifying it in a material that reads as cheap or generic undermines a building far out of proportion to the dormer's actual size."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A copper-clad dormer roof and cheeks (the angled side walls of the dormer) read as a single coherent material event — the same bright-to-patinated copper covering both the small roof plane and the vertical or angled sides, set against the cedar shingle or slate of the main roof around it. This material continuity is what makes a dormer look integral rather than applied."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Sixteen-ounce copper, standing seam or flat-locked depending on the dormer roof's pitch and size, covering both the dormer roof and the cheeks (where the dormer's design calls for them to be clad rather than shingled to match the main roof). Flashing at the junction between the dormer and the main roof is critical and should be integrated as part of the same copper work, not a separate later addition."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "A correctly clad and flashed copper dormer performs with the same century-plus service life as any other correctly installed copper roofing element. The junction flashing between dormer and main roof is the most common failure point if not detailed and installed by someone with specific dormer experience."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Copper at a dormer is correct on traditional New England buildings where the dormer is a small, prominent architectural feature and the cost premium of copper over a small area is proportionally minor compared to its visual impact. A dormer clad in painted aluminum or asphalt reads as a missed detail on an otherwise well-considered building."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through the same sheet metal contractor handling the building's other copper work — gutters, flashing, primary roofing — so material and detailing are consistent across the building. Specify dormer cladding as part of the overall copper scope, not as an isolated afterthought."
+      ]
+    }
+  ],
+  "standard": "Sixteen-ounce copper cladding for dormer roofs and cheeks, with integrated flashing at the main roof junction, on traditional New England buildings where the dormer is a prominent architectural feature. Specify as part of the overall copper scope of work for material and installation consistency. A small, well-detailed copper dormer carries disproportionate visual weight.",
+  "faqs": [
+    {
+      "question": "Is it worth the extra cost to clad a small dormer in copper?",
+      "answer": "Often yes, precisely because the dormer is disproportionately visible relative to its size. The cost premium over a small area is modest compared to the visual difference between copper and a generic painted metal or asphalt treatment at a prominent architectural feature."
+    },
+    {
+      "question": "Should dormer cheeks be clad in copper or shingled to match the main roof?",
+      "answer": "Either is correct depending on the architectural style and original design intent. Some traditional dormers have shingled cheeks matching the wall siding below; others have fully copper-clad cheeks as a deliberate material accent. Research the specific building type and period before deciding."
+    },
+    {
+      "question": "What is the most common failure point on a dormer roof?",
+      "answer": "The flashing at the junction between the dormer and the main roof slope, particularly at the dormer's side junctions (the valleys formed where the dormer roof meets the main roof). This detail requires specific experience and should not be treated as a standard flashing condition."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/metal-details/roof-flashing.html",
+      "category": "Metal Details",
+      "title": "Roof Flashing"
+    },
+    {
+      "href": "/roofing/cedar-shingle-roofing.html",
+      "category": "Roofing",
+      "title": "Cedar Shingle Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/snow-guards.html",
+    "title": "Snow Guards and Snow Rails"
+  },
+  "next": {
+    "href": "/roofing/roof-pitch-material.html",
+    "title": "Roof Pitch and Material Correctness"
+  },
+  "suppliers": []
+}

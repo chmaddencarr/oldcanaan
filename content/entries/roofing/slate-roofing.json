@@ -1,0 +1,101 @@
+{
+  "number": 1,
+  "title": "Slate Roofing",
+  "archiveTitle": "Slate Roofing",
+  "navTitle": "Slate Roofing",
+  "slug": "slate-roofing",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2024-11-25",
+  "dateModified": "2024-11-25",
+  "subtitle": "The permanent roof, and what permanent actually means.",
+  "description": "Pennsylvania and Vermont slate roofing for traditional New England buildings — grades, thickness, installation, and why a slate roof outlasts the building.",
+  "docTitle": "Slate Roofing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/slate-roofing.html",
+  "path": "roofing/slate-roofing.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-roof.jpg",
+  "photo": {
+    "src": "/images/slate-roof.jpg",
+    "alt": "Slate Roofing — Old Canaan Building Materials",
+    "caption": "Vermont unfading slate roof — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A slate roof, correctly installed, outlasts the building it covers. There are slate roofs in New England that have been in service for 150 years. There are slate roofs in Europe that have been in service for 400. The material does not deteriorate in a New England climate. What fails is the flashings, the fasteners, and occasionally the slates themselves if the wrong grade was specified or the wrong installation method was used. The roof itself, the stone, is essentially permanent."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Slate reads as stone on a roof — dense, flat, and completely still in a way that no asphalt shingle approximates. The color range is wide: Vermont slate runs from grey-green to purple to mottled grey and green. Pennsylvania slate is primarily grey to blue-grey. Vermont unfading grades hold their color indefinitely. Vermont weathering grades shift in color over the first decade and then stabilize. The texture is smooth at the surface and slightly rough at the edges where the slate was split."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Roofing slate is quarried slate split to uniform thickness — 3/16\" to 1/4\" for standard applications — and cut to rectangular dimensions. Standard American sizes range from 10\"x6\" to 24\"x14\", with 12\"x6\", 14\"x8\", and 16\"x10\" being the most common residential sizes. Vermont slate quarries produce unfading (hard) grades and weathering grades. Pennsylvania Peach Bottom slate was historically one of the finest grades available and is no longer commercially quarried. Spanish and Chinese imported slate is available but should not be specified on traditional New England buildings."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Hard unfading Vermont slate does not deteriorate in New England conditions. Soft or weathering grades develop surface scaling over decades, which is a known behavior and not a failure if specified correctly. Flashings — copper is the correct flashing material — are the maintenance item on a slate roof. Expect to replace copper step and counter flashings every 50 to 75 years. The slate itself needs attention only when individual slates crack or slip from broken fasteners."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "On a traditional New England building, a slate roof is correct in a way that no other material is. It has weight. It has history. It has a service life that asks nothing of the owner for decades at a time. The decision to replace a sound slate roof with asphalt because the flashings leaked is one of the most common and most costly errors made on traditional New England buildings."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Vermont Structural Slate, Glendyne (Canadian grey slate), and several Spanish producers supply the North American market. For traditional New England work, specify Vermont slate by grade: #1 Unfading (hard, holds color) or Vermont Weathering (will shift in color and soften over decades). Installation by a slate roofing contractor — not a general roofing contractor — is essential."
+      ]
+    }
+  ],
+  "standard": "Vermont #1 Unfading slate, 3/16\" to 1/4\" thickness, copper nails, copper flashings, for roofing on traditional New England residential buildings. No imported slate. No asphalt underlayment in contact with the slate — specify 30-lb felt or copper-compatible synthetic. A slate roof correctly installed is a once-per-building-lifetime specification.",
+  "faqs": [
+    {
+      "question": "How long does a slate roof last?",
+      "answer": "A Vermont hard unfading slate roof, correctly installed with copper nails and copper flashings, lasts 125 to 150 years. Flashings — the maintenance item — last 50 to 75 years and should be replaced at that point without disturbing the slate. The slate itself outlasts the building in most cases."
+    },
+    {
+      "question": "What is the difference between Vermont unfading and Vermont weathering slate?",
+      "answer": "Unfading slate is a harder grade that holds its color indefinitely. Weathering slate is a softer grade that shifts in color over the first 10 to 20 years as the surface weathers. Both grades are long-lasting, but weathering slate requires more monitoring for surface scaling in the later decades of its life."
+    },
+    {
+      "question": "Should a slate roof be repaired or replaced?",
+      "answer": "Repair, almost always. Individual broken or slipped slates can be replaced without disturbing the rest of the roof. A roof that is losing many slates simultaneously may have a fastener failure or underlayment failure that requires more extensive work. A slate roof should not be replaced until the slates themselves are failing — not just the flashings."
+    }
+  ],
+  "related": [
+    {
+      "href": "/roofing/cedar-shingle-roofing.html",
+      "category": "Roofing",
+      "title": "Cedar Shingle Roofing"
+    },
+    {
+      "href": "/roofing/standing-seam-metal-roofing.html",
+      "category": "Roofing",
+      "title": "Standing Seam Metal Roofing"
+    },
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/wooden-garden-structures.html",
+    "title": "Wooden Garden Structures"
+  },
+  "next": {
+    "href": "/roofing/standing-seam-metal-roofing.html",
+    "title": "Standing Seam Metal Roofing"
+  },
+  "suppliers": [
+    "Vermont Structural Slate"
+  ]
+}

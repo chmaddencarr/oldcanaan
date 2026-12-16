@@ -1,0 +1,99 @@
+{
+  "number": 2,
+  "title": "Standing Seam Metal Roofing",
+  "archiveTitle": "Standing Seam Metal Roofing",
+  "navTitle": "Standing Seam Metal Roofing",
+  "slug": "standing-seam-metal-roofing",
+  "category": "roofing",
+  "categoryLabel": "Roofing",
+  "publishDate": "2024-12-02",
+  "dateModified": "2024-12-02",
+  "subtitle": "Copper, zinc, or steel — the material matters more than the profile.",
+  "description": "Standing seam metal roofing for traditional New England buildings — which metal, what thickness, and what the profile communicates about the building.",
+  "docTitle": "Standing Seam Metal Roofing — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/roofing/standing-seam-metal-roofing.html",
+  "path": "roofing/standing-seam-metal-roofing.html",
+  "imageUrl": "https://oldcanaan.com/images/slate-roof.jpg",
+  "photo": {
+    "src": "/images/slate-roof.jpg",
+    "alt": "Standing Seam Metal Roofing — Old Canaan Building Materials",
+    "caption": "Copper standing seam roof, Connecticut farmhouse."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "Standing seam metal roofing is not one material. It is a profile — a sheet metal roof with raised seams running vertically down the slope — that can be executed in copper, zinc, steel, or aluminum, each of which reads differently, weathers differently, and is appropriate in different contexts. The profile alone does not make a decision. The material makes the decision."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "The standing seam profile is defined by its parallel vertical ribs — the seams — running from ridge to eave. Between the seams, the flat pan of the roof is visible. In copper, the pan will develop its patina in sequence: bright, brown, near-black, then verdigris over twenty to forty years depending on exposure. In zinc, the pan will grey uniformly. In Galvalume steel, it will remain the finish color of the painted coating."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Standing seam roofing uses sheet metal panels typically 12\" to 18\" wide, with integral seams mechanically locked or snap-locked at the panel edges. Concealed clips attach the panels to the substrate and allow thermal movement. Metals in order of longevity and correct use for traditional New England work: copper (16 oz, 100+ year life), zinc (0.8mm, 80-100 year life), Galvalume steel with factory finish (50-75 year life). Aluminum is acceptable in coastal applications for its corrosion resistance but is softer and dents more easily."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "All standing seam metals require accommodation of thermal movement — the panel clips must allow the panels to slide as they expand and contract. Restrained panels develop stress cracks at fixed points. The substrate must be solid wood sheathing, not OSB or plywood, for copper and zinc applications where the metal will move significantly. Steel standing seam can be installed over open purlins."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Standing seam metal roofing is historically correct for New England buildings from the Federal period onward on specific roof types: low-slope sections, porch roofs, dormers, bay window tops, and tower roofs. It is the correct material for the roof sections that slate and cedar shingles cannot serve."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Through architectural sheet metal contractors specializing in the specified metal. Copper and zinc require contractors with specific experience in those materials — not all sheet metal contractors work in them."
+      ]
+    }
+  ],
+  "standard": "Standing seam metal roofing: copper (16 oz) for longevity and traditional character; zinc (0.8mm, pre-weathered) where a grey roof is correct; Galvalume steel with factory finish for utilitarian and outbuilding applications. Solid wood board substrate for copper and zinc. Concealed floating clips for all metals. Specify material before specifying profile — they are not interchangeable.",
+  "faqs": [
+    {
+      "question": "What metal is correct for a standing seam roof on a traditional New England house?",
+      "answer": "Copper for primary house roofing sections on Federal, Greek Revival, and Colonial Revival buildings. Zinc where a grey metal is the correct specification. Galvalume steel for outbuildings and utilitarian structures. Aluminum in coastal applications. The material choice is not aesthetic preference — it is calibrated to the building type and service life required."
+    },
+    {
+      "question": "Can I use a steel standing seam roof on a historic New England house?",
+      "answer": "Steel standing seam with a factory-applied coating is acceptable on outbuildings and secondary structures. For the primary roof of a traditional residential building where material quality matters, copper or zinc is the correct specification. Painted steel cannot develop the patina that gives copper and zinc their correct character."
+    },
+    {
+      "question": "What color should a standing seam metal roof be?",
+      "answer": "For copper: the color develops through weathering — no choice required. For zinc: pre-weathered grey (QUARTZ-ZINC) is the standard for immediate character. For steel: dark grey, dark green, or black are the historically correct colors for metal roofing on traditional buildings."
+    }
+  ],
+  "related": [
+    {
+      "href": "/metal-details/copper-roofing.html",
+      "category": "Metal Details",
+      "title": "Copper Roofing"
+    },
+    {
+      "href": "/metal-details/zinc.html",
+      "category": "Metal Details",
+      "title": "Zinc"
+    },
+    {
+      "href": "/roofing/slate-roofing.html",
+      "category": "Roofing",
+      "title": "Slate Roofing"
+    }
+  ],
+  "previous": {
+    "href": "/roofing/slate-roofing.html",
+    "title": "Slate Roofing"
+  },
+  "next": {
+    "href": "/roofing/cedar-shingle-roofing.html",
+    "title": "Cedar Shingle Roofing"
+  },
+  "suppliers": []
+}

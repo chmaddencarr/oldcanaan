@@ -1,0 +1,101 @@
+{
+  "number": 5,
+  "title": "Wide Plank Oak Flooring",
+  "archiveTitle": "Wide Plank Oak Flooring",
+  "navTitle": "Wide Plank Oak Flooring",
+  "slug": "wide-plank-oak-flooring",
+  "category": "interior",
+  "categoryLabel": "Interior",
+  "publishDate": "2025-12-08",
+  "dateModified": "2025-12-08",
+  "subtitle": "The floor of the formal room, harder and more enduring than pine.",
+  "description": "Wide plank white oak and red oak flooring for traditional New England interiors — the correct species, finish, and why width is the specification.",
+  "docTitle": "Wide Plank Oak Flooring — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/interior/wide-plank-oak-flooring.html",
+  "path": "interior/wide-plank-oak-flooring.html",
+  "imageUrl": "https://oldcanaan.com/images/linseed-elevation.jpg",
+  "photo": {
+    "src": "",
+    "alt": "",
+    "caption": ""
+  },
+  "hasPhoto": false,
+  "opening": [
+    "Oak flooring in a New England house is associated with a specific period and a specific room. Formal Colonial Revival, Federal Revival, and Arts and Crafts houses of the late 19th and early 20th centuries used wide plank oak in formal rooms where the hardness, the grain, and the warmth of oak were the specification. It is a harder, denser material than pine and it performs accordingly in rooms with significant foot traffic."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "White oak has a warm, golden-brown tone with a distinctive grain — the medullary ray pattern is visible as a subtle figuring in quarter-sawn material, and the grain is open and pronounced in flat-sawn material. Red oak is slightly pinker in tone with a coarser grain. Both are significantly harder than pine. Wide plank oak — 5\" to 12\" widths — reads as a material rather than as a floor covering."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Wide plank white oak for traditional New England interiors: 5\" to 10\" width, 3/4\" thickness, select or character grade (which includes limited knots and natural character), random lengths. Quarter-sawn white oak shows the ray figure most distinctly and is the correct specification for formal rooms where the grain character is part of the design. Flat-sawn white oak is more economical and appropriate for informal rooms."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "White oak is significantly harder than pine — 1360 Janka versus 380 for eastern white pine. It is more resistant to denting under furniture and foot traffic. It moves less with seasonal humidity changes than pine. It accepts stain and oil finish well, and the open grain provides good mechanical adhesion for penetrating finishes."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Wide plank white oak is the correct flooring for the formal rooms of Colonial Revival and Arts and Crafts period houses in New England. In a Federal or Greek Revival house, wide plank pine is more historically correct. In a late 19th or early 20th century house, oak is the period-appropriate material. Match the flooring to the building's period."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Carlisle Wide Plank Floors (Stoddard, NH) is the leading New England source for wide plank white and red oak. Specify species (white oak preferred), width range, grade, and finish. Quarter-sawn requires a specific order — it is not a standard stock item."
+      ]
+    }
+  ],
+  "standard": "Wide plank white oak, 6 to 10-inch width, select or character grade, for formal room flooring in Colonial Revival, Federal Revival, and Arts and Crafts period buildings in New England. Quarter-sawn for formal rooms where ray figure is part of the specification. Finish with hard wax oil or oil-based floor finish. No polyurethane on wide plank oak floors.",
+  "faqs": [
+    {
+      "question": "Is white oak or red oak correct for a traditional New England floor?",
+      "answer": "White oak is the more correct specification for traditional New England interior work — it has a finer grain, more stable dimensional behavior, and greater resistance to staining. Red oak is more widely available and acceptable in informal rooms. For a formal installation where the floor will be the most visible material in the room, specify white oak."
+    },
+    {
+      "question": "What finish is correct for wide plank oak flooring?",
+      "answer": "Hard wax oil — Rubio Monocoat or Loba Easywax — for a penetrating, low-sheen finish that reveals the grain and is renewable in wear areas without full refinishing. Oil-based floor finish for a harder surface. No polyurethane — it builds a plastic-like film that obscures the grain and requires complete stripping before refinishing."
+    },
+    {
+      "question": "Can wide plank oak be installed over radiant heat?",
+      "answer": "Yes, if the system is designed for wood flooring — slow warm-up cycles, maximum 80°F floor temperature, humidity control. Wide plank oak moves more with humidity changes than narrow strip, so maintaining indoor humidity above 35 percent in winter is essential to prevent excessive gapping."
+    }
+  ],
+  "related": [
+    {
+      "href": "/interior/wide-plank-pine-flooring.html",
+      "category": "Interior",
+      "title": "Wide Plank Pine Flooring"
+    },
+    {
+      "href": "/paints-finishes/tung-oil.html",
+      "category": "Paints & Finishes",
+      "title": "Tung Oil"
+    },
+    {
+      "href": "/wood-exteriors/white-oak.html",
+      "category": "Wood Exteriors",
+      "title": "White Oak"
+    }
+  ],
+  "previous": {
+    "href": "/interior/interior-shutters.html",
+    "title": "Interior Shutters"
+  },
+  "next": {
+    "href": "/archive/",
+    "title": "The Archive"
+  },
+  "suppliers": [
+    "Carlisle Wide Plank Floors"
+  ]
+}

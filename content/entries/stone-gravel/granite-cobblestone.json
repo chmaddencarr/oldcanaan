@@ -1,0 +1,99 @@
+{
+  "number": 19,
+  "title": "Granite Cobblestone",
+  "archiveTitle": "Granite Cobblestone",
+  "navTitle": "Granite Cobblestone",
+  "slug": "granite-cobblestone",
+  "category": "stone-gravel",
+  "categoryLabel": "Stone & Gravel",
+  "publishDate": "2024-04-01",
+  "dateModified": "2024-04-01",
+  "subtitle": "The rounded stone of the old street, distinct from Belgian block.",
+  "description": "Salvage granite cobblestone for New England carriage courts and historic streetscape — what it is, how it differs from Belgian block, and how to source it.",
+  "docTitle": "Granite Cobblestone — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/stone-gravel/granite-cobblestone.html",
+  "path": "stone-gravel/granite-cobblestone.html",
+  "imageUrl": "https://oldcanaan.com/images/stone-steps.jpg",
+  "photo": {
+    "src": "/images/stone-steps.jpg",
+    "alt": "Granite Cobblestone — Old Canaan Building Materials",
+    "caption": "Salvage granite cobblestone, carriage court — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "The cobblestone street and the Belgian block street look similar from a distance and are entirely different underfoot. Cobblestone is rounded — a water-worn or naturally rounded granite stone, set tightly in sand with no consistent face. Belgian block is sawn — a rectangular unit with flat faces and consistent dimensions. Both appear in historic New England streetscapes. They are not the same material, and they are not interchangeable."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "Granite cobblestone is grey to blue-grey, rounded, irregular in size from approximately 4 to 8 inches in their longest dimension. Set in a street or courtyard, the surface is uneven — slightly rolling, with the rounded tops of each stone proud of the setting sand. It is not a comfortable walking surface. It was never meant to be. It was meant to be driven on by iron-wheeled vehicles, and it was far superior to dirt or gravel for that purpose."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Granite cobblestones are naturally rounded or hand-dressed granite stones, quarried and shaped in New England from the 18th century onward. They are dimensionally irregular. Set sizes are typically classified as \"small\" (3 to 5 inches), \"medium\" (4 to 6 inches), or \"large\" (5 to 8 inches). They are set in a sand-set or mortar-set installation with joints filled with stone dust or mortar. The material is almost entirely salvage at this point — original cobblestones pulled from street resurfacing projects are the primary source."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Granite cobblestone is nearly indestructible. The stones themselves do not deteriorate. What fails is the setting and the joint material. Sand-set cobblestone will shift over time and requires periodic resetting. Mortar-set cobblestone is more stable but loses the slight flex of sand setting. In a frost environment, sand setting is often more durable because it accommodates movement that would crack a rigid mortar bed."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Cobblestone is correct for carriage courts, stable yards, service entries, and historic streetscape restoration in New England. It is not a driveway material for contemporary use — the surface is too irregular for comfortable automobile travel at speed. Its place is specific: it signals an entry that was designed for horses and carriages, and that history is part of what makes it correct in those settings."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Salvage granite cobblestone is available from architectural salvage dealers, road reclamation contractors, and some stone yards in New England. Supply is inconsistent and price varies with availability. Specify \"salvage granite cobblestone, medium grade, 4 to 6 inch\" for courtyard and entry work."
+      ]
+    }
+  ],
+  "standard": "Salvage granite cobblestone, medium grade, 4 to 6 inch, sand-set in a minimum 4-inch crushed stone base with stone dust joints, for carriage courts, stable entries, and historic streetscape restoration in New England. Not appropriate as a primary automobile driveway surface. Source early and confirm availability before committing to it in a design.",
+  "faqs": [
+    {
+      "question": "What is the difference between cobblestone and Belgian block?",
+      "answer": "Cobblestone is rounded granite, irregular in dimension, water-worn or hand-dressed. Belgian block is sawn granite, rectangular, with consistent dimensions and flat faces. Cobblestone has an older, rougher character. Belgian block has a more regular, almost formal geometry. Both are appropriate in New England, in different settings."
+    },
+    {
+      "question": "Where can I find salvage granite cobblestone?",
+      "answer": "The primary sources are architectural salvage dealers, road reclamation contractors pulling up historic streets for resurfacing, and stone yards that specialize in reclaimed material. New England, particularly Boston and its inner suburbs, has been a source of salvage cobblestone as street resurfacing has exposed original 19th-century paving. Supply is not consistent — source early."
+    },
+    {
+      "question": "Can cobblestone be used for a residential driveway?",
+      "answer": "It is not ideal for a primary automobile driveway. The irregular surface is uncomfortable at speed. Cobblestone is correct for a short entry court or turning area — a distance of 20 to 40 feet where the character of the material is experienced at low speed. For longer drives, Belgian block or pea gravel is more appropriate."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/belgian-block.html",
+      "category": "Stone & Gravel",
+      "title": "Belgian Block"
+    },
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    },
+    {
+      "href": "/stone-gravel/pea-gravel.html",
+      "category": "Stone & Gravel",
+      "title": "Native River-Washed Pea Gravel"
+    }
+  ],
+  "previous": {
+    "href": "/stone-gravel/limestone.html",
+    "title": "Limestone"
+  },
+  "next": {
+    "href": "/wood-exteriors/white-pine.html",
+    "title": "White Pine"
+  },
+  "suppliers": []
+}

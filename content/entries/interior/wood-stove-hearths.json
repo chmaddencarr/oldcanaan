@@ -1,0 +1,99 @@
+{
+  "number": 9,
+  "title": "Wood Stove Hearths — Stone and Brick",
+  "archiveTitle": "Wood Stove Hearths — Stone and Brick",
+  "navTitle": "Wood Stove Hearths",
+  "slug": "wood-stove-hearths",
+  "category": "interior",
+  "categoryLabel": "Interior",
+  "publishDate": "2026-06-22",
+  "dateModified": "2026-06-22",
+  "subtitle": "The fireproof platform, correctly sized and correctly material-specified.",
+  "description": "Wood stove and fireplace hearths in stone and brick for traditional New England interiors — sizing requirements, material, and code-driven minimums.",
+  "docTitle": "Wood Stove Hearths — Stone and Brick — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/interior/wood-stove-hearths.html",
+  "path": "interior/wood-stove-hearths.html",
+  "imageUrl": "https://oldcanaan.com/images/fieldstone-foundation.jpg",
+  "photo": {
+    "src": "/images/fieldstone-foundation.jpg",
+    "alt": "Wood Stove Hearths — Stone and Brick — Old Canaan Building Materials",
+    "caption": "Granite hearth, wood stove installation — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A wood stove or fireplace hearth is one of the few interior details in a traditional house where the specification is driven as much by fire code as by aesthetics, and the two requirements happily align — the traditional materials (granite, bluestone, brick) are also the ones that satisfy the non-combustible clearance requirements that any wood-burning appliance install demands."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A correctly sized stone or brick hearth reads as a deliberate, substantial base for the stove or fireplace above it — not a small pad barely larger than the appliance, but a generously proportioned platform that visually and functionally anchors the installation. Granite, bluestone, and brick are the traditional New England choices, each appropriate to different room characters."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Hearth sizing is governed by the stove or fireplace manufacturer's listed clearance requirements and by local fire code, typically requiring a non-combustible material extending a minimum distance in front of and to the sides of the appliance — commonly 16 to 18 inches in front and 8 inches to the sides for many listed stoves, though this varies by specific appliance and must be confirmed against its listing. Material is laid over a non-combustible substrate, typically cement board, not directly over a combustible subfloor without the appropriate thermal break specified by the appliance manufacturer."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Correctly sized and installed stone or brick hearths perform their fire-safety function indefinitely with no maintenance beyond normal cleaning. Undersized hearths — a common error when a homeowner prioritizes appearance over the appliance's actual listed clearance requirement — represent a genuine safety deficiency, not merely an aesthetic shortcoming."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "Granite, bluestone, and brick are correct both for their historical association with New England hearths and for their straightforward compliance with non-combustible material requirements. The specification question is less about which material to choose — all three are correct in different contexts — and more about confirming the hearth is sized to the specific appliance's actual listed requirements."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "From stone yards and masonry suppliers for the material; from the stove or fireplace installer for the clearance requirements specific to the appliance being installed. Confirm hearth dimensions against the appliance's listing label or installation manual before finalizing the design, not against a general assumption."
+      ]
+    }
+  ],
+  "standard": "Granite, bluestone, or brick hearth, sized to the specific stove or fireplace manufacturer's listed clearance requirements (confirm against the appliance's installation manual, not a general assumption), laid over a non-combustible substrate with appropriate thermal break, for wood-burning appliance installations in traditional New England interiors. This is a fire-safety specification first and an aesthetic one second.",
+  "faqs": [
+    {
+      "question": "How big does a hearth need to be for a wood stove?",
+      "answer": "This depends entirely on the specific stove model's listed clearance requirements, typically found in the installation manual or on the appliance's data label. Common minimums are in the range of 16 to 18 inches in front and 8 inches to the sides, but always confirm against the actual appliance rather than a general rule."
+    },
+    {
+      "question": "Can a hearth be installed directly over a wood subfloor?",
+      "answer": "Not without the appropriate non-combustible substrate and thermal break specified by the stove manufacturer — typically a cement board layer, sometimes with an additional air gap or insulating layer depending on the specific appliance's requirements. Installing stone directly over wood without this assembly can still allow dangerous heat transfer."
+    },
+    {
+      "question": "What stone is most traditional for a New England hearth?",
+      "answer": "Granite and bluestone are both historically and currently common. Brick is also traditional, particularly in front of brick fireplaces where material continuity between the fireplace surround and the hearth is desired."
+    }
+  ],
+  "related": [
+    {
+      "href": "/stone-gravel/granite.html",
+      "category": "Stone & Gravel",
+      "title": "Granite"
+    },
+    {
+      "href": "/stone-gravel/bluestone.html",
+      "category": "Stone & Gravel",
+      "title": "Bluestone"
+    },
+    {
+      "href": "/stone-gravel/brick.html",
+      "category": "Stone & Gravel",
+      "title": "Brick"
+    }
+  ],
+  "previous": {
+    "href": "/interior/built-in-cabinetry.html",
+    "title": "Built-In Cabinetry"
+  },
+  "next": {
+    "href": "/archive/",
+    "title": "The Archive"
+  },
+  "suppliers": []
+}

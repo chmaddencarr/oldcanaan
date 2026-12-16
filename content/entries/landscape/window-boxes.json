@@ -1,0 +1,99 @@
+{
+  "number": 20,
+  "title": "Window Boxes",
+  "archiveTitle": "Window Boxes",
+  "navTitle": "Window Boxes",
+  "slug": "window-boxes",
+  "category": "landscape",
+  "categoryLabel": "Landscape",
+  "publishDate": "2026-05-04",
+  "dateModified": "2026-05-04",
+  "subtitle": "The seasonal planting box, correctly built to last.",
+  "description": "Window boxes for traditional New England houses — material, drainage, and mounting for a feature that should look permanent even though the plants are seasonal.",
+  "docTitle": "Window Boxes — Old Canaan Building Materials",
+  "url": "https://oldcanaan.com/landscape/window-boxes.html",
+  "path": "landscape/window-boxes.html",
+  "imageUrl": "https://oldcanaan.com/images/clapboard-siding.jpg",
+  "photo": {
+    "src": "/images/clapboard-siding.jpg",
+    "alt": "Window Boxes — Old Canaan Building Materials",
+    "caption": "Painted wood window box, seasonal planting — Connecticut."
+  },
+  "hasPhoto": true,
+  "opening": [
+    "A window box is a small structure with an outsized visual effect — done well, it makes a window read as a complete composition; done poorly, with the wrong proportions or material, it reads as an afterthought clipped onto the sill. The plants inside change with the season. The box itself should be built to look like it has always been there."
+  ],
+  "sections": [
+    {
+      "label": "The Character",
+      "paragraphs": [
+        "A correctly proportioned window box is sized to the window it sits below — typically extending slightly beyond the casing width on each side, with a depth and height proportional to the window's scale rather than a generic off-the-shelf size. Painted to match the trim or a complementary accent color, it reads as part of the building's architecture rather than a separate decorative object."
+      ]
+    },
+    {
+      "label": "What It Is",
+      "paragraphs": [
+        "Wood window boxes for exterior use should be built from rot-resistant material — clear cedar or, ideally, an interior liner of cedar or a plastic insert within a more decorative exterior wood box, since the exterior box itself can then be built from a less rot-resistant wood without direct soil contact. Standard depth is 8 to 10 inches, with drainage holes at the base and a gravel layer before soil."
+      ]
+    },
+    {
+      "label": "How It Behaves",
+      "paragraphs": [
+        "Direct soil contact inside an unlined wood box accelerates rot regardless of species, because the moisture exposure is constant and severe. A removable liner — plastic, galvanized metal, or a cedar insert — that holds the soil and drains separately from the decorative outer box dramatically extends the box's life."
+      ]
+    },
+    {
+      "label": "Why It's Right",
+      "paragraphs": [
+        "A correctly sized, correctly mounted, well-built window box is a traditional and appropriate seasonal detail on New England houses of nearly every period. The mounting must be secure — through-bolted to the wall structure, not simply resting on brackets that could fail under the weight of wet soil — given the weight involved once filled and watered."
+      ]
+    },
+    {
+      "label": "How To Get It",
+      "paragraphs": [
+        "Custom-built by a carpenter to the specific window dimensions, or ordered from specialty window box manufacturers who build to custom size. Specify a removable liner system explicitly to maximize the life of the decorative outer box."
+      ]
+    }
+  ],
+  "standard": "Custom-built wood window box, sized to the specific window proportions, with a removable liner (plastic, galvanized metal, or cedar insert) separating soil contact from the decorative exterior box, through-bolted to the wall structure, for traditional New England residential windows. Drainage holes and a gravel layer beneath the soil are mandatory.",
+  "faqs": [
+    {
+      "question": "What is the correct size for a window box?",
+      "answer": "Width should extend slightly beyond the window casing on each side — typically 4 to 6 inches total overhang. Depth of 8 to 10 inches accommodates most seasonal annual plantings. The box should read as proportional to the window, not as a generic standard size applied regardless of the opening."
+    },
+    {
+      "question": "How do I keep a window box from rotting?",
+      "answer": "Use a removable liner that holds the soil and drains independently of the decorative outer box. This keeps the exterior wood from direct, constant soil contact, which is the primary cause of premature rot in window boxes regardless of wood species."
+    },
+    {
+      "question": "How is a window box safely mounted to the house?",
+      "answer": "Through-bolted brackets into the wall framing, not screws into siding alone. A filled, watered window box is significantly heavier than it appears, and inadequate mounting risks both the box falling and damage to the siding beneath it."
+    }
+  ],
+  "related": [
+    {
+      "href": "/wood-exteriors/exterior-shutters.html",
+      "category": "Wood Exteriors",
+      "title": "Exterior Shutters"
+    },
+    {
+      "href": "/wood-exteriors/white-pine.html",
+      "category": "Wood Exteriors",
+      "title": "White Pine"
+    },
+    {
+      "href": "/paints-finishes/oil-based-exterior-paint.html",
+      "category": "Paints & Finishes",
+      "title": "Oil-Based Exterior Paint"
+    }
+  ],
+  "previous": {
+    "href": "/landscape/stone-dust-paths.html",
+    "title": "Stone Dust Paths"
+  },
+  "next": {
+    "href": "/landscape/rain-chains-splash-blocks.html",
+    "title": "Rain Chains and Splash Blocks"
+  },
+  "suppliers": []
+}
